@@ -1,0 +1,91 @@
+{
+  "_readme": "Seul fichier de réglages du site (nom, contacts, réservations). Pour changer le téléphone, l'e-mail ou WhatsApp, éditez uniquement ce fichier. Le guide est dans README.md.",
+  "siteName": "Domaine des Urubés",
+  "alternateName": "Ouroubé",
+  "owner": "M. Bakari Konaté",
+  "tagline": "Verger familial et agritourisme",
+  "locale": "fr-CI",
+  "timeZone": "Africa/Abidjan",
+  "siteUrl": "https://fodioci-bot.github.io/domaine-des-urubes/",
+  "logo": {
+    "src": "brand/logo.svg",
+    "width": 56,
+    "height": 56,
+    "includesWordmark": false
+  },
+  "contact": {
+    "phoneDisplay": "+225 05 45 97 54 75",
+    "email": "fodioholding@gmail.com",
+    "address": "Abbé-Begnini, commune d’Azaguié, Côte d’Ivoire",
+    "mapUrl": "",
+    "mapLabel": "Ouvrir le plan d'accès",
+    "note": "Contact provisoire : FODIO INVEST"
+  },
+  "booking": {
+    "whatsappNumber": "2250545975475",
+    "formEndpoint": "",
+    "horizonDays": 90,
+    "minLeadDays": 1,
+    "closedWeekdays": [
+      1
+    ],
+    "closedDates": [],
+    "consentLabel": "J'accepte que le Domaine des Urubés utilise mon nom, mon téléphone et le message de cette demande uniquement pour y répondre.",
+    "whatsappTemplate": "Bonjour, je souhaite confirmer une demande de visite au Domaine des Urubés (Ouroubé).\nRéférence : {reference}\nVisite : {visit}\nPrix : {price}\nDate : {date}\nHeure : {time}\nAdultes : {adults}\nEnfants : {children}\nNom : {name}\nTéléphone : {phone}\nE-mail : {email}\nMessage : {message}",
+    "visits": [
+      {
+        "id": "famille",
+        "name": "Visite guidée famille",
+        "audience": "Familles",
+        "durationMinutes": 90,
+        "priceFcfa": null,
+        "priceLabel": "Sur devis",
+        "summary": "Une balade guidée dans le verger, au rythme des enfants comme des adultes."
+      },
+      {
+        "id": "groupe",
+        "name": "Groupe ou scolaire",
+        "audience": "Groupes et écoles",
+        "durationMinutes": 120,
+        "priceFcfa": null,
+        "priceLabel": "Sur devis",
+        "summary": "Pour une classe, une association ou un groupe. Le déroulé se prépare avec le domaine."
+      },
+      {
+        "id": "degustation",
+        "name": "Dégustation",
+        "audience": "Petits groupes",
+        "durationMinutes": 60,
+        "priceFcfa": null,
+        "priceLabel": "Sur devis",
+        "summary": "Goûter ce que le verger donne ce jour-là. Le panier dépend de la saison."
+      }
+    ],
+    "slots": [
+      {
+        "id": "0900",
+        "label": "9 h 00",
+        "start": "09:00",
+        "capacity": 30
+      },
+      {
+        "id": "1100",
+        "label": "11 h 00",
+        "start": "11:00",
+        "capacity": 30
+      },
+      {
+        "id": "1430",
+        "label": "14 h 30",
+        "start": "14:30",
+        "capacity": 20
+      },
+      {
+        "id": "1600",
+        "label": "16 h 00",
+        "start": "16:00",
+        "capacity": 20
+      }
+    ]
+  }
+}

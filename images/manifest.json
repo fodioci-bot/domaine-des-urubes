@@ -1,0 +1,1547 @@
+{
+  "generatedAt": "2026-12-03T11:58:01.641Z",
+  "hero": {
+    "id": "domaine-panorama-vallon-palmeraie-azaguie",
+    "kind": "photo",
+    "alt": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
+    "caption": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
+    "width": 1600,
+    "height": 900,
+    "webp": [
+      {
+        "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-720.webp",
+        "w": 720
+      },
+      {
+        "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.webp",
+        "w": 1200
+      }
+    ],
+    "jpeg": [
+      {
+        "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-720.jpg",
+        "w": 720
+      },
+      {
+        "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.jpg",
+        "w": 1200
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "id": "domaine-panorama-vallon-palmeraie-azaguie",
+      "kind": "photo",
+      "alt": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
+      "caption": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "domaine-panorama-verger-chateau-eau",
+      "kind": "photo",
+      "alt": "Vue du domaine",
+      "caption": "Vue du domaine",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/gallery/domaine-panorama-verger-chateau-eau-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/domaine-panorama-verger-chateau-eau-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/domaine-panorama-verger-chateau-eau-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/domaine-panorama-verger-chateau-eau-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "domaine-vue-ensemble-batiments-palmeraie",
+      "kind": "photo",
+      "alt": "Vue d’ensemble : bâtiments, grand enclos des oiseaux et palmeraie",
+      "caption": "Vue d’ensemble : bâtiments, grand enclos des oiseaux et palmeraie",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/gallery/domaine-vue-ensemble-batiments-palmeraie-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/domaine-vue-ensemble-batiments-palmeraie-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/domaine-vue-ensemble-batiments-palmeraie-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/domaine-vue-ensemble-batiments-palmeraie-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "eau-energie-chateau-eau-deux-cuves",
+      "kind": "photo",
+      "alt": "Vue du domaine",
+      "caption": "Vue du domaine",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "energie-batiments-panneaux-solaires-enclos-palmeraie",
+      "kind": "photo",
+      "alt": "Bâtiments équipés de panneaux solaires, entre le grand enclos et la palmeraie",
+      "caption": "Bâtiments équipés de panneaux solaires, entre le grand enclos et la palmeraie",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/gallery/energie-batiments-panneaux-solaires-enclos-palmeraie-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/energie-batiments-panneaux-solaires-enclos-palmeraie-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/energie-batiments-panneaux-solaires-enclos-palmeraie-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/energie-batiments-panneaux-solaires-enclos-palmeraie-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "oiseaux-enclos-parcs-toits-roses-panneaux-solaires",
+      "kind": "photo",
+      "alt": "Le grand enclos grillagé et ses parcs à toits roses ; à gauche, un bâtiment équipé de panneaux solaires",
+      "caption": "Le grand enclos grillagé et ses parcs à toits roses ; à gauche, un bâtiment équipé de panneaux solaires",
+      "width": 1600,
+      "height": 1300,
+      "webp": [
+        {
+          "src": "images/gallery/oiseaux-enclos-parcs-toits-roses-panneaux-solaires-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/oiseaux-enclos-parcs-toits-roses-panneaux-solaires-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/oiseaux-enclos-parcs-toits-roses-panneaux-solaires-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/oiseaux-enclos-parcs-toits-roses-panneaux-solaires-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "oiseaux-hangar-voliere-grillagee",
+      "kind": "photo",
+      "alt": "Le long hangar à toit blanc, bordé de sa volière grillagée",
+      "caption": "Le long hangar à toit blanc, bordé de sa volière grillagée",
+      "width": 1600,
+      "height": 1091,
+      "webp": [
+        {
+          "src": "images/gallery/oiseaux-hangar-voliere-grillagee-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/oiseaux-hangar-voliere-grillagee-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/oiseaux-hangar-voliere-grillagee-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/oiseaux-hangar-voliere-grillagee-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "palmeraie-palmiers-a-huile",
+      "kind": "photo",
+      "alt": "La palmeraie de palmiers à huile",
+      "caption": "La palmeraie de palmiers à huile",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/gallery/palmeraie-palmiers-a-huile-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/palmeraie-palmiers-a-huile-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/palmeraie-palmiers-a-huile-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/palmeraie-palmiers-a-huile-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "verger-jeunes-fruitiers-en-pente",
+      "kind": "photo",
+      "alt": "Le jeune verger planté en pente, en lisière de palmeraie",
+      "caption": "Le jeune verger planté en pente, en lisière de palmeraie",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/gallery/verger-jeunes-fruitiers-en-pente-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/verger-jeunes-fruitiers-en-pente-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/verger-jeunes-fruitiers-en-pente-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/verger-jeunes-fruitiers-en-pente-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    {
+      "id": "verger-palmeraie-lisiere-vue-aerienne",
+      "kind": "photo",
+      "alt": "Là où la palmeraie rejoint le jeune verger",
+      "caption": "Là où la palmeraie rejoint le jeune verger",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/gallery/verger-palmeraie-lisiere-vue-aerienne-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/verger-palmeraie-lisiere-vue-aerienne-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/gallery/verger-palmeraie-lisiere-vue-aerienne-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/gallery/verger-palmeraie-lisiere-vue-aerienne-1200.jpg",
+          "w": 1200
+        }
+      ]
+    }
+  ],
+  "plants": {
+    "corossolier-batard": {
+      "id": "corossolier-batard",
+      "kind": "plant",
+      "alt": "Corossolier bâtard (À confirmer — hypothèse principale : Annona montana. Alternative : Annona senegalensis.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Corossolier bâtard (À confirmer — hypothèse principale : Annona montana. Alternative : Annona senegalensis.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-35-corossolier-batard-annona-montana-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-35-corossolier-batard-annona-montana-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-35-corossolier-batard-annona-montana-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-35-corossolier-batard-annona-montana-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "arbre-a-arachide": {
+      "id": "arbre-a-arachide",
+      "kind": "plant",
+      "alt": "Arbre à arachide (À confirmer — hypothèse principale : Pachira aquatica (et/ou Pachira glabra), parfois appelé French peanut ou châtaignier de Guyane.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Arbre à arachide (À confirmer — hypothèse principale : Pachira aquatica (et/ou Pachira glabra), parfois appelé French peanut ou châtaignier de Guyane.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1199,
+      "height": 1600,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-36-arbre-a-arachide-pachira-aquatica-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-36-arbre-a-arachide-pachira-aquatica-1199.webp",
+          "w": 1199
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-36-arbre-a-arachide-pachira-aquatica-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-36-arbre-a-arachide-pachira-aquatica-1199.jpg",
+          "w": 1199
+        }
+      ]
+    },
+    "main-de-bouddha": {
+      "id": "main-de-bouddha",
+      "kind": "plant",
+      "alt": "Main de Bouddha (Citrus medica var. sarcodactylis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Main de Bouddha (Citrus medica var. sarcodactylis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 898,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-05-main-de-bouddha-citrus-medica-var-sarcodactylis-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-05-main-de-bouddha-citrus-medica-var-sarcodactylis-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-05-main-de-bouddha-citrus-medica-var-sarcodactylis-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-05-main-de-bouddha-citrus-medica-var-sarcodactylis-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "baie-de-miracle": {
+      "id": "baie-de-miracle",
+      "kind": "plant",
+      "alt": "Baie de miracle (Synsepalum dulcificum) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Baie de miracle (Synsepalum dulcificum) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-17-baie-de-miracle-synsepalum-dulcificum-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-17-baie-de-miracle-synsepalum-dulcificum-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-17-baie-de-miracle-synsepalum-dulcificum-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-17-baie-de-miracle-synsepalum-dulcificum-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "palmier-sauvage": {
+      "id": "palmier-sauvage",
+      "kind": "plant",
+      "alt": "Palmier sauvage (À confirmer — hypothèse principale : Elaeis guineensis (forme spontanée). Alternatives : Raphia hookeri (bas-fond) ou Borassus aethiopum (rônier, plutôt savane).) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Palmier sauvage (À confirmer — hypothèse principale : Elaeis guineensis (forme spontanée). Alternatives : Raphia hookeri (bas-fond) ou Borassus aethiopum (rônier, plutôt savane).) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1065,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-27-palmier-sauvage-elaeis-guineensis-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-27-palmier-sauvage-elaeis-guineensis-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-27-palmier-sauvage-elaeis-guineensis-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-27-palmier-sauvage-elaeis-guineensis-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "lime-de-tahiti": {
+      "id": "lime-de-tahiti",
+      "kind": "plant",
+      "alt": "Lime de Tahiti (Citrus × latifolia) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Lime de Tahiti (Citrus × latifolia) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-09-lime-de-tahiti-citrus-latifolia-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-09-lime-de-tahiti-citrus-latifolia-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-09-lime-de-tahiti-citrus-latifolia-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-09-lime-de-tahiti-citrus-latifolia-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "pamplemoussier": {
+      "id": "pamplemoussier",
+      "kind": "plant",
+      "alt": "Pamplemoussier (Citrus maxima (syn. Citrus grandis)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Pamplemoussier (Citrus maxima (syn. Citrus grandis)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-11-pamplemoussier-citrus-maxima-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-11-pamplemoussier-citrus-maxima-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-11-pamplemoussier-citrus-maxima-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-11-pamplemoussier-citrus-maxima-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "pomme-cannelle": {
+      "id": "pomme-cannelle",
+      "kind": "plant",
+      "alt": "Pomme cannelle (Annona squamosa) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Pomme cannelle (Annona squamosa) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1068,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-34-pomme-cannelle-annona-squamosa-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-34-pomme-cannelle-annona-squamosa-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-34-pomme-cannelle-annona-squamosa-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-34-pomme-cannelle-annona-squamosa-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "coeur-de-boeuf": {
+      "id": "coeur-de-boeuf",
+      "kind": "plant",
+      "alt": "Cœur de bœuf (Annona reticulata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Cœur de bœuf (Annona reticulata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-43-coeur-de-boeuf-annona-reticulata-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-43-coeur-de-boeuf-annona-reticulata-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-43-coeur-de-boeuf-annona-reticulata-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-43-coeur-de-boeuf-annona-reticulata-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "citron-caviar": {
+      "id": "citron-caviar",
+      "kind": "plant",
+      "alt": "Citron caviar (Citrus australasica (syn. Microcitrus australasica)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Citron caviar (Citrus australasica (syn. Microcitrus australasica)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 939,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-01-citron-caviar-citrus-australasica-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-01-citron-caviar-citrus-australasica-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-01-citron-caviar-citrus-australasica-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-01-citron-caviar-citrus-australasica-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "pomme-cythere": {
+      "id": "pomme-cythere",
+      "kind": "plant",
+      "alt": "Pomme cythère (Spondias dulcis (syn. Spondias cytherea)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Pomme cythère (Spondias dulcis (syn. Spondias cytherea)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1352,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-39-pomme-cythere-spondias-dulcis-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-39-pomme-cythere-spondias-dulcis-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-39-pomme-cythere-spondias-dulcis-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-39-pomme-cythere-spondias-dulcis-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "pomme-caimite-pomme-au-lait": {
+      "id": "pomme-caimite-pomme-au-lait",
+      "kind": "plant",
+      "alt": "Pomme caïmite (pomme au lait) (Chrysophyllum cainito) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Pomme caïmite (pomme au lait) (Chrysophyllum cainito) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-45-pomme-caimite-chrysophyllum-cainito-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-45-pomme-caimite-chrysophyllum-cainito-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-45-pomme-caimite-chrysophyllum-cainito-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-45-pomme-caimite-chrysophyllum-cainito-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "volkameriana-citronnier-volkamer": {
+      "id": "volkameriana-citronnier-volkamer",
+      "kind": "plant",
+      "alt": "Volkameriana (citronnier Volkamer) (Citrus × volkameriana (syn. Citrus limonia 'Volkameriana')) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Volkameriana (citronnier Volkamer) (Citrus × volkameriana (syn. Citrus limonia 'Volkameriana')) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-06-volkameriana-citrus-volkameriana-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-06-volkameriana-citrus-volkameriana-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-06-volkameriana-citrus-volkameriana-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-06-volkameriana-citrus-volkameriana-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "citron-meyer": {
+      "id": "citron-meyer",
+      "kind": "plant",
+      "alt": "Citron Meyer (Citrus × meyeri) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Citron Meyer (Citrus × meyeri) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-08-citron-meyer-citrus-meyeri-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-08-citron-meyer-citrus-meyeri-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-08-citron-meyer-citrus-meyeri-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-08-citron-meyer-citrus-meyeri-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "arbre-a-pain": {
+      "id": "arbre-a-pain",
+      "kind": "plant",
+      "alt": "Arbre à pain (Artocarpus altilis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Arbre à pain (Artocarpus altilis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1199,
+      "height": 1600,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-37-arbre-a-pain-artocarpus-altilis-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-37-arbre-a-pain-artocarpus-altilis-1199.webp",
+          "w": 1199
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-37-arbre-a-pain-artocarpus-altilis-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-37-arbre-a-pain-artocarpus-altilis-1199.jpg",
+          "w": 1199
+        }
+      ]
+    },
+    "carambolier": {
+      "id": "carambolier",
+      "kind": "plant",
+      "alt": "Carambolier (Averrhoa carambola) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Carambolier (Averrhoa carambola) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-28-carambolier-averrhoa-carambola-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-28-carambolier-averrhoa-carambola-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-28-carambolier-averrhoa-carambola-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-28-carambolier-averrhoa-carambola-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "calamondin-citronnier-chinois": {
+      "id": "calamondin-citronnier-chinois",
+      "kind": "plant",
+      "alt": "Calamondin (citronnier chinois) (Citrus × microcarpa (syn. Citrus madurensis)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Calamondin (citronnier chinois) (Citrus × microcarpa (syn. Citrus madurensis)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-02-calamondin-citrus-microcarpa-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-02-calamondin-citrus-microcarpa-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-02-calamondin-citrus-microcarpa-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-02-calamondin-citrus-microcarpa-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "clementine": {
+      "id": "clementine",
+      "kind": "plant",
+      "alt": "Clémentine (Citrus × clementina) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Clémentine (Citrus × clementina) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 998,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-12-clementine-citrus-clementina-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-12-clementine-citrus-clementina-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-12-clementine-citrus-clementina-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-12-clementine-citrus-clementina-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "grumichama-gumichama": {
+      "id": "grumichama-gumichama",
+      "kind": "plant",
+      "alt": "Grumichama (gumichama) (Eugenia brasiliensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Grumichama (gumichama) (Eugenia brasiliensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-29-grumichama-eugenia-brasiliensis-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-29-grumichama-eugenia-brasiliensis-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-29-grumichama-eugenia-brasiliensis-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-29-grumichama-eugenia-brasiliensis-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "anacardier": {
+      "id": "anacardier",
+      "kind": "plant",
+      "alt": "Anacardier (Anacardium occidentale) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Anacardier (Anacardium occidentale) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1100,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-40-anacardier-anacardium-occidentale-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-40-anacardier-anacardium-occidentale-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-40-anacardier-anacardium-occidentale-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-40-anacardier-anacardium-occidentale-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "jaboticaba": {
+      "id": "jaboticaba",
+      "kind": "plant",
+      "alt": "Jaboticaba (Plinia cauliflora (syn. Myrciaria cauliflora)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Jaboticaba (Plinia cauliflora (syn. Myrciaria cauliflora)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-46-jaboticaba-plinia-cauliflora-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-46-jaboticaba-plinia-cauliflora-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-46-jaboticaba-plinia-cauliflora-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-46-jaboticaba-plinia-cauliflora-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "mandarine": {
+      "id": "mandarine",
+      "kind": "plant",
+      "alt": "Mandarine (Citrus reticulata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Mandarine (Citrus reticulata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-13-mandarine-citrus-reticulata-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-13-mandarine-citrus-reticulata-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-13-mandarine-citrus-reticulata-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-13-mandarine-citrus-reticulata-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "mirabelle": {
+      "id": "mirabelle",
+      "kind": "plant",
+      "alt": "Mirabelle (À confirmer — lecture littérale : Prunus domestica subsp. syriaca. Un autre fruit tropical de même nom d'usage n'a pas été identifié avec certitude.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Mirabelle (À confirmer — lecture littérale : Prunus domestica subsp. syriaca. Un autre fruit tropical de même nom d'usage n'a pas été identifié avec certitude.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1116,
+      "height": 1600,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-38-mirabelle-prunus-domestica-syriaca-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-38-mirabelle-prunus-domestica-syriaca-1116.webp",
+          "w": 1116
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-38-mirabelle-prunus-domestica-syriaca-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-38-mirabelle-prunus-domestica-syriaca-1116.jpg",
+          "w": 1116
+        }
+      ]
+    },
+    "avocatier-varietes-a-preciser": {
+      "id": "avocatier-varietes-a-preciser",
+      "kind": "plant",
+      "alt": "Avocatier (variétés à préciser) (Persea americana) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Avocatier (variétés à préciser) (Persea americana) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-41-avocatier-persea-americana-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-41-avocatier-persea-americana-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-41-avocatier-persea-americana-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-41-avocatier-persea-americana-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "chat-noir-tamarinier-noir": {
+      "id": "chat-noir-tamarinier-noir",
+      "kind": "plant",
+      "alt": "Chat noir (tamarinier noir) (Dialium guineense) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Chat noir (tamarinier noir) (Dialium guineense) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1197,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-18-chat-noir-dialium-guineense-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-18-chat-noir-dialium-guineense-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-18-chat-noir-dialium-guineense-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-18-chat-noir-dialium-guineense-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "limequat": {
+      "id": "limequat",
+      "kind": "plant",
+      "alt": "Limequat (Citrus × floridana (hybride kumquat × lime)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Limequat (Citrus × floridana (hybride kumquat × lime)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1243,
+      "height": 1600,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-07-limequat-citrus-floridana-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-07-limequat-citrus-floridana-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-07-limequat-citrus-floridana-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-07-limequat-citrus-floridana-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "cocotier-varietes-a-preciser": {
+      "id": "cocotier-varietes-a-preciser",
+      "kind": "plant",
+      "alt": "Cocotier (variétés à préciser) (Cocos nucifera) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Cocotier (variétés à préciser) (Cocos nucifera) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-30-cocotier-cocos-nucifera-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-30-cocotier-cocos-nucifera-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-30-cocotier-cocos-nucifera-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-30-cocotier-cocos-nucifera-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "goyavier-varietes-a-preciser": {
+      "id": "goyavier-varietes-a-preciser",
+      "kind": "plant",
+      "alt": "Goyavier (variétés à préciser) (Psidium guajava) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Goyavier (variétés à préciser) (Psidium guajava) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-31-goyavier-psidium-guajava-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-31-goyavier-psidium-guajava-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-31-goyavier-psidium-guajava-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-31-goyavier-psidium-guajava-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "corossol-corossolier-ordinaire": {
+      "id": "corossol-corossolier-ordinaire",
+      "kind": "plant",
+      "alt": "Corossol (corossolier ordinaire) (Annona muricata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Corossol (corossolier ordinaire) (Annona muricata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1200,
+      "height": 1600,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-42-corossol-annona-muricata-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-42-corossol-annona-muricata-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-42-corossol-annona-muricata-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-42-corossol-annona-muricata-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "fromager": {
+      "id": "fromager",
+      "kind": "plant",
+      "alt": "Fromager (Ceiba pentandra) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Fromager (Ceiba pentandra) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1122,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-20-fromager-ceiba-pentandra-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-20-fromager-ceiba-pentandra-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-20-fromager-ceiba-pentandra-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-20-fromager-ceiba-pentandra-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "combava": {
+      "id": "combava",
+      "kind": "plant",
+      "alt": "Combava (Citrus hystrix) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Combava (Citrus hystrix) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-03-combava-citrus-hystrix-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-03-combava-citrus-hystrix-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-03-combava-citrus-hystrix-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-03-combava-citrus-hystrix-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "kumquat": {
+      "id": "kumquat",
+      "kind": "plant",
+      "alt": "Kumquat (Citrus japonica (syn. Fortunella spp.)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Kumquat (Citrus japonica (syn. Fortunella spp.)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-04-kumquat-citrus-japonica-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-04-kumquat-citrus-japonica-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-04-kumquat-citrus-japonica-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-04-kumquat-citrus-japonica-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "tangelo": {
+      "id": "tangelo",
+      "kind": "plant",
+      "alt": "Tangelo (Citrus × tangelo) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Tangelo (Citrus × tangelo) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1087,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-14-tangelo-citrus-tangelo-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-14-tangelo-citrus-tangelo-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-14-tangelo-citrus-tangelo-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-14-tangelo-citrus-tangelo-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "pomelo": {
+      "id": "pomelo",
+      "kind": "plant",
+      "alt": "Pomelo (Citrus × paradisi) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Pomelo (Citrus × paradisi) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-10-pomelo-citrus-paradisi-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-10-pomelo-citrus-paradisi-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-10-pomelo-citrus-paradisi-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-10-pomelo-citrus-paradisi-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "orange": {
+      "id": "orange",
+      "kind": "plant",
+      "alt": "Orange (Citrus × sinensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Orange (Citrus × sinensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1419,
+      "height": 1600,
+      "webp": [
+        {
+          "src": "images/plants/agrumes-15-orange-citrus-sinensis-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-15-orange-citrus-sinensis-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/agrumes-15-orange-citrus-sinensis-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/agrumes-15-orange-citrus-sinensis-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "ananas-varietes-a-preciser": {
+      "id": "ananas-varietes-a-preciser",
+      "kind": "plant",
+      "alt": "Ananas (variétés à préciser) (Ananas comosus) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Ananas (variétés à préciser) (Ananas comosus) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1065,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-44-ananas-ananas-comosus-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-44-ananas-ananas-comosus-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-44-ananas-ananas-comosus-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-44-ananas-ananas-comosus-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "baobab": {
+      "id": "baobab",
+      "kind": "plant",
+      "alt": "Baobab (Adansonia digitata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Baobab (Adansonia digitata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1202,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-21-baobab-adansonia-digitata-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-21-baobab-adansonia-digitata-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-21-baobab-adansonia-digitata-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-21-baobab-adansonia-digitata-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "karite": {
+      "id": "karite",
+      "kind": "plant",
+      "alt": "Karité (Vitellaria paradoxa (syn. Butyrospermum parkii)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Karité (Vitellaria paradoxa (syn. Butyrospermum parkii)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 901,
+      "height": 1600,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-24-karite-vitellaria-paradoxa-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-24-karite-vitellaria-paradoxa-901.webp",
+          "w": 901
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-24-karite-vitellaria-paradoxa-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-24-karite-vitellaria-paradoxa-901.jpg",
+          "w": 901
+        }
+      ]
+    },
+    "safou-prunier-safou": {
+      "id": "safou-prunier-safou",
+      "kind": "plant",
+      "alt": "Safou (prunier safou) (Dacryodes edulis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Safou (prunier safou) (Dacryodes edulis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1056,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-32-safou-dacryodes-edulis-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-32-safou-dacryodes-edulis-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-32-safou-dacryodes-edulis-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-32-safou-dacryodes-edulis-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "pomme-a-clarifier": {
+      "id": "pomme-a-clarifier",
+      "kind": "plant",
+      "alt": "Pomme (à clarifier) (À confirmer — hypothèse principale : Syzygium malaccense (pomme d'eau / pomme de Malacca). Alternative : Syzygium samarangense (pomme de Java) ou, si le fruit tempéré est visé, Malus domestica (peu adapté).) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Pomme (à clarifier) (À confirmer — hypothèse principale : Syzygium malaccense (pomme d'eau / pomme de Malacca). Alternative : Syzygium samarangense (pomme de Java) ou, si le fruit tempéré est visé, Malus domestica (peu adapté).) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/autres-fruitiers-33-pomme-syzygium-malaccense-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-33-pomme-syzygium-malaccense-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/autres-fruitiers-33-pomme-syzygium-malaccense-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/autres-fruitiers-33-pomme-syzygium-malaccense-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "saba-liane-saba": {
+      "id": "saba-liane-saba",
+      "kind": "plant",
+      "alt": "Saba (liane saba) (Saba senegalensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Saba (liane saba) (Saba senegalensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 900,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-19-saba-saba-senegalensis-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-19-saba-saba-senegalensis-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-19-saba-saba-senegalensis-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-19-saba-saba-senegalensis-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "nere": {
+      "id": "nere",
+      "kind": "plant",
+      "alt": "Néré (Parkia biglobosa) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Néré (Parkia biglobosa) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1067,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-23-nere-parkia-biglobosa-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-23-nere-parkia-biglobosa-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-23-nere-parkia-biglobosa-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-23-nere-parkia-biglobosa-1200.jpg",
+          "w": 1200
+        }
+      ]
+    },
+    "akpi": {
+      "id": "akpi",
+      "kind": "plant",
+      "alt": "Akpi (Ricinodendron heudelotii) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Akpi (Ricinodendron heudelotii) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1067,
+      "height": 1600,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-26-akpi-ricinodendron-heudelotii-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-26-akpi-ricinodendron-heudelotii-1067.webp",
+          "w": 1067
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-26-akpi-ricinodendron-heudelotii-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-26-akpi-ricinodendron-heudelotii-1067.jpg",
+          "w": 1067
+        }
+      ]
+    },
+    "ake-ackee-aki": {
+      "id": "ake-ackee-aki",
+      "kind": "plant",
+      "alt": "Aké (ackée, aki) (Blighia sapida) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "caption": "Aké (ackée, aki) (Blighia sapida) – photo d’illustration de l’espèce, pas un arbre du domaine",
+      "width": 1600,
+      "height": 1200,
+      "webp": [
+        {
+          "src": "images/plants/fruitiers-sauvages-22-ake-blighia-sapida-720.webp",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-22-ake-blighia-sapida-1200.webp",
+          "w": 1200
+        }
+      ],
+      "jpeg": [
+        {
+          "src": "images/plants/fruitiers-sauvages-22-ake-blighia-sapida-720.jpg",
+          "w": 720
+        },
+        {
+          "src": "images/plants/fruitiers-sauvages-22-ake-blighia-sapida-1200.jpg",
+          "w": 1200
+        }
+      ]
+    }
+  }
+}

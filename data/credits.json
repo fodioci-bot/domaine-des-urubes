@@ -1,0 +1,488 @@
+[
+  {
+    "file": "images/domaine/domaine-panorama-vallon-palmeraie-azaguie.jpg",
+    "title": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/domaine-panorama-verger-chateau-eau.jpg",
+    "title": "Vue du domaine",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/domaine-vue-ensemble-batiments-palmeraie.jpg",
+    "title": "Vue d’ensemble : bâtiments, grand enclos des oiseaux et palmeraie",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/oiseaux-enclos-parcs-toits-roses-panneaux-solaires.jpg",
+    "title": "Le grand enclos grillagé et ses parcs à toits roses ; à gauche, un bâtiment équipé de panneaux solaires",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/oiseaux-hangar-voliere-grillagee.jpg",
+    "title": "Le long hangar à toit blanc, bordé de sa volière grillagée",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/verger-palmeraie-lisiere-vue-aerienne.jpg",
+    "title": "Là où la palmeraie rejoint le jeune verger",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/energie-batiments-panneaux-solaires-enclos-palmeraie.jpg",
+    "title": "Bâtiments équipés de panneaux solaires, entre le grand enclos et la palmeraie",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/eau-energie-chateau-eau-deux-cuves.jpg",
+    "title": "Vue du domaine",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/palmeraie-palmiers-a-huile.jpg",
+    "title": "La palmeraie de palmiers à huile",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/domaine/verger-jeunes-fruitiers-en-pente.jpg",
+    "title": "Le jeune verger planté en pente, en lisière de palmeraie",
+    "author": "Domaines des Ouroubé – photographe à préciser",
+    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
+    "licenseUrl": "",
+    "sourceUrl": "",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-01-citron-caviar-citrus-australasica.jpg",
+    "title": "Citron caviar (Citrus australasica (syn. Microcitrus australasica)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Amada44",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_australasica_-_Australian_finger_lime.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-02-calamondin-citrus-microcarpa.jpg",
+    "title": "Calamondin (citronnier chinois) (Citrus × microcarpa (syn. Citrus madurensis)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "David J. Stang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrofortunella_microcarpa_2zz.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-03-combava-citrus-hystrix.jpg",
+    "title": "Combava (Citrus hystrix) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "James Steakley",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrus_hystrix_-_Thai_lime_-_Missouri_Botanical_Garden.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-04-kumquat-citrus-japonica.jpg",
+    "title": "Kumquat (Citrus japonica (syn. Fortunella spp.)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-05-main-de-bouddha-citrus-medica-var-sarcodactylis.jpg",
+    "title": "Main de Bouddha (Citrus medica var. sarcodactylis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Burkhard Mücke",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddhas-Hand-Zitrone_04.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-06-volkameriana-citrus-volkameriana.jpg",
+    "title": "Volkameriana (citronnier Volkamer) (Citrus × volkameriana (syn. Citrus limonia 'Volkameriana')) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Frank Vincentz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kluse_-_Citrus_%C3%97_volkameriana_Volkamerzitrone_14_ies.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-07-limequat-citrus-floridana.jpg",
+    "title": "Limequat (Citrus × floridana (hybride kumquat × lime)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Limequats_-_Boston,_MA.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-08-citron-meyer-citrus-meyeri.jpg",
+    "title": "Citron Meyer (Citrus × meyeri) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-150326-0711-Citrus_meyeri-fruit-Citrus_Grove_Town_Sand_Island-Midway_Atoll_(25173595881).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-09-lime-de-tahiti-citrus-latifolia.jpg",
+    "title": "Lime de Tahiti (Citrus × latifolia) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-130504-4386-Citrus_latifolia-Tahitian_lime_fruit-Hawea_Pl_Olinda-Maui_(24842928159).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-10-pomelo-citrus-paradisi.jpg",
+    "title": "Pomelo (Citrus × paradisi) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grapefruits_-_whole-halved-segments.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-11-pamplemoussier-citrus-maxima.jpg",
+    "title": "Pamplemoussier (Citrus maxima (syn. Citrus grandis)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomelo_fruit.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-12-clementine-citrus-clementina.jpg",
+    "title": "Clémentine (Citrus × clementina) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clementines_(01014)s.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-13-mandarine-citrus-reticulata.jpg",
+    "title": "Mandarine (Citrus reticulata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandarins_-_whole_and_halved.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-14-tangelo-citrus-tangelo.jpg",
+    "title": "Tangelo (Citrus × tangelo) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Amada44",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minneola_fruit_3.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/agrumes-15-orange-citrus-sinensis.jpg",
+    "title": "Orange (Citrus × sinensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Agricultural Research Service (USDA), ID k3644-12",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Help:Public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambersweet_oranges.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-17-baie-de-miracle-synsepalum-dulcificum.jpg",
+    "title": "Baie de miracle (Synsepalum dulcificum) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "MiracleFruitFarm",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Synsepalum_Dulcificum_-_Miracle_Fruit_Farm.JPG",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-18-chat-noir-dialium-guineense.jpg",
+    "title": "Chat noir (tamarinier noir) (Dialium guineense) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Grullab",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruits_of_Dialium_guineense,_Mauritania.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-19-saba-saba-senegalensis.jpg",
+    "title": "Saba (liane saba) (Saba senegalensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Blessingedi76",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panier_de_saba_senegalensis.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-20-fromager-ceiba-pentandra.jpg",
+    "title": "Fromager (Ceiba pentandra) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Cayambe",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilet_la_M%C3%A8re_Ceiba_pentandra_fromager_2013.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-21-baobab-adansonia-digitata.jpg",
+    "title": "Baobab (Adansonia digitata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata),_parque_nacional_Makgadikgadi_Pans,_Botsuana,_2018-07-30,_DD_02.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-22-ake-blighia-sapida.jpg",
+    "title": "Aké (ackée, aki) (Blighia sapida) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Saliousoft",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_de_Blighia_sapida_%C3%A0_Taneka,_Copargo,_d%C3%A9partement_de_la_Donga_au_B%C3%A9nin.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-23-nere-parkia-biglobosa.jpg",
+    "title": "Néré (Parkia biglobosa) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ji-Elle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atakora-Parkia_biglobosa_(2).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-24-karite-vitellaria-paradoxa.jpg",
+    "title": "Karité (Vitellaria paradoxa (syn. Butyrospermum parkii)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "KONE IF",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_de_karit%C3%A9_%C3%A0_Korhogo.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-26-akpi-ricinodendron-heudelotii.jpg",
+    "title": "Akpi (Ricinodendron heudelotii) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ji-Elle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ricinodendron_heudelotii-Jardin_des_Plantes_de_Paris.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/fruitiers-sauvages-27-palmier-sauvage-elaeis-guineensis.jpg",
+    "title": "Palmier sauvage (À confirmer — hypothèse principale : Elaeis guineensis (forme spontanée). Alternatives : Raphia hookeri (bas-fond) ou Borassus aethiopum (rônier, plutôt savane).) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Cayambe",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_oil_palm_fruit_Portoviejo_Ecuador.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-28-carambolier-averrhoa-carambola.jpg",
+    "title": "Carambolier (Averrhoa carambola) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Mailamal",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Averrhoa_carambola_Fruit.JPG",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-29-grumichama-eugenia-brasiliensis.jpg",
+    "title": "Grumichama (gumichama) (Eugenia brasiliensis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "B.navez (auteur présumé)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eugenia_brasiliensis.JPG",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-30-cocotier-cocos-nucifera.jpg",
+    "title": "Cocotier (variétés à préciser) (Cocos nucifera) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-31-goyavier-psidium-guajava.jpg",
+    "title": "Goyavier (variétés à préciser) (Psidium guajava) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-32-safou-dacryodes-edulis.jpg",
+    "title": "Safou (prunier safou) (Dacryodes edulis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Cartoffel",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Safou_fruit_cutaway.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-33-pomme-syzygium-malaccense.jpg",
+    "title": "Pomme (à clarifier) (À confirmer — hypothèse principale : Syzygium malaccense (pomme d'eau / pomme de Malacca). Alternative : Syzygium samarangense (pomme de Java) ou, si le fruit tempéré est visé, Malus domestica (peu adapté).) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Shuvaev",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syzygium_malaccense,_Tallinn_Botanic_Garden_01.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-34-pomme-cannelle-annona-squamosa.jpg",
+    "title": "Pomme cannelle (Annona squamosa) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Ruy Carvalho",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annona_squamosa_fruit.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-35-corossolier-batard-annona-montana.jpg",
+    "title": "Corossolier bâtard (À confirmer — hypothèse principale : Annona montana. Alternative : Annona senegalensis.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Azorbli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annona_Montana_fruit.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-36-arbre-a-arachide-pachira-aquatica.jpg",
+    "title": "Arbre à arachide (À confirmer — hypothèse principale : Pachira aquatica (et/ou Pachira glabra), parfois appelé French peanut ou châtaignier de Guyane.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pachira_aquatica_(fruit).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-37-arbre-a-pain-artocarpus-altilis.jpg",
+    "title": "Arbre à pain (Artocarpus altilis) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_altilis_(fruit).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-38-mirabelle-prunus-domestica-syriaca.jpg",
+    "title": "Mirabelle (À confirmer — lecture littérale : Prunus domestica subsp. syriaca. Un autre fruit tropical de même nom d'usage n'a pas été identifié avec certitude.) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Renhour48",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirabelles_sur_l%27arbre_A.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-39-pomme-cythere-spondias-dulcis.jpg",
+    "title": "Pomme cythère (Spondias dulcis (syn. Spondias cytherea)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Anagoria",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-11_Spondias_dulcis_Goldpflaume_anagoria.JPG",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-40-anacardier-anacardium-occidentale.jpg",
+    "title": "Anacardier (Anacardium occidentale) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Wilfredor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anacardium_occidentale_from_Margarita_island.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-41-avocatier-persea-americana.jpg",
+    "title": "Avocatier (variétés à préciser) (Persea americana) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Denis kasozi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ugandan_avocado_fruit_on_the_tree.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-42-corossol-annona-muricata.jpg",
+    "title": "Corossol (corossolier ordinaire) (Annona muricata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "JOAN",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruto_de_Annona_muricata.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-43-coeur-de-boeuf-annona-reticulata.jpg",
+    "title": "Cœur de bœuf (Annona reticulata) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Sridhar Rao",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annona_reticulata_bullock%27s_heart.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-44-ananas-ananas-comosus.jpg",
+    "title": "Ananas (variétés à préciser) (Ananas comosus) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Markus Leupold-Löwenthal",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AnanasComosusOnPlant.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-45-pomme-caimite-chrysophyllum-cainito.jpg",
+    "title": "Pomme caïmite (pomme au lait) (Chrysophyllum cainito) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "Judgefloro",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:8708Fruits_of_Bulacan_15.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/plants/autres-fruitiers-46-jaboticaba-plinia-cauliflora.jpg",
+    "title": "Jaboticaba (Plinia cauliflora (syn. Myrciaria cauliflora)) – photo d’illustration de l’espèce, pas un arbre du domaine",
+    "author": "MATHIAS, M H from Guaratinguetá, Brasil",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M._H._Mathias_Jabuticaba_-_Brazilian_Grapretree_(30227738245).jpg",
+    "incomplete": false
+  }
+]

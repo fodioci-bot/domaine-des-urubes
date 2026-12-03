@@ -1,0 +1,17 @@
+{
+  "name": "Domaine des Urubés",
+  "short_name": "Urubés",
+  "lang": "fr",
+  "start_url": "index.html",
+  "display": "browser",
+  "background_color": "#fff6ea",
+  "theme_color": "#1f5130",
+  "icons": [
+    {
+      "src": "favicon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
