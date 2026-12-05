@@ -30,62 +30,6 @@
   },
   "gallery": [
     {
-      "id": "domaine-vue-ensemble-batiments-palmeraie",
-      "kind": "photo",
-      "alt": "Vue d’ensemble : bâtiments, grand enclos des oiseaux et palmeraie",
-      "caption": "Vue d’ensemble : bâtiments, grand enclos des oiseaux et palmeraie",
-      "width": 1600,
-      "height": 900,
-      "webp": [
-        {
-          "src": "images/gallery/domaine-vue-ensemble-batiments-palmeraie-720.webp",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/domaine-vue-ensemble-batiments-palmeraie-1200.webp",
-          "w": 1200
-        }
-      ],
-      "jpeg": [
-        {
-          "src": "images/gallery/domaine-vue-ensemble-batiments-palmeraie-720.jpg",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/domaine-vue-ensemble-batiments-palmeraie-1200.jpg",
-          "w": 1200
-        }
-      ]
-    },
-    {
-      "id": "eau-energie-chateau-eau-deux-cuves",
-      "kind": "photo",
-      "alt": "Vue du domaine",
-      "caption": "Vue du domaine",
-      "width": 1600,
-      "height": 900,
-      "webp": [
-        {
-          "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-720.webp",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-1200.webp",
-          "w": 1200
-        }
-      ],
-      "jpeg": [
-        {
-          "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-720.jpg",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-1200.jpg",
-          "w": 1200
-        }
-      ]
-    },
-    {
       "id": "oiseaux-enclos-parcs-toits-roses-panneaux-solaires",
       "kind": "photo",
       "alt": "Le grand enclos grillagé et ses parcs à toits roses ; à gauche, un bâtiment équipé de panneaux solaires",

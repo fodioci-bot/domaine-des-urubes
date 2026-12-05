@@ -1,10 +1,4 @@
 .animal-more{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
-.plan-lead{color:var(--muted)}
-.plan-figure{margin:0 0 20px;max-width:760px}
-.plan-figure img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#fff}
-.plan-zoom{display:block;cursor:zoom-in}
-.plan-figure figcaption{color:var(--muted);font-size:14px;margin-top:8px}
-.plan-actions{display:flex;flex-wrap:wrap;gap:10px}
 .hero-actions{flex-wrap:wrap}
 /* Hero illustré (maquette d'origine) */
 .hero-art{min-height:360px}

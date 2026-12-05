@@ -1,14 +1,5 @@
 [
   {
-    "file": "images/domaine/domaine-vue-ensemble-batiments-palmeraie.jpg",
-    "title": "Vue d’ensemble : bâtiments, grand enclos des oiseaux et palmeraie",
-    "author": "Domaines des Ouroubé – photographe à préciser",
-    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
-    "licenseUrl": "",
-    "sourceUrl": "",
-    "incomplete": false
-  },
-  {
     "file": "images/domaine/oiseaux-enclos-parcs-toits-roses-panneaux-solaires.jpg",
     "title": "Le grand enclos grillagé et ses parcs à toits roses ; à gauche, un bâtiment équipé de panneaux solaires",
     "author": "Domaines des Ouroubé – photographe à préciser",
@@ -20,15 +11,6 @@
   {
     "file": "images/domaine/oiseaux-hangar-voliere-grillagee.jpg",
     "title": "Le long hangar à toit blanc, bordé de sa volière grillagée",
-    "author": "Domaines des Ouroubé – photographe à préciser",
-    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
-    "licenseUrl": "",
-    "sourceUrl": "",
-    "incomplete": false
-  },
-  {
-    "file": "images/domaine/eau-energie-chateau-eau-deux-cuves.jpg",
-    "title": "Vue du domaine",
     "author": "Domaines des Ouroubé – photographe à préciser",
     "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
     "licenseUrl": "",
@@ -771,15 +753,6 @@
     "license": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crevecoeur_chicken.JPG",
-    "incomplete": false
-  },
-  {
-    "file": "images/plan/plan-ensemble-1200.jpg",
-    "title": "Crédit retiré",
-    "author": "Crédit retiré",
-    "license": "Crédit retiré",
-    "licenseUrl": "https://www.esri.com/en-us/legal/terms/full-master-agreement",
-    "sourceUrl": "",
     "incomplete": false
   }
 ]
