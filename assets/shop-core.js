@@ -3,6 +3,7 @@ export const CLE_PANIER = 'urubes.panier.v2';
 export const CLE_COMMANDES = 'urubes.commandes.v1';
 export const CLE_BROUILLON_BOUTIQUE = 'urubes.admin.brouillon.boutique';
 export const CLE_BROUILLON_CONFIG = 'urubes.admin.brouillon.config';
+export const CLE_BROUILLON_FAQ = 'urubes.admin.brouillon.faq';
 
 const params = new URLSearchParams(location.search);
 export const enApercu = params.get('apercu') === '1';
@@ -48,10 +49,54 @@ const nf = new Intl.NumberFormat('fr-FR');
 export const aUnPrix = (o) => typeof o?.prix === 'number' && o.prix > 0;
 export function formatPrix(montant, devise = 'FCFA') { return `${nf.format(montant).replace(/\u202f/g, '\u00a0')}\u00a0${devise}`; }
 export function libellePrix(offre, boutique) { return aUnPrix(offre) ? formatPrix(offre.prix, boutique.devise) : (boutique.libellePrixVide || 'Prix sur demande'); }
-export function prixMin(p) {
-  const v = (p.offres || []).filter(aUnPrix).map((o) => o.prix);
-  return v.length ? Math.min(...v) : null;
+
+// ---------- promotions et prix d'exemple ----------
+/** Date du jour AAAA-MM-JJ (Abidjan = UTC). */
+export const aujourdhui = () => new Date().toISOString().slice(0, 10);
+/** Une promotion est active si elle est cochée et si la date du jour est dans la période (dates facultatives). */
+export function promoActive(promo, jour = aujourdhui()) {
+  if (!promo || promo.active !== true) return false;
+  if (promo.dateDebut && jour < promo.dateDebut) return false;
+  if (promo.dateFin && jour > promo.dateFin) return false;
+  return true;
 }
+/** Prix d'une offre : { base, final, pct, promo, label, exemple }. base = null si « Prix sur demande ». */
+export function infoPrix(p, o, jour = aujourdhui()) {
+  const exemple = p?.prixExemple === true;
+  if (!aUnPrix(o)) return { base: null, final: null, pct: null, promo: null, label: null, exemple };
+  const promo = promoActive(o.promo, jour) ? o.promo : (promoActive(p?.promo, jour) ? p.promo : null);
+  let final = o.prix;
+  if (promo) {
+    if (promo.type === 'prix') { if (promo.prixPromo > 0 && promo.prixPromo < o.prix) final = Math.round(promo.prixPromo); }
+    else if (promo.pourcentage > 0 && promo.pourcentage < 100) final = Math.round((o.prix * (1 - promo.pourcentage / 100)) / 5) * 5;
+  }
+  const pct = final < o.prix ? Math.round((1 - final / o.prix) * 100) : null;
+  return { base: o.prix, final: pct ? final : o.prix, pct, promo: pct ? promo : null, label: pct ? (promo.label || 'Promo') : null, exemple };
+}
+/** Meilleure offre (prix final le plus bas) d'un produit, et présence éventuelle d'une promo sur une offre. */
+export function meilleurPrix(p, jour = aujourdhui()) {
+  const infos = (p.offres || []).map((o) => infoPrix(p, o, jour));
+  const priced = infos.filter((i) => i.base != null).sort((a, b) => a.final - b.final);
+  return { meilleur: priced[0] || null, unePromo: infos.find((i) => i.promo) || null, exemple: p.prixExemple === true };
+}
+export const enPromotion = (p) => meilleurPrix(p).unePromo != null;
+export function prixMin(p) {
+  const m = meilleurPrix(p).meilleur;
+  return m ? m.final : null;
+}
+/** HTML d'un prix : prix barré + prix promo, ou prix simple, ou « Prix sur demande ». */
+export function htmlPrix(info, boutique) {
+  if (info.base == null) return escapeHtml(boutique.libellePrixVide || 'Prix sur demande');
+  if (!info.promo) return formatPrix(info.final, boutique.devise);
+  return `<span class="sr-only">Prix initial </span><s class="prix-barre">${formatPrix(info.base, boutique.devise)}</s> <span class="sr-only">Prix promotionnel </span><strong class="prix-promo">${formatPrix(info.final, boutique.devise)}</strong>`;
+}
+export const texteBadgePromo = (info) => (info.pct ? `${info.label || 'Promo'} −${info.pct}\u00a0%` : (info.label || 'Promo'));
+export function htmlBadgesPrix(info) {
+  return `${info.promo ? `<span class="badge-promo">${escapeHtml(texteBadgePromo(info))}</span>` : ''}${info.exemple && info.base != null ? '<span class="badge-exemple">Prix d’exemple</span>' : ''}`;
+}
+export const MENTION_EXEMPLE = 'Prix donnés à titre d’exemple pour la maquette, tarifs réels confirmés par le domaine.';
+export const mentionExemple = (boutique) => boutique.mentionExemple || MENTION_EXEMPLE;
+export const aDesPrixExemple = (boutique) => (boutique.produits || []).some((p) => p.visible !== false && p.prixExemple === true && (p.offres || []).some(aUnPrix));
 /** true = disponible, false = épuisé, null = à confirmer. L'offre l'emporte sur le produit. */
 export function dispoOffre(p, o) {
   if (p.disponible === false) return false;
@@ -122,7 +167,8 @@ export function detaillerPanier(boutique) {
     const p = trouverProduit(boutique, l.id);
     const o = p?.offres?.find((x) => x.id === l.offre);
     if (!p || !o || p.visible === false) return null;
-    return { ...l, produit: p, offreObj: o, prixUnitaire: aUnPrix(o) ? o.prix : null, total: aUnPrix(o) ? o.prix * l.qte : null };
+    const info = infoPrix(p, o);
+    return { ...l, produit: p, offreObj: o, info, prixUnitaire: info.base != null ? info.final : null, total: info.base != null ? info.final * l.qte : null, totalBase: info.base != null ? info.base * l.qte : null };
   }).filter(Boolean);
 }
 export function sousTotal(lignes) {
@@ -140,18 +186,23 @@ export function libelleLigne(l, boutique) {
   const o = l.offreObj;
   const offre = o.id === 'pied' ? 'au pied' : `${o.nom}${o.detail ? ` (${o.detail})` : ''}`;
   const prix = l.prixUnitaire == null ? (boutique.libellePrixVide || 'Prix sur demande') : `${formatPrix(l.total, boutique.devise)}`;
-  return `- ${l.produit.nom} — ${offre} × ${l.qte} — ${prix}`;
+  const notes = [];
+  if (l.info?.promo) notes.push(`${texteBadgePromo(l.info)} : au lieu de ${formatPrix(l.totalBase, boutique.devise)}`);
+  if (l.info?.exemple && l.prixUnitaire != null) notes.push('prix d’exemple');
+  return `- ${l.produit.nom} — ${offre} × ${l.qte} — ${prix}${notes.length ? ` (${notes.join(' ; ')})` : ''}`;
 }
 export function messageCommande({ reference, lignes, client, boutique }) {
   const st = sousTotal(lignes);
   const out = [
-    'Bonjour, je souhaite passer une commande au Domaine des Urubés.',
+    'Bonjour, je souhaite passer une commande au Domaine des Ouroubés.',
     `Référence : ${reference}`,
     '',
     'Articles :',
     ...lignes.map((l) => libelleLigne(l, boutique)),
   ];
-  if (st != null) out.push(`Sous-total : ${formatPrix(st, boutique.devise)}`);
+  const exemple = lignes.some((l) => l.info?.exemple && l.prixUnitaire != null);
+  if (st != null) out.push(`Sous-total : ${formatPrix(st, boutique.devise)}${exemple ? ' (prix d’exemple)' : ''}`);
+  if (exemple) out.push(`Mention : ${mentionExemple(boutique)}`);
   out.push('', `Nom : ${client.nom}`, `Téléphone : ${client.tel}`);
   if (client.email) out.push(`E-mail : ${client.email}`);
   out.push(`Mode : ${client.mode === 'livraison' ? 'Livraison' : 'Retrait au domaine'}`, `Commune ou ville : ${client.commune}`);
@@ -194,11 +245,13 @@ export function toast(html) {
 export function carteProduit(p, boutique, prefixe = '') {
   const def = p.offres.find((o) => o.id === p.offreParDefaut) || p.offres[0];
   const d = dispoProduit(p);
-  const pm = prixMin(p);
-  const prix = pm == null ? escapeHtml(boutique.libellePrixVide) : `${p.offres.length > 1 ? 'À partir de ' : ''}${formatPrix(pm, boutique.devise)}`;
+  const { meilleur, unePromo, exemple } = meilleurPrix(p);
+  const prix = meilleur == null ? escapeHtml(boutique.libellePrixVide) : `${p.offres.length > 1 ? 'À partir de ' : ''}${htmlPrix(meilleur, boutique)}`;
+  const ruban = unePromo ? (meilleur && meilleur.promo ? texteBadgePromo(meilleur) : (unePromo.label || 'Promo')) : '';
   const offres = p.categorie === 'plants' ? 'Vendu au pied' : p.offres.map((o) => o.nom).join(' · ');
   const lien = `${prefixe}produit.html?id=${encodeURIComponent(p.id)}${enApercu ? '&apercu=1' : ''}`;
-  return `<li><article class="product-card">
+  return `<li><article class="product-card${unePromo ? ' has-promo' : ''}">
+    ${ruban ? `<span class="ribbon-promo">${escapeHtml(ruban)}</span>` : ''}
     <a class="product-link" href="${lien}">
       ${htmlPhoto(p, { prefixe, sizes: '(min-width: 1100px) 230px, (min-width: 600px) 45vw, 100vw', classe: 'product-img' })}
       <span class="product-body">
@@ -210,6 +263,7 @@ export function carteProduit(p, boutique, prefixe = '') {
     </a>
     <div class="product-foot">
       <p class="price">${prix}</p>
+      ${exemple && meilleur ? '<p class="price-note"><span class="badge-exemple">Prix d’exemple</span></p>' : ''}
       <p class="badge badge-${classeDispo(d)}">${libelleDispo(d)}</p>
       <button type="button" class="btn btn-palm btn-small" data-ajout="${escapeHtml(p.id)}" data-offre="${escapeHtml(def.id)}"${d === false ? ' disabled' : ''} aria-label="Ajouter au panier : ${escapeHtml(p.nom)}, ${escapeHtml(def.nom)}">${d === false ? 'Épuisé' : `Ajouter · ${escapeHtml(def.nom)}`}</button>
     </div>

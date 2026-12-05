@@ -1,12 +1,12 @@
 // Boutique : liste des produits avec recherche, filtres (dans l'URL), tri et compteur de résultats.
 import {
   chargerDonnees, produitsVisibles, nomSousCategorie, nomCategorie, prixMin, aUnPrix, formatPrix,
-  dispoProduit, carteProduit, ajouterAuPanier, quantiteMax, escapeHtml, toast, annoncer, enApercu,
+  dispoProduit, carteProduit, enPromotion, aDesPrixExemple, mentionExemple, ajouterAuPanier, quantiteMax, escapeHtml, toast, annoncer, enApercu,
 } from './shop-core.js';
 
 const $ = (s) => document.querySelector(s);
 let B; let tous = [];
-const etat = { q: '', cat: '', sous: [], offre: [], dispo: '', pmin: '', pmax: '', tri: 'nom' };
+const etat = { q: '', cat: '', sous: [], offre: [], dispo: '', promo: false, pmin: '', pmax: '', tri: 'nom' };
 
 function lireURL() {
   const p = new URLSearchParams(location.search);
@@ -15,6 +15,7 @@ function lireURL() {
   etat.sous = (p.get('sous') || '').split(',').filter(Boolean);
   etat.offre = (p.get('offre') || '').split(',').filter(Boolean);
   etat.dispo = ['disponible', 'a-confirmer'].includes(p.get('dispo')) ? p.get('dispo') : '';
+  etat.promo = p.get('promo') === '1';
   etat.pmin = p.get('pmin') || ''; etat.pmax = p.get('pmax') || '';
   etat.tri = ['nom', 'nom-desc', 'prix', 'prix-desc'].includes(p.get('tri')) ? p.get('tri') : 'nom';
 }
@@ -26,6 +27,7 @@ function ecrireURL() {
   if (etat.sous.length) p.set('sous', etat.sous.join(','));
   if (etat.offre.length) p.set('offre', etat.offre.join(','));
   if (etat.dispo) p.set('dispo', etat.dispo);
+  if (etat.promo) p.set('promo', '1');
   if (etat.pmin) p.set('pmin', etat.pmin);
   if (etat.pmax) p.set('pmax', etat.pmax);
   if (etat.tri !== 'nom') p.set('tri', etat.tri);
@@ -47,6 +49,7 @@ function correspond(p, sauf = '') {
     if (etat.dispo === 'disponible' && d !== true) return false;
     if (etat.dispo === 'a-confirmer' && d !== null) return false;
   }
+  if (sauf !== 'promo' && etat.promo && !enPromotion(p)) return false;
   if (sauf !== 'prix' && (etat.pmin || etat.pmax)) {
     const pm = prixMin(p);
     if (pm == null) return false;
@@ -97,6 +100,9 @@ function rendreFiltres() {
   $('#f-dispo').innerHTML = option('radio', 'dispo', '', 'Toutes', !etat.dispo, baseD.length)
     + option('radio', 'dispo', 'disponible', 'Disponible', etat.dispo === 'disponible', baseD.filter((p) => dispoProduit(p) === true).length)
     + option('radio', 'dispo', 'a-confirmer', 'À confirmer', etat.dispo === 'a-confirmer', baseD.filter((p) => dispoProduit(p) === null).length);
+  // promotions
+  const basePromo = nb('promo');
+  $('#f-promo').innerHTML = option('checkbox', 'promo', '1', 'En promotion', etat.promo, basePromo.filter(enPromotion).length);
   // prix : seulement si au moins un prix est renseigné
   const avecPrix = tous.some((p) => p.offres.some(aUnPrix));
   $('#f-prix').innerHTML = avecPrix
@@ -115,6 +121,7 @@ function puces() {
   etat.sous.forEach((s) => l.push(['sous', s, nomSousCategorie(B, s)]));
   etat.offre.forEach((s) => l.push(['offre', s, B.typesOffres.find((t) => t.id === s)?.nom || s]));
   if (etat.dispo) l.push(['dispo', '', etat.dispo === 'disponible' ? 'Disponible' : 'À confirmer']);
+  if (etat.promo) l.push(['promo', '', 'En promotion']);
   if (etat.pmin) l.push(['pmin', '', `≥ ${formatPrix(Number(etat.pmin), B.devise)}`]);
   if (etat.pmax) l.push(['pmax', '', `≤ ${formatPrix(Number(etat.pmax), B.devise)}`]);
   $('#filtres-actifs').innerHTML = l.map(([k, v, t]) => `<button type="button" class="chip chip-x" data-k="${k}" data-v="${escapeHtml(v)}" aria-label="Retirer le filtre ${escapeHtml(t)}">${escapeHtml(t)} <span aria-hidden="true">×</span></button>`).join('')
@@ -139,20 +146,21 @@ function brancher() {
     if (t.name === 'cat') { etat.cat = t.value; etat.sous = etat.sous.filter((s) => !etat.cat || B.categories.find((c) => c.id === etat.cat).sousCategories.some((x) => x.id === s)); }
     if (t.name === 'sous' || t.name === 'offre') etat[t.name] = [...form.querySelectorAll(`input[name=${t.name}]:checked`)].map((x) => x.value);
     if (t.name === 'dispo') etat.dispo = t.value;
+    if (t.name === 'promo') etat.promo = t.checked;
     if (t.name === 'pmin' || t.name === 'pmax') etat[t.name] = t.value.replace(/\D/g, '');
     rendre();
   });
   let tempo;
   $('#f-q').addEventListener('input', (e) => { clearTimeout(tempo); tempo = setTimeout(() => { etat.q = e.target.value.trim(); rendre(); }, 200); });
   $('#f-tri').addEventListener('change', (e) => { etat.tri = e.target.value; rendre(); });
-  const reset = () => { Object.assign(etat, { q: '', cat: '', sous: [], offre: [], dispo: '', pmin: '', pmax: '', tri: 'nom' }); rendre(); annoncer('Filtres effacés'); };
+  const reset = () => { Object.assign(etat, { q: '', cat: '', sous: [], offre: [], dispo: '', promo: false, pmin: '', pmax: '', tri: 'nom' }); rendre(); annoncer('Filtres effacés'); };
   $('#f-reset').addEventListener('click', reset);
   $('#vide-reset').addEventListener('click', reset);
   $('#filtres-actifs').addEventListener('click', (e) => {
     const b = e.target.closest('[data-k]'); if (!b) return;
     const { k, v } = b.dataset;
     if (k === '*') return reset();
-    if (Array.isArray(etat[k])) etat[k] = etat[k].filter((x) => x !== v); else etat[k] = '';
+    if (Array.isArray(etat[k])) etat[k] = etat[k].filter((x) => x !== v); else etat[k] = k === 'promo' ? false : '';
     if (k === 'cat') etat.sous = [];
     rendre();
   });
@@ -180,5 +188,6 @@ function brancher() {
     return;
   }
   tous = produitsVisibles(B);
+  { const n = document.getElementById('note-exemple'); if (n && aDesPrixExemple(B)) { n.textContent = mentionExemple(B); n.hidden = false; } }
   lireURL(); brancher(); rendre();
 })();

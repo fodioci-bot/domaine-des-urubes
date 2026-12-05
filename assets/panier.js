@@ -1,7 +1,7 @@
 // Panier et commande en étapes : panier → coordonnées → retrait ou livraison → récapitulatif → WhatsApp / copier.
 import {
   chargerDonnees, detaillerPanier, sousTotal, formatPrix, changerQuantite, retirerDuPanier, viderPanier, quantiteMax,
-  htmlPhoto, escapeHtml, referenceCommande, messageCommande, lienWhatsApp, enregistrerCommandeLocale, telephoneValide, annoncer,
+  htmlPhoto, escapeHtml, htmlPrix, htmlBadgesPrix, texteBadgePromo, mentionExemple, referenceCommande, messageCommande, lienWhatsApp, enregistrerCommandeLocale, telephoneValide, annoncer,
 } from './shop-core.js';
 
 const $ = (s) => document.querySelector(s);
@@ -19,13 +19,20 @@ function aller(e, push = true) {
   rendre(true);
 }
 const prixTxt = (v) => (v == null ? escapeHtml(B.libellePrixVide) : formatPrix(v, B.devise));
+const totalLigne = (l) => (l.total == null ? prixTxt(null) : l.info.promo ? `<span class="sr-only">Prix initial </span><s class="prix-barre">${formatPrix(l.totalBase, B.devise)}</s> <span class="sr-only">Prix promotionnel </span><strong class="prix-promo">${formatPrix(l.total, B.devise)}</strong>` : formatPrix(l.total, B.devise));
+const aExemple = (lignes) => lignes.some((l) => l.info.exemple && l.total != null);
+const noteExemple = (lignes) => (aExemple(lignes) ? `<p class="note-exemple">${escapeHtml(mentionExemple(B))}</p>` : '');
+
+const economie = (lignes) => lignes.reduce((s, l) => s + (l.total != null && l.info.promo ? l.totalBase - l.total : 0), 0);
 
 function resume(lignes) {
   const st = sousTotal(lignes);
   const n = lignes.reduce((s, l) => s + l.qte, 0);
   $('#resume').innerHTML = `<h2 class="h3">Résumé</h2>
     <p>${n} article${n > 1 ? 's' : ''}</p>
-    <dl class="sum-dl"><dt>Sous-total</dt><dd>${st == null ? `${escapeHtml(B.libellePrixVide)}<br><span class="hint">Le total s’affiche quand tous les articles ont un prix.</span>` : formatPrix(st, B.devise)}</dd></dl>
+    <dl class="sum-dl"><dt>Sous-total</dt><dd>${st == null ? `${escapeHtml(B.libellePrixVide)}<br><span class="hint">Le total s’affiche quand tous les articles ont un prix.</span>` : formatPrix(st, B.devise)}${st != null && aExemple(lignes) ? ' <span class="badge-exemple">Prix d’exemple</span>' : ''}</dd>
+      ${economie(lignes) ? `<dt>Promotions</dt><dd class="eco">− ${formatPrix(economie(lignes), B.devise)}</dd>` : ''}</dl>
+    ${noteExemple(lignes)}
     <p class="pay-note"><strong>${escapeHtml(B.mentionPaiement)}</strong></p>
     <p class="hint">Pas de paiement en ligne. La commande est envoyée au domaine par WhatsApp&nbsp;; il vous rappelle pour confirmer le prix, la disponibilité et le rendez-vous.</p>`;
 }
@@ -49,16 +56,17 @@ function vuePanier(lignes) {
       const offre = l.offreObj.id === 'pied' ? 'Au pied' : `${l.offreObj.nom}${l.offreObj.detail ? ` (${l.offreObj.detail})` : ''}`;
       return `<li class="cart-line" data-id="${escapeHtml(l.id)}" data-offre="${escapeHtml(l.offre)}">
         <a href="produit.html?id=${encodeURIComponent(l.id)}" class="cart-thumb" tabindex="-1" aria-hidden="true">${htmlPhoto(l.produit, { sizes: '96px' })}</a>
-        <div class="cart-info"><a href="produit.html?id=${encodeURIComponent(l.id)}"><strong>${escapeHtml(l.produit.nom)}</strong></a><br><span class="hint">${escapeHtml(offre)}</span>${l.prixUnitaire == null ? '' : `<br><span class="price">${formatPrix(l.prixUnitaire, B.devise)} l’unité</span>`}</div>
+        <div class="cart-info"><a href="produit.html?id=${encodeURIComponent(l.id)}"><strong>${escapeHtml(l.produit.nom)}</strong></a><br><span class="hint">${escapeHtml(offre)}</span>${l.prixUnitaire == null ? '' : `<br><span class="price">${htmlPrix(l.info, B)} l’unité</span>`}${htmlBadgesPrix(l.info) ? `<br>${htmlBadgesPrix(l.info)}` : ''}</div>
         <div class="cart-qty stepper-controls">
           <button type="button" class="cart-minus" aria-label="Diminuer la quantité de ${escapeHtml(l.produit.nom)}">−</button>
           <input type="number" class="qty-input cart-input" min="1" max="${max}" value="${l.qte}" aria-label="Quantité de ${escapeHtml(l.produit.nom)}">
           <button type="button" class="cart-plus" aria-label="Augmenter la quantité de ${escapeHtml(l.produit.nom)}"${l.qte >= max ? ' disabled' : ''}>+</button>
         </div>
-        <p class="cart-total">${prixTxt(l.total)}</p>
+        <p class="cart-total">${totalLigne(l)}</p>
         <button type="button" class="linkish cart-remove" aria-label="Retirer ${escapeHtml(l.produit.nom)} du panier">Retirer</button>
       </li>`;
     }).join('')}</ul>
+    ${noteExemple(lignes)}
     <div class="step-actions"><a class="btn btn-ghost" href="boutique.html">Continuer mes achats</a><button type="button" class="btn btn-palm" data-aller="coordonnees">Passer la commande</button></div>
     <p><button type="button" class="linkish" id="vider">Vider le panier</button></p>`;
 }
@@ -91,14 +99,15 @@ function vueRecap(lignes) {
   return `<h2>Récapitulatif</h2>
     <p>Référence de la commande&nbsp;:</p><p class="reference" id="order-ref">${escapeHtml(reference)}</p>
     <dl class="recap-dl">
-      <dt>Articles</dt><dd><ul class="plain">${lignes.map((l) => `<li>${escapeHtml(l.produit.nom)} — ${escapeHtml(l.offreObj.id === 'pied' ? 'au pied' : l.offreObj.nom)} × ${l.qte} — ${prixTxt(l.total)}</li>`).join('')}</ul></dd>
-      <dt>Sous-total</dt><dd>${prixTxt(sousTotal(lignes))}</dd>
+      <dt>Articles</dt><dd><ul class="plain">${lignes.map((l) => `<li>${escapeHtml(l.produit.nom)} — ${escapeHtml(l.offreObj.id === 'pied' ? 'au pied' : l.offreObj.nom)} × ${l.qte} — ${totalLigne(l)}${l.info.promo ? ` <span class="badge-promo">${escapeHtml(texteBadgePromo(l.info))}</span>` : ''}${l.info.exemple && l.total != null ? ' <span class="badge-exemple">Prix d’exemple</span>' : ''}</li>`).join('')}</ul></dd>
+      <dt>Sous-total</dt><dd>${prixTxt(sousTotal(lignes))}${aExemple(lignes) ? ' (prix d’exemple)' : ''}</dd>
       <dt>Nom</dt><dd>${escapeHtml(client.nom)}</dd>
       <dt>Téléphone</dt><dd>${escapeHtml(client.tel)}</dd>
       ${client.email ? `<dt>E-mail</dt><dd>${escapeHtml(client.email)}</dd>` : ''}
       <dt>Mode</dt><dd>${client.mode === 'livraison' ? 'Livraison' : 'Retrait au domaine'} — ${escapeHtml(client.commune)}</dd>
       ${client.note ? `<dt>Note</dt><dd>${escapeHtml(client.note)}</dd>` : ''}
     </dl>
+    ${noteExemple(lignes)}
     <p class="pay-note"><strong>${escapeHtml(B.mentionPaiement)}</strong></p>
     <div class="step-actions">
       ${wa ? `<a class="btn btn-palm" id="order-whatsapp" href="${wa}" target="_blank" rel="noopener">Envoyer la commande sur WhatsApp</a>` : '<p class="status-warn">Le numéro WhatsApp du domaine n’est pas encore configuré. Copiez la commande et envoyez-la par téléphone ou par e-mail.</p>'}
@@ -123,7 +132,7 @@ function rendre(focus = false) {
   root.innerHTML = e === 'panier' ? vuePanier(lignes) : e === 'coordonnees' ? vueCoord() : e === 'mode' ? vueMode() : vueRecap(lignes);
   if (e === 'recap') {
     const msg = messageCommande({ reference, lignes, client, boutique: B });
-    const log = () => enregistrerCommandeLocale({ reference, date: new Date().toISOString(), client: { ...client }, lignes: lignes.map((l) => ({ id: l.id, nom: l.produit.nom, offre: l.offreObj.nom, qte: l.qte, prix: l.prixUnitaire })), sousTotal: sousTotal(lignes), message: msg });
+    const log = () => enregistrerCommandeLocale({ reference, date: new Date().toISOString(), client: { ...client }, lignes: lignes.map((l) => ({ id: l.id, nom: l.produit.nom, offre: l.offreObj.nom, qte: l.qte, prix: l.prixUnitaire, prixInitial: l.info.base, promo: l.info.promo ? texteBadgePromo(l.info) : null, prixExemple: l.info.exemple })), sousTotal: sousTotal(lignes), message: msg });
     $('#order-whatsapp')?.addEventListener('click', log);
     $('#order-copy').addEventListener('click', async () => {
       log();

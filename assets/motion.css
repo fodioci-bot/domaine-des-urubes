@@ -1,0 +1,44 @@
+/* Animations légères (transform/opacité uniquement). Tout est dans la requête « no-preference » :
+   si l'utilisateur demande moins d'animations, rien ne bouge. */
+@media (prefers-reduced-motion: no-preference) {
+  /* Héros */
+  .hero-svg .sun-rays{transform-box:view-box;transform-origin:430px 110px;animation:tourne 70s linear infinite}
+  .hero-svg .sun-disc{transform-box:fill-box;transform-origin:center;animation:pulse 5s ease-in-out infinite}
+  .hero-svg .frond-a{transform-box:view-box;transform-origin:140px 140px;animation:balance 6s ease-in-out infinite}
+  .hero-svg .frond-b{transform-box:view-box;transform-origin:215px 175px;animation:balance 7.5s ease-in-out -2s infinite}
+  .hero-svg .peacock{animation:balade 5s ease-in-out infinite}
+  .hero-svg .peacock-fan{transform-box:fill-box;transform-origin:50% 100%;animation:roue 9s ease-in-out infinite}
+  .hero-svg .tail-a{transform-box:fill-box;transform-origin:100% 100%;animation:balance 4s ease-in-out infinite}
+  .hero-svg .glint{animation:brille 4s ease-in-out infinite}
+  .hero-svg .glint.g2{animation-delay:-1.3s}.hero-svg .glint.g3{animation-delay:-2.6s}
+  .hero-svg .ripple{transform-box:fill-box;transform-origin:center;animation:onde 4.5s ease-out infinite}
+  .hero-svg.en-pause *{animation-play-state:paused}
+  @keyframes tourne{to{transform:rotate(360deg)}}
+  @keyframes pulse{50%{transform:scale(1.05)}}
+  @keyframes balance{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.4deg)}}
+  @keyframes balade{0%,100%{transform:translate(0,0)}50%{transform:translate(-3px,-2px)}}
+  @keyframes roue{0%,35%{transform:scale(.25);opacity:0}55%,80%{transform:scale(1);opacity:1}100%{transform:scale(.25);opacity:0}}
+  @keyframes brille{0%,100%{opacity:.15;transform:translateX(-5px)}50%{opacity:.95;transform:translateX(5px)}}
+  @keyframes onde{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1.7);opacity:0}}
+
+  /* Apparition au défilement (la classe .motion n'est posée que si les animations sont permises) */
+  .motion .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease var(--d,0ms),transform .55s ease var(--d,0ms)}
+  .motion .reveal.in{opacity:1;transform:none}
+
+  /* Survols */
+  .btn,.pill,.nav-cta{transition:transform .15s ease,box-shadow .15s ease,background-color .15s ease}
+  .btn:hover,.pill:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(23,48,31,.18)}
+  .btn:active,.pill:active{transform:translateY(0)}
+  .product-card,.fun-card{transition:transform .18s ease,box-shadow .18s ease,opacity .55s ease var(--d,0ms)}
+  .product-card:hover,.fun-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(23,48,31,.12)}
+  .motion .reveal.in.product-card:hover,.motion .reveal.in.fun-card:hover{transform:translateY(-3px)}
+
+  /* Rebond du compteur du panier */
+  .bump{animation:rebond .5s cubic-bezier(.3,1.6,.5,1)}
+  @keyframes rebond{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+
+  /* Bouton WhatsApp : petite pulsation discrète */
+  .wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid #25d366;opacity:0;animation:wa-onde 3.6s ease-out 2s infinite}
+  @keyframes wa-onde{0%{transform:scale(1);opacity:.6}70%,100%{transform:scale(1.5);opacity:0}}
+  .carte .pt{transition:transform .15s ease}
+}

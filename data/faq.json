@@ -1,0 +1,71 @@
+{
+  "_lisezmoi": "Questions fréquentes affichées sur contact.html. Modifiable depuis l’interface de gestion (onglet FAQ). Jetons possibles dans les réponses : {whatsapp} (lien WhatsApp), {adresse}, {horaires}, {itineraire}, {prix_visites}, {reserver}, {boutique}. Ne rien inventer : si une information manque, écrire « À préciser, contactez-nous sur {whatsapp}. »",
+  "questions": [
+    {
+      "id": "venir",
+      "question": "Comment venir au domaine ?",
+      "reponse": "Le domaine se trouve à {adresse}. {itineraire} Pour les indications précises d’accès : à préciser, contactez-nous sur {whatsapp}.",
+      "visible": true
+    },
+    {
+      "id": "horaires",
+      "question": "Quels sont les horaires ?",
+      "reponse": "{horaires} Horaires détaillés : à préciser, contactez-nous sur {whatsapp}.",
+      "visible": true
+    },
+    {
+      "id": "tarifs",
+      "question": "Quels sont les tarifs pour les adultes et les enfants ?",
+      "reponse": "Tarifs adultes et enfants : à préciser, contactez-nous sur {whatsapp}.{prix_visites}",
+      "visible": true
+    },
+    {
+      "id": "reserver",
+      "question": "Faut-il réserver ?",
+      "reponse": "Les visites se font sur rendez-vous, et chaque demande est confirmée par le domaine. {reserver}",
+      "visible": true
+    },
+    {
+      "id": "groupes",
+      "question": "Accueillez-vous des groupes et des sorties scolaires ?",
+      "reponse": "La réservation propose une visite de groupe et une visite « Enfants ou sortie scolaire » ; le déroulé se prépare avec le domaine. Nombre maximum de personnes et conditions : à préciser, contactez-nous sur {whatsapp}.",
+      "visible": true
+    },
+    {
+      "id": "repas",
+      "question": "Peut-on prendre un repas ou faire une dégustation ?",
+      "reponse": "Le repas et la dégustation sont proposés comme options à cocher dans la demande de visite, et sont confirmés par le domaine. Carte, prix et horaires : à préciser, contactez-nous sur {whatsapp}.",
+      "visible": true
+    },
+    {
+      "id": "peche",
+      "question": "Peut-on pêcher au bassin ?",
+      "reponse": "Au bassin, la visite peut comprendre le nourrissage des poissons et la pêche, à cocher parmi les options de la demande de visite. Conditions (matériel, âge, tarif) : à préciser, contactez-nous sur {whatsapp}.",
+      "visible": true
+    },
+    {
+      "id": "animaux",
+      "question": "Les animaux de compagnie sont-ils acceptés ?",
+      "reponse": "À préciser, contactez-nous sur {whatsapp}.",
+      "visible": true
+    },
+    {
+      "id": "paiement",
+      "question": "Comment se passe le paiement ?",
+      "reponse": "Il n’y a pas de paiement en ligne sur ce site. Pour la boutique, le paiement se règle à la remise de la commande (retrait ou livraison) après confirmation par le domaine. Pour les visites, le mode de paiement : à préciser, contactez-nous sur {whatsapp}.",
+      "visible": true
+    },
+    {
+      "id": "couples",
+      "question": "Puis-je commander des oiseaux en couple ?",
+      "reponse": "Oui, selon les espèces, les oiseaux sont proposés en couple (1 mâle + 1 femelle), parfois en trio ou en sujet seul : choisissez l’offre sur la fiche produit. La disponibilité et le prix sont confirmés par le domaine. {boutique}",
+      "visible": true
+    },
+    {
+      "id": "livraison",
+      "question": "Livrez-vous les plants ?",
+      "reponse": "Le panier propose le retrait ou la livraison, et les conditions et frais sont confirmés par le domaine selon la commune. Zones et frais de livraison : à préciser, contactez-nous sur {whatsapp}.",
+      "visible": true
+    }
+  ]
+}

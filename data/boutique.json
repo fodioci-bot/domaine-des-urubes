@@ -1,5 +1,5 @@
 {
-  "_lisezmoi": "Catalogue de la boutique (oiseaux et plants). Modifiable depuis admin/index.html ou directement ici. \"prix\" : montant en FCFA sans espace (ex. 15000) ou null pour « Prix sur demande ». \"disponible\" : true = disponible, false = épuisé, null = à confirmer. \"stock\" : quantité maximale commandable ou null. \"visible\": false masque le produit (indiquer la raison dans \"motifMasquage\"). Guide : README.md.",
+  "_lisezmoi": "Catalogue de la boutique (oiseaux et plants). Modifiable depuis admin/index.html ou directement ici. \"prix\" : montant en FCFA sans espace (ex. 15000) ou null pour « Prix sur demande ». \"disponible\" : true = disponible, false = épuisé, null = à confirmer. \"stock\" : quantité maximale commandable ou null. \"visible\": false masque le produit (indiquer la raison dans \"motifMasquage\"). Guide : README.md. PRIX D’EXEMPLE : \"prixExemple\": true sur un produit = prix factices pour la maquette (affichés comme tels). PROMOTION : \"promo\" sur un produit (toutes ses offres) ou sur une offre : {\"active\": true, \"type\": \"pourcentage\" ou \"prix\", \"pourcentage\": 15 ou \"prixPromo\": 2500, \"label\": \"Promo\", \"dateDebut\": \"AAAA-MM-JJ\" (facultatif), \"dateFin\": \"AAAA-MM-JJ\" (facultatif)}. Hors des dates, la promotion disparaît toute seule.",
   "version": 2,
   "devise": "FCFA",
   "libellePrixVide": "Prix sur demande",
@@ -102,7 +102,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 180000,
           "disponible": null,
           "stock": null
         },
@@ -110,7 +110,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 261000,
           "disponible": null,
           "stock": null
         },
@@ -118,7 +118,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 99000,
           "disponible": null,
           "stock": null
         }
@@ -127,7 +127,16 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true,
+      "promo": {
+        "active": true,
+        "type": "pourcentage",
+        "pourcentage": 15,
+        "label": "Promo",
+        "dateDebut": "2026-12-01",
+        "dateFin": "2027-01-15"
+      }
     },
     {
       "id": "faisan",
@@ -162,7 +171,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 60000,
           "disponible": null,
           "stock": null
         },
@@ -170,7 +179,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 87000,
           "disponible": null,
           "stock": null
         },
@@ -178,7 +187,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 33000,
           "disponible": null,
           "stock": null
         }
@@ -187,7 +196,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "pintade-vulturine",
@@ -222,7 +232,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 120000,
           "disponible": null,
           "stock": null
         },
@@ -230,7 +240,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 66000,
           "disponible": null,
           "stock": null
         }
@@ -239,7 +249,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "canard-mandarin",
@@ -274,7 +285,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 45000,
           "disponible": null,
           "stock": null
         },
@@ -282,7 +293,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 25000,
           "disponible": null,
           "stock": null
         }
@@ -291,7 +302,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "canard-de-barbarie",
@@ -326,7 +338,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 25000,
           "disponible": null,
           "stock": null
         },
@@ -334,7 +346,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 36000,
           "disponible": null,
           "stock": null
         },
@@ -342,7 +354,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 14000,
           "disponible": null,
           "stock": null
         }
@@ -351,7 +363,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "oie",
@@ -386,7 +399,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 40000,
           "disponible": null,
           "stock": null
         },
@@ -394,7 +407,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 58000,
           "disponible": null,
           "stock": null
         },
@@ -402,7 +415,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 22000,
           "disponible": null,
           "stock": null
         }
@@ -411,7 +424,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "dindon",
@@ -506,7 +520,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 200000,
           "disponible": null,
           "stock": null
         },
@@ -514,7 +528,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 290000,
           "disponible": null,
           "stock": null
         },
@@ -522,7 +536,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 110000,
           "disponible": null,
           "stock": null
         }
@@ -531,7 +545,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "yokohama",
@@ -566,7 +581,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 90000,
           "disponible": null,
           "stock": null
         },
@@ -574,7 +589,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 130500,
           "disponible": null,
           "stock": null
         },
@@ -582,7 +597,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 49500,
           "disponible": null,
           "stock": null
         }
@@ -591,7 +606,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "soie",
@@ -626,7 +642,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 45000,
           "disponible": null,
           "stock": null
         },
@@ -634,7 +650,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 65000,
           "disponible": null,
           "stock": null
         },
@@ -642,7 +658,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 25000,
           "disponible": null,
           "stock": null
         }
@@ -651,7 +667,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "showgirl",
@@ -727,7 +744,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 40000,
           "disponible": null,
           "stock": null
         },
@@ -735,7 +752,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 58000,
           "disponible": null,
           "stock": null
         },
@@ -743,7 +760,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 22000,
           "disponible": null,
           "stock": null
         }
@@ -752,7 +769,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "sebright",
@@ -787,7 +805,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 80000,
           "disponible": null,
           "stock": null
         },
@@ -795,7 +813,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 116000,
           "disponible": null,
           "stock": null
         },
@@ -803,7 +821,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 44000,
           "disponible": null,
           "stock": null
         }
@@ -812,7 +830,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "padoue",
@@ -847,7 +866,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 85000,
           "disponible": null,
           "stock": null
         },
@@ -855,7 +874,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 123000,
           "disponible": null,
           "stock": null
         },
@@ -863,7 +882,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 47000,
           "disponible": null,
           "stock": null
         }
@@ -872,7 +891,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "wyandotte-naine",
@@ -907,7 +927,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 45000,
           "disponible": null,
           "stock": null
         },
@@ -915,7 +935,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 65000,
           "disponible": null,
           "stock": null
         },
@@ -923,7 +943,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 25000,
           "disponible": null,
           "stock": null
         }
@@ -932,7 +952,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "faverolles-naine",
@@ -967,7 +988,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 60000,
           "disponible": null,
           "stock": null
         },
@@ -975,7 +996,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 87000,
           "disponible": null,
           "stock": null
         },
@@ -983,7 +1004,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 33000,
           "disponible": null,
           "stock": null
         }
@@ -992,7 +1013,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "sussex",
@@ -1027,7 +1049,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 40000,
           "disponible": null,
           "stock": null
         },
@@ -1035,7 +1057,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 58000,
           "disponible": null,
           "stock": null
         },
@@ -1043,7 +1065,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 22000,
           "disponible": null,
           "stock": null
         }
@@ -1052,7 +1074,16 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true,
+      "promo": {
+        "active": true,
+        "type": "pourcentage",
+        "pourcentage": 20,
+        "label": "Promo",
+        "dateDebut": "",
+        "dateFin": ""
+      }
     },
     {
       "id": "pekin",
@@ -1087,7 +1118,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 35000,
           "disponible": null,
           "stock": null
         },
@@ -1095,7 +1126,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 51000,
           "disponible": null,
           "stock": null
         },
@@ -1103,7 +1134,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 19000,
           "disponible": null,
           "stock": null
         }
@@ -1112,7 +1143,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "orpington",
@@ -1147,7 +1179,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 55000,
           "disponible": null,
           "stock": null
         },
@@ -1155,7 +1187,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 80000,
           "disponible": null,
           "stock": null
         },
@@ -1163,7 +1195,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 30500,
           "disponible": null,
           "stock": null
         }
@@ -1172,7 +1204,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "ayam-cemani",
@@ -1207,15 +1240,23 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 150000,
           "disponible": null,
-          "stock": null
+          "stock": null,
+          "promo": {
+            "active": true,
+            "type": "pourcentage",
+            "pourcentage": 10,
+            "label": "Promo",
+            "dateDebut": "",
+            "dateFin": "2026-12-31"
+          }
         },
         {
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 217500,
           "disponible": null,
           "stock": null
         },
@@ -1223,7 +1264,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 82500,
           "disponible": null,
           "stock": null
         }
@@ -1232,7 +1273,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "appenzeller",
@@ -1267,7 +1309,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 65000,
           "disponible": null,
           "stock": null
         },
@@ -1275,7 +1317,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 94000,
           "disponible": null,
           "stock": null
         },
@@ -1283,7 +1325,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 36000,
           "disponible": null,
           "stock": null
         }
@@ -1292,7 +1334,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "barbu-de-watermael",
@@ -1327,7 +1370,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 70000,
           "disponible": null,
           "stock": null
         },
@@ -1335,7 +1378,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 101500,
           "disponible": null,
           "stock": null
         },
@@ -1343,7 +1386,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 38500,
           "disponible": null,
           "stock": null
         }
@@ -1352,7 +1395,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "sabelpoot",
@@ -1387,7 +1431,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 70000,
           "disponible": null,
           "stock": null
         },
@@ -1395,7 +1439,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 101500,
           "disponible": null,
           "stock": null
         },
@@ -1403,7 +1447,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 38500,
           "disponible": null,
           "stock": null
         }
@@ -1412,7 +1456,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "houdan",
@@ -1447,7 +1492,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 75000,
           "disponible": null,
           "stock": null
         },
@@ -1455,7 +1500,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 109000,
           "disponible": null,
           "stock": null
         },
@@ -1463,7 +1508,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 41000,
           "disponible": null,
           "stock": null
         }
@@ -1472,7 +1517,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "vorwerk",
@@ -1507,7 +1553,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 55000,
           "disponible": null,
           "stock": null
         },
@@ -1515,7 +1561,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 80000,
           "disponible": null,
           "stock": null
         },
@@ -1523,7 +1569,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 30500,
           "disponible": null,
           "stock": null
         }
@@ -1532,7 +1578,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "cream-legbar",
@@ -1567,7 +1614,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 60000,
           "disponible": null,
           "stock": null
         },
@@ -1575,7 +1622,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 87000,
           "disponible": null,
           "stock": null
         },
@@ -1583,7 +1630,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 33000,
           "disponible": null,
           "stock": null
         }
@@ -1592,7 +1639,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "combattant-anglais",
@@ -1687,7 +1735,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 75000,
           "disponible": null,
           "stock": null
         },
@@ -1695,7 +1743,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 109000,
           "disponible": null,
           "stock": null
         },
@@ -1703,7 +1751,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 41000,
           "disponible": null,
           "stock": null
         }
@@ -1712,7 +1760,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "araucana",
@@ -1747,7 +1796,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 70000,
           "disponible": null,
           "stock": null
         },
@@ -1755,7 +1804,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 101500,
           "disponible": null,
           "stock": null
         },
@@ -1763,7 +1812,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 38500,
           "disponible": null,
           "stock": null
         }
@@ -1772,7 +1821,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "brahma",
@@ -1807,7 +1857,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 60000,
           "disponible": null,
           "stock": null
         },
@@ -1815,7 +1865,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 87000,
           "disponible": null,
           "stock": null
         },
@@ -1823,7 +1873,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 33000,
           "disponible": null,
           "stock": null
         }
@@ -1832,7 +1882,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "janze",
@@ -1867,7 +1918,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 65000,
           "disponible": null,
           "stock": null
         },
@@ -1875,7 +1926,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 94000,
           "disponible": null,
           "stock": null
         },
@@ -1883,7 +1934,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 36000,
           "disponible": null,
           "stock": null
         }
@@ -1892,7 +1943,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "suedoise-a-fleurs",
@@ -1927,7 +1979,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 70000,
           "disponible": null,
           "stock": null
         },
@@ -1935,7 +1987,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 101500,
           "disponible": null,
           "stock": null
         },
@@ -1943,7 +1995,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 38500,
           "disponible": null,
           "stock": null
         }
@@ -1952,7 +2004,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "coucou-de-rennes",
@@ -1987,7 +2040,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 40000,
           "disponible": null,
           "stock": null
         },
@@ -1995,7 +2048,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 58000,
           "disponible": null,
           "stock": null
         },
@@ -2003,7 +2056,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 22000,
           "disponible": null,
           "stock": null
         }
@@ -2012,7 +2065,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "olivette",
@@ -2072,7 +2126,7 @@
           "id": "couple",
           "nom": "Couple",
           "detail": "1 mâle + 1 femelle",
-          "prix": null,
+          "prix": 65000,
           "disponible": null,
           "stock": null
         },
@@ -2080,7 +2134,7 @@
           "id": "trio",
           "nom": "Trio",
           "detail": "1 mâle + 2 femelles",
-          "prix": null,
+          "prix": 94000,
           "disponible": null,
           "stock": null
         },
@@ -2088,7 +2142,7 @@
           "id": "sujet",
           "nom": "Sujet seul",
           "detail": "1 oiseau",
-          "prix": null,
+          "prix": 36000,
           "disponible": null,
           "stock": null
         }
@@ -2097,7 +2151,8 @@
       "quantiteMax": 10,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "frisee",
@@ -2436,7 +2491,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 8000,
           "disponible": null,
           "stock": null
         }
@@ -2445,7 +2500,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "calamondin-citronnier-chinois",
@@ -2481,7 +2537,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -2490,7 +2546,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "combava",
@@ -2526,7 +2583,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4000,
           "disponible": null,
           "stock": null
         }
@@ -2535,7 +2592,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "kumquat",
@@ -2571,7 +2629,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4000,
           "disponible": null,
           "stock": null
         }
@@ -2580,7 +2638,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "main-de-bouddha",
@@ -2616,7 +2675,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 8000,
           "disponible": null,
           "stock": null
         }
@@ -2625,7 +2684,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "volkameriana-citronnier-volkamer",
@@ -2661,7 +2721,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -2670,7 +2730,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "limequat",
@@ -2706,7 +2767,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4500,
           "disponible": null,
           "stock": null
         }
@@ -2715,7 +2776,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "citron-meyer",
@@ -2751,7 +2813,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4500,
           "disponible": null,
           "stock": null
         }
@@ -2760,7 +2822,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "lime-de-tahiti",
@@ -2796,7 +2859,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -2805,7 +2868,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "pomelo",
@@ -2841,7 +2905,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4000,
           "disponible": null,
           "stock": null
         }
@@ -2850,7 +2914,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "pamplemoussier",
@@ -2886,7 +2951,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -2895,7 +2960,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "clementine",
@@ -2931,7 +2997,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4000,
           "disponible": null,
           "stock": null
         }
@@ -2940,7 +3006,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "mandarine",
@@ -2976,7 +3043,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -2985,7 +3052,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "tangelo",
@@ -3021,7 +3089,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4500,
           "disponible": null,
           "stock": null
         }
@@ -3030,7 +3098,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "orange",
@@ -3066,16 +3135,25 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3000,
           "disponible": null,
-          "stock": null
+          "stock": null,
+          "promo": {
+            "active": true,
+            "type": "prix",
+            "prixPromo": 2500,
+            "label": "Promo",
+            "dateDebut": "",
+            "dateFin": ""
+          }
         }
       ],
       "offreParDefaut": "pied",
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "orange-panachee",
@@ -3137,7 +3215,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 6000,
           "disponible": null,
           "stock": null
         }
@@ -3146,7 +3224,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "chat-noir-tamarinier-noir",
@@ -3227,7 +3306,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 5000,
           "disponible": null,
           "stock": null
         }
@@ -3236,7 +3315,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "fromager",
@@ -3272,7 +3352,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -3281,7 +3361,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "baobab",
@@ -3317,7 +3398,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 7000,
           "disponible": null,
           "stock": null
         }
@@ -3326,7 +3407,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "ake-ackee-aki",
@@ -3407,7 +3489,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4000,
           "disponible": null,
           "stock": null
         }
@@ -3416,7 +3498,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "karite",
@@ -3452,7 +3535,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 5000,
           "disponible": null,
           "stock": null
         }
@@ -3461,7 +3544,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "koto",
@@ -3613,7 +3697,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -3622,7 +3706,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "grumichama-gumichama",
@@ -3703,7 +3788,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3000,
           "disponible": null,
           "stock": null
         }
@@ -3712,7 +3797,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "goyavier-varietes-a-preciser",
@@ -3748,7 +3834,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3000,
           "disponible": null,
           "stock": null
         }
@@ -3757,7 +3843,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "safou-prunier-safou",
@@ -3793,7 +3880,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -3802,7 +3889,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "pomme-a-clarifier",
@@ -3883,7 +3971,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4000,
           "disponible": null,
           "stock": null
         }
@@ -3892,7 +3980,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "corossolier-batard",
@@ -4018,7 +4107,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 5000,
           "disponible": null,
           "stock": null
         }
@@ -4027,7 +4116,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "mirabelle",
@@ -4108,7 +4198,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3500,
           "disponible": null,
           "stock": null
         }
@@ -4117,7 +4207,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "anacardier",
@@ -4153,7 +4244,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 3000,
           "disponible": null,
           "stock": null
         }
@@ -4162,7 +4253,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "avocatier-varietes-a-preciser",
@@ -4198,7 +4290,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4500,
           "disponible": null,
           "stock": null
         }
@@ -4207,7 +4299,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "corossol-corossolier-ordinaire",
@@ -4243,7 +4336,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4000,
           "disponible": null,
           "stock": null
         }
@@ -4252,7 +4345,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "coeur-de-boeuf",
@@ -4288,7 +4382,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 4000,
           "disponible": null,
           "stock": null
         }
@@ -4297,7 +4391,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "ananas-varietes-a-preciser",
@@ -4333,7 +4428,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 1500,
           "disponible": null,
           "stock": null
         }
@@ -4342,7 +4437,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "pomme-caimite-pomme-au-lait",
@@ -4378,7 +4474,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 5000,
           "disponible": null,
           "stock": null
         }
@@ -4387,7 +4483,8 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     },
     {
       "id": "jaboticaba",
@@ -4423,7 +4520,7 @@
           "id": "pied",
           "nom": "Au pied",
           "detail": "1 plant",
-          "prix": null,
+          "prix": 6000,
           "disponible": null,
           "stock": null
         }
@@ -4432,7 +4529,9 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": true,
-      "motifMasquage": ""
+      "motifMasquage": "",
+      "prixExemple": true
     }
-  ]
+  ],
+  "mentionExemple": "Prix donnés à titre d’exemple pour la maquette, tarifs réels confirmés par le domaine."
 }

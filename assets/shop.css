@@ -101,3 +101,16 @@
   .cart-thumb img,.cart-thumb .photo-vide{width:64px;height:64px}
   .cart-remove{justify-self:start}
 }
+
+/* Prix d'exemple et promotions */
+.prix-barre{color:var(--muted);font-weight:500;text-decoration:line-through;text-decoration-thickness:2px;margin-right:.25em}
+.prix-promo{color:#b3261e;font-weight:800}
+.badge-promo{display:inline-block;background:#b3261e;color:#fff;font-weight:800;font-size:13px;line-height:1;padding:5px 9px;border-radius:999px;white-space:nowrap}
+.badge-exemple{display:inline-block;background:#fff6d6;color:#6b4a00;border:1px dashed #c9a227;font-weight:700;font-size:12px;line-height:1;padding:4px 8px;border-radius:999px;white-space:nowrap}
+.price-note{margin:2px 0 6px}
+.note-exemple{background:#fff6d6;border:1px dashed #c9a227;border-radius:12px;padding:10px 14px;color:#5c4300;font-size:15px;margin:12px 0}
+.product-card{position:relative}
+.ribbon-promo{position:absolute;top:10px;left:10px;z-index:2;background:#b3261e;color:#fff;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px;box-shadow:0 3px 8px rgba(0,0,0,.25);pointer-events:none}
+.offer-side .badge-promo,.offer-side .badge-exemple{margin-top:4px}
+.eco{color:#b3261e;font-weight:800}
+.toast{bottom:92px}

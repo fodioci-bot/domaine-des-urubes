@@ -3,33 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gestion (maquette) — Domaine des Urubés</title>
+  <title>Gestion (maquette) — Domaine des Ouroubés</title>
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.github.com; frame-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'">
   <meta name="theme-color" content="#1f5130">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/main-BfYUkvkQ.css">
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/shop.css">
   <link rel="stylesheet" href="admin.css">
-  <script type="module" src="admin.js"></script>
+  <script type="module" src="auth.js"></script>
 </head>
 <body class="admin">
-  <a class="skip" href="#contenu">Aller au contenu</a>
+  <a class="skip" href="#login">Aller au contenu</a>
+  <div id="app"></div>
+  <main id="login" class="login-main" tabindex="-1">
+    <div class="login-card panel">
+      <p class="kicker">Gestion · démo</p>
+      <h1 class="h1-login">Connexion</h1>
+      <p class="hint" id="login-intro">Accès réservé à la gestion du site. Connexion de démonstration, vérifiée dans le navigateur.</p>
+      <form id="login-form" novalidate autocomplete="on">
+        <div class="field"><label for="l-email">E-mail</label><input id="l-email" name="email" type="email" autocomplete="username" inputmode="email" required></div>
+        <div class="field"><label for="l-pass">Mot de passe</label><input id="l-pass" name="password" type="password" autocomplete="current-password" required></div>
+        <p class="error" id="l-err" role="alert" hidden></p>
+        <button type="submit" class="btn btn-palm btn-wide" id="l-ok">Se connecter</button>
+      </form>
+      <p class="hint small">La session reste dans cet onglet et se ferme après 30 minutes d’inactivité.</p>
+    </div>
+  </main>
+  <footer class="site-footer" id="admin-footer">
+    <div class="wrap footer-grid">
+      <div><p class="footer-name">Domaine des Ouroubés</p><p>Gestion du site (maquette).</p></div>
+      <nav aria-label="Pied de page"><a href="../credits.html">Crédits photos</a></nav>
+    </div>
+    <div class="wrap">
+      <p class="legal"><span>© <span data-year>2026</span> Domaine des Ouroubés. Tous droits réservés.</span> <span>Site réalisé par FODIO INVEST.</span> <a href="../credits.html">Crédits photos</a></p>
+      <p class="legal">Les textes, illustrations et la conception du site sont protégés. Les photos d’oiseaux et de plants sont des photos d’illustration sous licence libre (auteurs et licences dans les crédits) : elles n’appartiennent pas au domaine. Site sans traceurs.</p>
+    </div>
+  </footer>
+  <template id="app-tpl">
   <header class="top admin-top">
-    <p class="wordmark">Domaine des Urubés <span class="admin-tag">Gestion · maquette</span></p>
+    <p class="wordmark">Domaine des Ouroubés <span class="admin-tag">Gestion · maquette</span></p>
     <p class="admin-state" id="etat-brouillon" role="status" aria-live="polite"></p>
     <a class="cart-btn" href="../index.html" target="_blank" rel="noopener">Voir le site</a>
+    <button type="button" class="cart-btn" id="logout">Se déconnecter</button>
   </header>
   <main id="contenu" class="admin-main">
     <div class="wrap">
       <div class="admin-warning" role="note">
-        <p><strong>Maquette d’interface de gestion.</strong> Cette page n’est liée nulle part et n’est pas indexée, mais elle n’est <strong>pas protégée par un mot de passe</strong>&nbsp;: la vraie protection viendra avec un hébergement doté d’une authentification. Vos modifications restent dans un brouillon sur cet appareil tant que vous ne les téléchargez pas ou ne les publiez pas.</p>
+        <p><strong>Maquette d’interface de gestion, connexion de démonstration.</strong> La connexion est vérifiée dans le navigateur : <strong>elle ne protège pas réellement les données</strong>. Pour la production, utiliser un vrai service d’authentification (Firebase Auth, Cloudflare Access ou Netlify Identity). Vos modifications restent dans un brouillon sur cet appareil tant que vous ne les téléchargez pas ou ne les publiez pas.</p>
       </div>
       <div class="admin-tabs" role="tablist" aria-label="Rubriques de gestion">
         <button type="button" role="tab" id="t-produits" aria-controls="p-produits" aria-selected="true">Produits</button>
         <button type="button" role="tab" id="t-contact" aria-controls="p-contact" aria-selected="false" tabindex="-1">Coordonnées &amp; horaires</button>
         <button type="button" role="tab" id="t-visites" aria-controls="p-visites" aria-selected="false" tabindex="-1">Visites &amp; options</button>
+        <button type="button" role="tab" id="t-faq" aria-controls="p-faq" aria-selected="false" tabindex="-1">FAQ</button>
         <button type="button" role="tab" id="t-apercu" aria-controls="p-apercu" aria-selected="false" tabindex="-1">Aperçu</button>
         <button type="button" role="tab" id="t-publier" aria-controls="p-publier" aria-selected="false" tabindex="-1">Enregistrer &amp; publier</button>
         <button type="button" role="tab" id="t-demo" aria-controls="p-demo" aria-selected="false" tabindex="-1">Commandes &amp; réservations <span class="demo-tag">démo</span></button>
@@ -79,11 +108,18 @@
         <p class="hint" id="v-status" role="status" aria-live="polite"></p>
       </section>
 
+      <section role="tabpanel" id="p-faq" aria-labelledby="t-faq" class="admin-panel" hidden>
+        <h2>Questions fréquentes</h2>
+        <p class="hint">Ces questions s’affichent sur la page Contact. Si une information n’est pas connue, écrivez « À préciser, contactez-nous sur {whatsapp}. » : n’inventez ni tarif, ni horaire, ni règle. Jetons utilisables dans une réponse : <code>{whatsapp}</code>, <code>{adresse}</code>, <code>{horaires}</code>, <code>{itineraire}</code>, <code>{prix_visites}</code>, <code>{reserver}</code>, <code>{boutique}</code>.</p>
+        <div id="faq-liste" class="row-list"></div>
+        <p class="fun-more"><button type="button" class="btn btn-ghost btn-small" id="faq-ajouter">Ajouter une question</button> <a class="btn btn-ghost btn-small" href="../contact.html?apercu=1#faq" target="_blank" rel="noopener">Voir la FAQ avec le brouillon</a></p>
+      </section>
+
       <section role="tabpanel" id="p-apercu" aria-labelledby="t-apercu" class="admin-panel" hidden>
         <h2>Aperçu du brouillon</h2>
         <p class="hint">La boutique s’affiche ici avec vos modifications non publiées (mode <code>?apercu=1</code>, visible seulement sur cet appareil).</p>
         <div class="admin-toolbar">
-          <div class="field"><label for="ap-page">Page</label><select id="ap-page"><option value="boutique.html?apercu=1">Boutique</option><option value="produit">Fiche produit…</option><option value="panier.html?apercu=1">Panier</option></select></div>
+          <div class="field"><label for="ap-page">Page</label><select id="ap-page"><option value="boutique.html?apercu=1">Boutique</option><option value="produit">Fiche produit…</option><option value="panier.html?apercu=1">Panier</option><option value="contact.html?apercu=1#faq">Contact et FAQ</option></select></div>
           <div class="field" id="ap-prod-champ" hidden><label for="ap-prod">Produit</label><select id="ap-prod"></select></div>
           <button type="button" class="btn btn-ghost btn-small" id="ap-recharger">Recharger l’aperçu</button>
           <a class="btn btn-ghost btn-small" id="ap-ouvrir" href="../boutique.html?apercu=1" target="_blank" rel="noopener">Ouvrir dans un onglet</a>
@@ -97,11 +133,11 @@
           <div class="panel">
             <h3>1. Télécharger le JSON</h3>
             <p>Téléchargez le fichier, puis remettez-le dans le dépôt GitHub à la même place (bouton « Add file › Upload files »).</p>
-            <p class="fun-more"><button type="button" class="btn btn-palm btn-small" id="dl-boutique">Télécharger data/boutique.json</button><button type="button" class="btn btn-ghost btn-small" id="dl-config">Télécharger config/site.config.json</button></p>
+            <p class="fun-more"><button type="button" class="btn btn-palm btn-small" id="dl-boutique">Télécharger data/boutique.json</button><button type="button" class="btn btn-ghost btn-small" id="dl-config">Télécharger config/site.config.json</button><button type="button" class="btn btn-ghost btn-small" id="dl-faq">Télécharger data/faq.json</button></p>
           </div>
           <form class="panel" id="f-gh" novalidate autocomplete="off">
-            <h3>2. Publier sur GitHub</h3>
-            <p class="hint">Utilise l’API GitHub avec <strong>votre</strong> jeton personnel (droit « Contents : read and write » sur ce dépôt uniquement). Le jeton reste dans cet onglet (sessionStorage) : il n’est jamais écrit dans le code ni dans le dépôt, et disparaît à la fermeture de l’onglet.</p>
+            <h3>2. Publier sur GitHub <span class="demo-tag">option avancée</span></h3>
+            <p class="hint">Option avancée, distincte de la connexion : utilise l’API GitHub avec <strong>votre</strong> jeton personnel « fine-grained » (ce dépôt uniquement, droit « Contents : read and write », expiration 90 jours). Le jeton reste dans cet onglet (sessionStorage) : il n’est jamais écrit dans le code ni dans le dépôt, et disparaît à la fermeture de l’onglet.</p>
             <div class="grid3">
               <div class="field"><label for="gh-owner">Compte</label><input id="gh-owner" value="fodioci-bot" required></div>
               <div class="field"><label for="gh-repo">Dépôt</label><input id="gh-repo" value="domaine-des-urubes" required></div>
@@ -109,7 +145,7 @@
             </div>
             <div class="field"><label for="gh-token">Jeton personnel GitHub</label><input id="gh-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></div>
             <div class="field"><label for="gh-msg">Message du commit</label><input id="gh-msg" value="Mise à jour depuis l’interface de gestion"></div>
-            <p class="fun-more"><button type="button" class="btn btn-palm btn-small" data-publier="boutique">Publier data/boutique.json</button><button type="button" class="btn btn-ghost btn-small" data-publier="config">Publier config/site.config.json</button><button type="button" class="linkish" id="gh-oublier">Oublier le jeton</button></p>
+            <p class="fun-more"><button type="button" class="btn btn-palm btn-small" data-publier="boutique">Publier data/boutique.json</button><button type="button" class="btn btn-ghost btn-small" data-publier="config">Publier config/site.config.json</button><button type="button" class="btn btn-ghost btn-small" data-publier="faq">Publier data/faq.json</button><button type="button" class="linkish" id="gh-oublier">Oublier le jeton</button></p>
             <p class="hint" id="gh-status" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -130,7 +166,6 @@
       </section>
     </div>
   </main>
-
   <dialog id="edit" aria-labelledby="e-titre">
     <form id="f-prod" method="dialog" novalidate>
       <div class="dialog-head"><h2 id="e-titre">Modifier le produit</h2><button type="button" class="linkish" data-fermer aria-label="Fermer sans enregistrer">Fermer ✕</button></div>
@@ -162,8 +197,10 @@
           </fieldset>
           <fieldset class="fgroup box"><legend>Offres, prix et stock</legend>
             <p class="hint">Prix en FCFA sans espace&nbsp;; laissez vide pour « Prix sur demande ». Stock vide = non suivi.</p>
+            <label class="check"><input type="checkbox" id="e-exemple" name="prixExemple"> Ces prix sont des <strong>prix d’exemple</strong> (maquette) : ils s’affichent avec la mention « Prix d’exemple »</label>
             <div id="e-offres"></div>
             <p class="fun-more"><button type="button" class="btn btn-ghost btn-small" id="e-offre-plus">+ Ajouter une offre</button></p>
+            <div id="e-promo"></div>
             <div class="grid2">
               <div class="field"><label for="e-def">Offre par défaut</label><select id="e-def" name="offreParDefaut"></select></div>
               <div class="field"><label for="e-dispo">Disponibilité du produit</label><select id="e-dispo" name="disponible"><option value="">À confirmer</option><option value="true">Disponible</option><option value="false">Épuisé</option></select></div>
@@ -180,5 +217,6 @@
       <div class="dialog-foot"><button type="button" class="btn btn-ghost" data-fermer>Annuler</button><button type="submit" class="btn btn-palm" id="e-ok">Enregistrer dans le brouillon</button></div>
     </form>
   </dialog>
+  </template>
 </body>
 </html>

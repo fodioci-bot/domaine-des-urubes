@@ -1,29 +1,32 @@
 // Interface de gestion (maquette) : produits, coordonnées, visites, aperçu, téléchargement et publication GitHub.
 // Aucun mot de passe ni jeton dans le code : le jeton GitHub est collé par l'utilisateur et gardé en sessionStorage.
 import {
-  CLE_BROUILLON_BOUTIQUE, CLE_BROUILLON_CONFIG, CLE_COMMANDES, carteProduit, libellePrix, dispoProduit, libelleDispo,
-  classeDispo, htmlPhoto, nomSousCategorie, nomCategorie, escapeHtml,
+  CLE_BROUILLON_BOUTIQUE, CLE_BROUILLON_CONFIG, CLE_BROUILLON_FAQ, CLE_COMMANDES, carteProduit, libellePrix, dispoProduit, libelleDispo,
+  classeDispo, htmlPhoto, infoPrix, promoActive, nomSousCategorie, nomCategorie, escapeHtml,
 } from '../assets/shop-core.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const CLE_JETON = 'urubes.admin.jeton';
 const CLE_RESAS = 'urubes.bookings.v1';
-let B; let C; let enCours = null; // produit édité (copie)
+let B; let C; let F; let enCours = null; // produit édité (copie)
 
 // ---------- chargement et brouillon ----------
 const lire = (k) => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch { return null; } };
 async function charger(forcer = false) {
-  const [b, c] = await Promise.all([
+  const [b, c, f] = await Promise.all([
     fetch('../data/boutique.json', { cache: 'no-store' }).then((r) => r.json()),
     fetch('../config/site.config.json', { cache: 'no-store' }).then((r) => r.json()),
+    fetch('../data/faq.json', { cache: 'no-store' }).then((r) => r.json()),
   ]);
   const db = forcer ? null : lire(CLE_BROUILLON_BOUTIQUE); const dc = forcer ? null : lire(CLE_BROUILLON_CONFIG);
-  B = db || b; C = dc || c;
-  etat(db || dc ? 'Brouillon local en cours (non publié).' : 'Version publiée chargée.');
+  const df = forcer ? null : lire(CLE_BROUILLON_FAQ);
+  B = db || b; C = dc || c; F = df || f;
+  etat(db || dc || df ? 'Brouillon local en cours (non publié).' : 'Version publiée chargée.');
 }
 function etat(t) { $('#etat-brouillon').textContent = t; }
 function sauverB() { localStorage.setItem(CLE_BROUILLON_BOUTIQUE, JSON.stringify(B)); etat(`Brouillon enregistré sur cet appareil à ${new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })} (non publié).`); }
+function sauverF() { localStorage.setItem(CLE_BROUILLON_FAQ, JSON.stringify(F)); etat(`Brouillon enregistré sur cet appareil à ${new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })} (non publié).`); }
 function sauverC() { localStorage.setItem(CLE_BROUILLON_CONFIG, JSON.stringify(C)); etat(`Brouillon enregistré sur cet appareil à ${new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })} (non publié).`); }
 
 // ---------- onglets ----------
@@ -52,9 +55,9 @@ function rendreTable() {
   $('#a-compte').textContent = `${liste.length} produit(s) affiché(s) · ${nv} visible(s) dans la boutique · ${B.produits.length - nv} masqué(s)`;
   $('#a-table tbody').innerHTML = liste.map((p) => `<tr data-id="${escapeHtml(p.id)}" class="${p.visible === false ? 'is-hidden' : ''}">
     <td class="thumb">${htmlPhoto(p, { prefixe: '../', sizes: '64px' })}</td>
-    <td><strong>${escapeHtml(p.nom)}</strong><br><span class="hint">${escapeHtml(p.id)}</span>${p.visible === false && p.motifMasquage ? `<br><span class="motif">Masqué : ${escapeHtml(p.motifMasquage)}</span>` : ''}</td>
+    <td><strong>${escapeHtml(p.nom)}</strong><br><span class="hint">${escapeHtml(p.id)}</span>${p.prixExemple ? ' <span class="badge-exemple">Prix d’exemple</span>' : ''}${p.promo?.active ? ` <span class="badge-promo">Promo${promoActive(p.promo) ? '' : ' (hors dates)'}</span>` : ''}${p.visible === false && p.motifMasquage ? `<br><span class="motif">Masqué : ${escapeHtml(p.motifMasquage)}</span>` : ''}</td>
     <td>${escapeHtml(nomCategorie(B, p.categorie))}<br><span class="hint">${escapeHtml(nomSousCategorie(B, p.sousCategorie))}</span></td>
-    <td>${p.offres.map((o) => `${escapeHtml(o.nom)} : <span class="price-cell" data-offre="${escapeHtml(o.id)}">${escapeHtml(libellePrix(o, B))}</span>`).join('<br>')}</td>
+    <td>${p.offres.map((o) => `${escapeHtml(o.nom)} : <span class="price-cell" data-offre="${escapeHtml(o.id)}">${escapeHtml(libellePrix(o, B))}</span>${infoPrix(p, o).promo ? ` <span class="badge-promo">−${infoPrix(p, o).pct}\u00a0% → ${escapeHtml(String(infoPrix(p, o).final))}</span>` : ''}`).join('<br>')}</td>
     <td><span class="badge badge-${classeDispo(dispoProduit(p))}">${libelleDispo(dispoProduit(p))}</span></td>
     <td><label class="switch"><input type="checkbox" data-visible${p.visible !== false ? ' checked' : ''} aria-label="Visible : ${escapeHtml(p.nom)}"><span></span></label></td>
     <td><button type="button" class="btn btn-ghost btn-small" data-modifier aria-label="Modifier ${escapeHtml(p.nom)}">Modifier</button></td>
@@ -75,6 +78,29 @@ function remplirSous(cat, val) {
   const c = B.categories.find((x) => x.id === cat) || B.categories[0];
   $('#e-sous').innerHTML = c.sousCategories.map((s) => `<option value="${s.id}"${s.id === val ? ' selected' : ''}>${escapeHtml(s.nom)}</option>`).join('');
 }
+function champsPromo(promo, titre) {
+  const pr = promo || {}; const type = pr.type === 'prix' ? 'prix' : 'pourcentage';
+  const valeur = type === 'prix' ? (pr.prixPromo ?? '') : (pr.pourcentage ?? '');
+  return `<details class="promo-box"${pr.active ? ' open' : ''}><summary>${escapeHtml(titre)}${pr.active ? ' <span class="badge-promo">active</span>' : ''}</summary>
+    <div class="promo-grid">
+      <label class="check"><input type="checkbox" data-pr="active"${pr.active ? ' checked' : ''}> Promotion active</label>
+      <div class="field"><label>Type</label><select data-pr="type"><option value="pourcentage"${type === 'pourcentage' ? ' selected' : ''}>Réduction en %</option><option value="prix"${type === 'prix' ? ' selected' : ''}>Prix promo fixe (FCFA)</option></select></div>
+      <div class="field"><label>Valeur (% ou FCFA)</label><input data-pr="valeur" type="number" min="1" step="1" inputmode="numeric" value="${escapeHtml(String(valeur))}"></div>
+      <div class="field"><label>Libellé du badge</label><input data-pr="label" value="${escapeHtml(pr.label || 'Promo')}" maxlength="20"></div>
+      <div class="field"><label>Début (facultatif)</label><input data-pr="dateDebut" type="date" value="${escapeHtml(pr.dateDebut || '')}"></div>
+      <div class="field"><label>Fin (facultatif)</label><input data-pr="dateFin" type="date" value="${escapeHtml(pr.dateFin || '')}"></div>
+    </div>
+    <p class="hint">Hors des dates, la promotion disparaît automatiquement de la boutique, du panier et du message WhatsApp.</p></details>`;
+}
+function lirePromo(box) {
+  if (!box) return undefined;
+  const g = (k) => $(`[data-pr=${k}]`, box);
+  const v = num(g('valeur').value); const type = g('type').value;
+  if (!v && !g('active').checked) return undefined;
+  const o = { active: g('active').checked, type, label: g('label').value.trim() || 'Promo', dateDebut: g('dateDebut').value || '', dateFin: g('dateFin').value || '' };
+  if (type === 'prix') o.prixPromo = v; else o.pourcentage = v;
+  return o;
+}
 function ligneOffre(o) {
   const d = o.disponible === true ? 'true' : o.disponible === false ? 'false' : '';
   return `<div class="offer-row">
@@ -84,6 +110,7 @@ function ligneOffre(o) {
     <div class="field"><label>Stock</label><input data-o="stock" type="number" min="0" step="1" inputmode="numeric" value="${o.stock ?? ''}" placeholder="—"></div>
     <div class="field"><label>Disponibilité</label><select data-o="disponible"><option value=""${d === '' ? ' selected' : ''}>À confirmer</option><option value="true"${d === 'true' ? ' selected' : ''}>Disponible</option><option value="false"${d === 'false' ? ' selected' : ''}>Épuisé</option></select></div>
     <button type="button" class="linkish" data-o-retirer aria-label="Retirer cette offre">Retirer</button>
+    <div class="promo-wrap">${champsPromo(o.promo, 'Promotion sur cette offre')}</div>
   </div>`;
 }
 function majDefaut(val) {
@@ -105,6 +132,8 @@ function ouvrirEdition(p, nouveau = false) {
   f.auteur.value = p.credit?.auteur || ''; f.licence.value = p.credit?.licence || ''; f.licenceUrl.value = p.credit?.licenceUrl || ''; f.source.value = p.credit?.source || '';
   $('#e-offres').innerHTML = (p.offres || []).map(ligneOffre).join('');
   majDefaut(p.offreParDefaut);
+  f.prixExemple.checked = p.prixExemple === true;
+  $('#e-promo').innerHTML = champsPromo(p.promo, 'Promotion sur tout le produit (toutes les offres)');
   f.disponible.value = p.disponible === true ? 'true' : p.disponible === false ? 'false' : '';
   f.visible.checked = p.visible !== false; f.motifMasquage.value = p.motifMasquage || '';
   $('#e-photos').innerHTML = [...new Set(B.produits.map((x) => x.photo?.base).filter(Boolean))].map((b) => `<option value="${escapeHtml(b)}">`).join('');
@@ -126,13 +155,14 @@ function lireFormulaire() {
   const credit = [f.auteur, f.licence, f.licenceUrl, f.source].some((x) => x.value.trim()) ? { auteur: f.auteur.value.trim(), licence: f.licence.value.trim(), licenceUrl: f.licenceUrl.value.trim(), source: f.source.value.trim() } : null;
   const offres = $$('#e-offres .offer-row').map((r) => {
     const id = $('[data-o=id]', r).value;
-    return { id, nom: B.typesOffres.find((t) => t.id === id)?.nom || id, detail: $('[data-o=detail]', r).value.trim(), prix: num($('[data-o=prix]', r).value), disponible: tri($('[data-o=disponible]', r).value), stock: num($('[data-o=stock]', r).value) };
+    return { id, nom: B.typesOffres.find((t) => t.id === id)?.nom || id, detail: $('[data-o=detail]', r).value.trim(), prix: num($('[data-o=prix]', r).value), disponible: tri($('[data-o=disponible]', r).value), stock: num($('[data-o=stock]', r).value), ...(lirePromo($('.promo-box', r)) ? { promo: lirePromo($('.promo-box', r)) } : {}) };
   });
+  const promoProduit = lirePromo($('#e-promo .promo-box'));
   const p = {
     ...(ancien || {}), id: f.id.value.trim(), categorie: f.categorie.value, sousCategorie: f.sousCategorie.value, nom: f.nom.value.trim(),
     nomScientifique: f.nomScientifique.value.trim(), description: f.description.value.trim(), photo, credit, offres,
     offreParDefaut: f.offreParDefaut.value || offres[0]?.id || '', quantiteMax: num(f.quantiteMax.value) || (f.categorie.value === 'plants' ? 50 : 10),
-    disponible: tri(f.disponible.value), visible: f.visible.checked, motifMasquage: f.visible.checked ? '' : f.motifMasquage.value.trim(),
+    prixExemple: f.prixExemple.checked, promo: promoProduit, disponible: tri(f.disponible.value), visible: f.visible.checked, motifMasquage: f.visible.checked ? '' : f.motifMasquage.value.trim(),
   };
   return p;
 }
@@ -143,6 +173,14 @@ function valider(p) {
   if (p.id !== enCours.original && B.produits.some((x) => x.id === p.id)) e.push('Cet identifiant est déjà utilisé.');
   if (!p.offres.length) e.push('Ajoutez au moins une offre.');
   if (new Set(p.offres.map((o) => o.id)).size !== p.offres.length) e.push('Chaque type d’offre ne peut apparaître qu’une fois.');
+  const verifPromo = (pr, prix, nom) => {
+    if (!pr) return;
+    if (pr.type === 'prix' ? !(pr.prixPromo > 0) : !(pr.pourcentage >= 1 && pr.pourcentage <= 95)) e.push(`${nom} : indiquez un pourcentage entre 1 et 95, ou un prix promo.`);
+    if (pr.type === 'prix' && prix != null && pr.prixPromo >= prix) e.push(`${nom} : le prix promo doit être inférieur au prix normal.`);
+    if (pr.dateDebut && pr.dateFin && pr.dateFin < pr.dateDebut) e.push(`${nom} : la date de fin précède la date de début.`);
+  };
+  verifPromo(p.promo, null, 'Promotion du produit');
+  p.offres.forEach((o) => verifPromo(o.promo, o.prix, `Promotion de l’offre « ${o.nom} »`));
   if (p.visible) { const m = complet(p); if (m.length) e.push(`Pour être visible, il manque : ${m.join(', ')}. Décochez « Visible » et indiquez un motif, ou complétez la fiche.`); }
   if (!p.visible && !p.motifMasquage) e.push('Indiquez le motif du masquage.');
   return e;
@@ -231,9 +269,38 @@ function brancherVisites() {
   $('#o-ajouter').addEventListener('click', () => { C.booking.options = C.booking.options || []; C.booking.options.push({ id: `option-${C.booking.options.length + 1}`, label: 'Nouvelle option', hint: '' }); sauverC(); rendreVisites(); });
 }
 
+// ---------- FAQ ----------
+function rendreFaq() {
+  const q = F.questions;
+  $('#faq-liste').innerHTML = q.map((x, i) => `<div class="row-card" data-i="${i}">
+    <div class="field"><label>Question ${i + 1}</label><input data-f="question" value="${escapeHtml(x.question)}"></div>
+    <div class="field"><label>Réponse</label><textarea data-f="reponse" rows="3">${escapeHtml(x.reponse)}</textarea></div>
+    <p class="fun-more"><label class="check"><input type="checkbox" data-f="visible" ${x.visible !== false ? 'checked' : ''}> Affichée sur la page Contact</label>
+    <button type="button" class="linkish" data-f-haut ${i === 0 ? 'disabled' : ''}>Monter</button>
+    <button type="button" class="linkish" data-f-bas ${i === q.length - 1 ? 'disabled' : ''}>Descendre</button>
+    <button type="button" class="linkish" data-f-retirer>Retirer</button></p></div>`).join('');
+}
+function brancherFaq() {
+  const l = $('#faq-liste');
+  l.addEventListener('input', (e) => {
+    const c = e.target.closest('[data-f]'); if (!c) return;
+    const x = F.questions[Number(c.closest('.row-card').dataset.i)];
+    x[c.dataset.f] = c.type === 'checkbox' ? c.checked : c.value; sauverF();
+  });
+  l.addEventListener('click', (e) => {
+    const card = e.target.closest('.row-card'); if (!card) return; const i = Number(card.dataset.i); const q = F.questions;
+    if (e.target.closest('[data-f-retirer]')) { if (!confirm('Retirer cette question ?')) return; q.splice(i, 1); }
+    else if (e.target.closest('[data-f-haut]') && i > 0) [q[i - 1], q[i]] = [q[i], q[i - 1]];
+    else if (e.target.closest('[data-f-bas]') && i < q.length - 1) [q[i + 1], q[i]] = [q[i], q[i + 1]];
+    else return;
+    sauverF(); rendreFaq();
+  });
+  $('#faq-ajouter').addEventListener('click', () => { F.questions.push({ id: `question-${Date.now().toString(36)}`, question: 'Nouvelle question ?', reponse: 'À préciser, contactez-nous sur {whatsapp}.', visible: true }); sauverF(); rendreFaq(); });
+}
+
 // ---------- aperçu ----------
 function majApercu() {
-  sauverB(); sauverC();
+  sauverB(); sauverC(); sauverF();
   const page = $('#ap-page').value; $('#ap-prod-champ').hidden = page !== 'produit';
   const url = page === 'produit' ? `produit.html?id=${encodeURIComponent($('#ap-prod').value)}&apercu=1` : page;
   $('#ap-frame').src = `../${url}`; $('#ap-ouvrir').href = `../${url}`;
@@ -259,8 +326,8 @@ async function publier(quoi) {
   if (!jeton) { st.textContent = 'Collez d’abord votre jeton personnel GitHub.'; $('#gh-token').focus(); return; }
   sessionStorage.setItem(CLE_JETON, jeton);
   const owner = $('#gh-owner').value.trim(); const repo = $('#gh-repo').value.trim(); const branch = $('#gh-branch').value.trim() || 'main';
-  const path = quoi === 'boutique' ? 'data/boutique.json' : 'config/site.config.json';
-  const obj = quoi === 'boutique' ? B : C;
+  const path = { boutique: 'data/boutique.json', config: 'config/site.config.json', faq: 'data/faq.json' }[quoi];
+  const obj = { boutique: B, config: C, faq: F }[quoi];
   if (quoi === 'config' && !/^225\d{10}$/.test(String(C.booking?.whatsappNumber || ''))) { st.textContent = 'Le numéro WhatsApp est invalide : corrigez-le avant de publier.'; return; }
   const api = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/${path}`;
   const h = { Accept: 'application/vnd.github+json', Authorization: `Bearer ${jeton}`, 'X-GitHub-Api-Version': '2022-11-28' };
@@ -272,7 +339,7 @@ async function publier(quoi) {
     const r = await fetch(api, { method: 'PUT', headers: { ...h, 'Content-Type': 'application/json' }, body: JSON.stringify({ message: $('#gh-msg').value.trim() || `Mise à jour de ${path}`, content: base64utf8(texteJSON(obj)), sha, branch }) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(j.message || `erreur ${r.status}`);
-    localStorage.removeItem(quoi === 'boutique' ? CLE_BROUILLON_BOUTIQUE : CLE_BROUILLON_CONFIG);
+    localStorage.removeItem({ boutique: CLE_BROUILLON_BOUTIQUE, config: CLE_BROUILLON_CONFIG, faq: CLE_BROUILLON_FAQ }[quoi]);
     st.innerHTML = `Publié : <a href="${escapeHtml(j.commit?.html_url || '#')}" target="_blank" rel="noopener">voir le commit ${escapeHtml((j.commit?.sha || '').slice(0, 7))}</a>. Le site sera à jour dans 1 à 2 minutes.`;
     etat('Publié sur GitHub.');
   } catch (e) {
@@ -283,11 +350,12 @@ function brancherPublier() {
   $('#gh-token').value = sessionStorage.getItem(CLE_JETON) || '';
   $('#dl-boutique').addEventListener('click', () => telecharger('boutique.json', B));
   $('#dl-config').addEventListener('click', () => telecharger('site.config.json', C));
+  $('#dl-faq').addEventListener('click', () => telecharger('faq.json', F));
   $$('[data-publier]').forEach((b) => b.addEventListener('click', () => publier(b.dataset.publier)));
   $('#gh-oublier').addEventListener('click', () => { sessionStorage.removeItem(CLE_JETON); $('#gh-token').value = ''; $('#gh-status').textContent = 'Jeton oublié pour cet onglet.'; });
   $('#br-abandon').addEventListener('click', async () => {
     if (!confirm('Abandonner toutes les modifications non publiées de cet appareil ?')) return;
-    localStorage.removeItem(CLE_BROUILLON_BOUTIQUE); localStorage.removeItem(CLE_BROUILLON_CONFIG);
+    localStorage.removeItem(CLE_BROUILLON_BOUTIQUE); localStorage.removeItem(CLE_BROUILLON_CONFIG); localStorage.removeItem(CLE_BROUILLON_FAQ);
     await charger(true); toutRendre();
   });
 }
@@ -301,12 +369,12 @@ function rendreDemo() {
   $('#d-resas tbody').innerHTML = res.length ? res.map((r) => { const s = r.summary || r; return `<tr><td>${escapeHtml(s.date || '')} ${escapeHtml(s.time || '')}</td><td>${escapeHtml(r.reference || '')}</td><td>${escapeHtml(s.visit || '')}${s.options && s.options !== 'Aucune' ? `<br><span class="hint">Options : ${escapeHtml(s.options)}</span>` : ''}</td><td>${escapeHtml(s.name || '')} ${escapeHtml(s.phone || '')}<br><span class="hint">${escapeHtml(String(s.adults ?? ''))} adulte(s), ${escapeHtml(String(s.children ?? ''))} enfant(s)</span></td></tr>`; }).join('') : '<tr><td colspan="4">Aucune demande de visite enregistrée sur cet appareil.</td></tr>';
 }
 
-function toutRendre() { rendreTable(); rendreContact(); rendreVisites(); brancherApercu(); }
+function toutRendre() { rendreTable(); rendreContact(); rendreVisites(); rendreFaq(); brancherApercu(); }
 
 (async () => {
   try { await charger(); } catch (e) { etat('Impossible de charger les données du site.'); return; }
   $('#a-cat').insertAdjacentHTML('beforeend', B.categories.map((c) => `<option value="${c.id}">${escapeHtml(c.nom)}</option>`).join(''));
-  onglets(); brancherEdition(); brancherVisites(); brancherPublier(); toutRendre();
+  onglets(); brancherEdition(); brancherVisites(); brancherPublier(); brancherFaq(); toutRendre();
   ['#a-q', '#a-cat', '#a-vis'].forEach((s) => $(s).addEventListener('input', rendreTable));
   $('#a-table').addEventListener('click', (e) => {
     const tr = e.target.closest('tr[data-id]'); if (!tr) return;

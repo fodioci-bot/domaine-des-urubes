@@ -1,7 +1,7 @@
 // Fiche produit : photo, description, choix de l'offre (couple par défaut), quantité, ajout au panier, produits similaires.
 import {
   chargerDonnees, trouverProduit, produitsVisibles, nomSousCategorie, nomCategorie, libellePrix, dispoOffre,
-  libelleDispo, classeDispo, quantiteMax, htmlPhoto, htmlCredit, ajouterAuPanier, carteProduit, escapeHtml, toast, enApercu,
+  libelleDispo, classeDispo, quantiteMax, infoPrix, htmlPrix, htmlBadgesPrix, mentionExemple, aUnPrix, htmlPhoto, htmlCredit, ajouterAuPanier, carteProduit, escapeHtml, toast, enApercu,
 } from './shop-core.js';
 
 const $ = (s) => document.querySelector(s);
@@ -9,7 +9,7 @@ const id = new URLSearchParams(location.search).get('id') || '';
 const sfx = enApercu ? '&apercu=1' : '';
 
 function introuvable() {
-  document.title = 'Produit introuvable — Domaine des Urubés';
+  document.title = 'Produit introuvable — Domaine des Ouroubés';
   $('#fiche').innerHTML = '<div class="panel"><h1>Produit introuvable</h1><p>Ce produit n’existe pas ou n’est plus proposé pour le moment.</p><p><a class="pill pill-green" href="boutique.html">Retour à la boutique</a></p></div>';
 }
 
@@ -19,7 +19,7 @@ function introuvable() {
   const p = trouverProduit(B, id);
   if (!p || p.visible === false) return introuvable();
 
-  document.title = `${p.nom} — Boutique du Domaine des Urubés`;
+  document.title = `${p.nom} — Boutique du Domaine des Ouroubés`;
   const md = document.querySelector('meta[name="description"]');
   if (md) md.setAttribute('content', `${p.nom} : ${p.description}`.slice(0, 160));
   const sous = nomSousCategorie(B, p.sousCategorie);
@@ -32,7 +32,7 @@ function introuvable() {
     return `<label class="choice offer${d === false ? ' is-out' : ''}">
       <input type="radio" name="offre" value="${escapeHtml(o.id)}"${o.id === def.id && d !== false ? ' checked' : ''}${d === false ? ' disabled' : ''}>
       <span><strong>${escapeHtml(o.nom)}</strong> ${conseil}<br><span class="hint">${escapeHtml(o.detail || '')}</span></span>
-      <span class="offer-side"><span class="price">${escapeHtml(libellePrix(o, B))}</span><span class="badge badge-${classeDispo(d)}">${libelleDispo(d)}</span></span>
+      <span class="offer-side"><span class="price">${htmlPrix(infoPrix(p, o), B)}</span>${htmlBadgesPrix(infoPrix(p, o))}<span class="badge badge-${classeDispo(d)}">${libelleDispo(d)}</span></span>
     </label>`;
   }).join('');
 
@@ -48,6 +48,7 @@ function introuvable() {
       <p class="product-desc">${escapeHtml(p.description)}</p>
       <form id="achat" class="buy" novalidate>
         <fieldset class="offers"><legend>${p.categorie === 'plants' ? 'Vente' : 'Choisissez l’offre'}</legend>${offresHTML}</fieldset>
+        ${p.prixExemple === true && p.offres.some(aUnPrix) ? `<p class="note-exemple">${escapeHtml(mentionExemple(B))}</p>` : ''}
         <div class="stepper qty"><label for="qte">Quantité${p.categorie === 'plants' ? ' (pieds)' : ''}</label>
           <div class="stepper-controls"><button type="button" data-q="-1" aria-label="Diminuer la quantité">−</button>
           <input id="qte" name="qte" type="number" inputmode="numeric" min="1" value="1" class="qty-input">
