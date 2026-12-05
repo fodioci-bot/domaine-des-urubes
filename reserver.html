@@ -11,7 +11,7 @@
   <meta property="og:locale" content="fr_CI">
   <meta property="og:title" content="Réserver une visite — Domaine des Urubés">
   <meta property="og:description" content="Choisissez une visite, un jour et un créneau. Vous repartez avec une référence.">
-  <meta property="og:image" content="https://fodioci-bot.github.io/domaine-des-urubes/images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.jpg">
+  <meta property="og:image" content="https://fodioci-bot.github.io/domaine-des-urubes/images/gallery/domaine-vue-ensemble-batiments-palmeraie-1200.jpg">
   <meta property="og:image:alt" content="Domaine des Urubés, verger familial près d’Abidjan">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -20,16 +20,24 @@
   <script type="module" crossorigin src="assets/reserver-D6AOLAFN.js"></script>
   <link rel="modulepreload" crossorigin href="assets/main-D7zFZwt_.js">
   <link rel="stylesheet" crossorigin href="assets/main-BfYUkvkQ.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/menu.js" defer></script>
 </head>
 <body class="page-book">
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="top">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal">Menu</button>
     <a class="wordmark" href="index.html">Domaine des Urubés</a>
-    <nav aria-label="Pages">
-      <a href="index.html#domaine">Le domaine</a>
-      <a href="oiseaux.html">Nos oiseaux</a>
+    <nav aria-label="Pages" id="menu-principal">
+      <a href="index.html#loisirs">Détente &amp; loisirs</a>
+      <a href="index.html#piquenique">Pique-nique</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#restaurant">Restaurant</a>
+      <a href="oiseaux.html">Nos animaux</a>
       <a href="catalogue.html">Nos plantes</a>
-      <a href="index.html#visite">Visite</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="index.html#plan">Plan</a>
+      <a href="reserver.html" aria-current="page">Réserver</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <a class="pill" href="reserver.html" aria-current="page"><span class="label-long">Réserver une visite</span><span class="label-short">Réserver</span></a>
@@ -67,6 +75,7 @@
       <nav aria-label="Pied de page">
         <a href="oiseaux.html">Oiseaux d’ornement</a>
         <a href="catalogue.html">Catalogue du verger</a>
+        <a href="boutique.html">Boutique</a>
         <a href="reserver.html">Réserver une visite</a>
         <a href="credits.html">Crédits photos</a>
       </nav>

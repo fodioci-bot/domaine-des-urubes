@@ -1,0 +1,2367 @@
+{
+  "_lisezmoi": "Prix et stocks de la boutique. Laisser \"prix\": null pour afficher « Prix sur demande ». Un prix s’écrit en FCFA sans espace, par exemple 15000. \"disponible\": true = disponible, false = épuisé (ajout impossible), null = disponibilité à confirmer. \"visible\": false masque l’article. \"stock\": nombre maximum commandable, ou null sans limite. Guide : README.md.",
+  "devise": "FCFA",
+  "libellePrixVide": "Prix sur demande",
+  "oiseaux": [
+    {
+      "id": "paon",
+      "nom": "Paon bleu",
+      "nomScientifique": "Pavo cristatus",
+      "groupe": "oiseaux",
+      "description": "Le mâle déploie sa célèbre roue pour la parade. Il demande de l’espace, des perchoirs hauts et de l’ombre.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/paon",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 496
+      },
+      "credit": "Senthi Aathavan Senthilverl, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Indian_peafowl_or_blue_peafowl_(Pavo_cristatus).jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "faisan",
+      "nom": "Faisan de Colchide",
+      "nomScientifique": "Phasianus colchicus",
+      "groupe": "oiseaux",
+      "description": "Plumage cuivré, tête verte et longue queue rayée. Il aime le calme et une volière couverte, car il vole.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/faisan",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 480
+      },
+      "credit": "Charles J. Sharp, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Common_pheasant_(Phasianus_colchicus)_male_3.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "pintade-vulturine",
+      "nom": "Pintade vulturine",
+      "nomScientifique": "Acryllium vulturinum",
+      "groupe": "oiseaux",
+      "description": "La plus spectaculaire des pintades : plumes rayées noir et blanc, poitrail bleu cobalt et tête nue. Originaire d’Afrique de l’Est, elle vit en groupe.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/pintade-vulturine",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 593
+      },
+      "credit": "Summer J. Smentek, CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Acryllium_vulturinum_408438159.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "canard-mandarin",
+      "nom": "Canard mandarin",
+      "nomScientifique": "Aix galericulata",
+      "groupe": "oiseaux",
+      "description": "Petit canard d’Asie de l’Est au plumage très coloré. Il vit en couple et demande une volière bien fermée et un bassin propre.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/canard-mandarin",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 478
+      },
+      "credit": "Alexis Lours, CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Mandarin_duck_(Aix_galericulata).jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "canard-de-barbarie",
+      "nom": "Canard de Barbarie",
+      "nomScientifique": "Cairina moschata (forme domestique)",
+      "groupe": "oiseaux",
+      "description": "Gros canard robuste à la face rouge nue. Il apprécie l’eau propre et un sol bien drainé.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/canard-de-barbarie",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 521
+      },
+      "credit": "Rhododendrites, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Muscovy_duck_(26231).jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "oie",
+      "nom": "Oie domestique",
+      "nomScientifique": "Anser anser (forme domestique)",
+      "groupe": "oiseaux",
+      "description": "Elle vit sur l’herbe, près d’un bassin. Vigilante, elle garde bien la basse-cour.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/oie",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 480
+      },
+      "credit": "Dominicus Johannes Bergsma, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Boerengans_(Anser_anser_forma_domesticus).19-04-2020_(d.j.b.)_02.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "dindon",
+      "nom": "Dindon",
+      "nomScientifique": "Meleagris gallopavo (forme domestique)",
+      "groupe": "oiseaux",
+      "description": "Grand oiseau de basse-cour : le mâle fait la roue en gonflant ses plumes. La couleur voulue (gris lilas sur la photo de référence) est à préciser.",
+      "identification": "variété à préciser",
+      "image": {
+        "base": "images/oiseaux/dindon",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 960
+      },
+      "credit": "Agnieszka Kwiecień, Nova, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_domesticus_Indyk_domowy_2026-09-20_Uraz_05.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "coq-onagadori",
+      "nom": "Onagadori",
+      "nomScientifique": "Gallus gallus domesticus, race japonaise",
+      "groupe": "poules",
+      "description": "Race japonaise célèbre pour les plumes de queue du coq, qui poussent pendant des années et peuvent atteindre plusieurs mètres.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/coq-onagadori",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            800
+          ]
+        ],
+        "w": 720,
+        "h": 473
+      },
+      "credit": "Diandra Dills, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Black_Breasted_Red_Onagadori.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "yokohama",
+      "nom": "Yokohama",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race d’ornement d’origine japonaise, aux longues plumes de queue et de selle ; souvent blanche à manteau rouge.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/yokohama",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Sammyandchickens, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Zwerg-Yokohama-Henne.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "soie",
+      "nom": "Soie",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Plumage duveteux comme de la soie, peau noire et cinq doigts. Calme et familière, excellente couveuse. Existe barbue, en blanc, noir, gris…",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/soie",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Benjamint444, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Silky_bantam.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "showgirl",
+      "nom": "Showgirl",
+      "nomScientifique": "croisement Soie × Cou nu",
+      "groupe": "poules",
+      "description": "Croisement entre la Soie et la Cou nu de Transylvanie : plumage soyeux et cou dénudé. Ce n’est pas une race officielle.",
+      "identification": "",
+      "image": null,
+      "credit": "",
+      "creditUrl": "",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "australorp",
+      "nom": "Australorp",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race australienne issue de l’Orpington, noire à reflets verts. Robuste, calme et très bonne pondeuse.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/australorp",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 627
+      },
+      "credit": "Palauenc05, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Australorps_henne.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "sebright",
+      "nom": "Sebright",
+      "nomScientifique": "Gallus gallus domesticus, naine",
+      "groupe": "poules",
+      "description": "Très petite naine anglaise aux plumes liserées de noir comme une dentelle, en argenté ou en doré.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/sebright",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            800
+          ]
+        ],
+        "w": 720,
+        "h": 1094
+      },
+      "credit": "Latropox, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Coq_Sebright_Argent%C3%A9.JPG",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "padoue",
+      "nom": "Padoue (grande et naine)",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Grande huppe ronde qui couvre la tête. Existe en grande taille et en naine ; il lui faut un abri sec pour garder sa huppe propre.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/padoue",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 530
+      },
+      "credit": "MikaelLindmark, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:White-Crested_Black_Polish_hen-20080728.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "wyandotte-naine",
+      "nom": "Wyandotte naine",
+      "nomScientifique": "Gallus gallus domesticus, naine",
+      "groupe": "poules",
+      "description": "Version naine de la Wyandotte américaine : forme ronde, crête frisée, souvent argentée liserée de noir.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/wyandotte-naine",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Uikitireza, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Coq_Wyandotte_ALN.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "faverolles-naine",
+      "nom": "Faverolles naine",
+      "nomScientifique": "Gallus gallus domesticus, naine",
+      "groupe": "poules",
+      "description": "Version naine de la Faverolles, race française : barbe, favoris, pattes emplumées et cinq doigts. Douce et familière.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/faverolles-naine",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            952
+          ]
+        ],
+        "w": 720,
+        "h": 542
+      },
+      "credit": "stephen jones from uk, CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Salmon_Faverolles_cock_and_hen_(cropped).jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "sussex",
+      "nom": "Sussex",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race anglaise ancienne ; la variété herminée est blanche avec le camail et la queue noirs. Calme et bonne pondeuse.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/sussex",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            911
+          ]
+        ],
+        "w": 720,
+        "h": 568
+      },
+      "credit": "CaptainVindaloo, Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Light_sussex_hen.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "pekin",
+      "nom": "Pékin",
+      "nomScientifique": "Gallus gallus domesticus, naine",
+      "groupe": "poules",
+      "description": "Petite naine toute ronde, emplumée jusqu’aux doigts. Très calme, idéale avec les enfants.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/pekin",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Uikitireza, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poule_P%C3%A9kin_blanc_1.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "orpington",
+      "nom": "Orpington",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Grande race anglaise au plumage abondant et doux ; la variété fauve est la plus connue. Calme et rustique.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/orpington",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1024
+          ]
+        ],
+        "w": 720,
+        "h": 720
+      },
+      "credit": "Pete Cooper, CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Buff_Orpington_chicken,_UK.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "ayam-cemani",
+      "nom": "Ayam Cemani",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race indonésienne entièrement noire : plumes, peau, crête et même les os. Rare et très recherchée.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/ayam-cemani",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 868
+      },
+      "credit": "Uikitireza, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poule_Ayam_cemani_1.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "appenzeller",
+      "nom": "Appenzelloise huppée",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race suisse à huppe pointée vers l’avant, souvent argentée pailletée de noir. Vive et bonne voleuse.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/appenzeller",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 559
+      },
+      "credit": "gailhampshire, CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Appenzeller_Spitzhauben_-_Top_Hat_Chickens_(51648804092).jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "barbu-de-watermael",
+      "nom": "Barbu de Watermael",
+      "nomScientifique": "Gallus gallus domesticus, naine",
+      "groupe": "poules",
+      "description": "Petite naine belge barbue, à petite huppe et crête à trois pointes. La variété caille est la plus courante.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/barbu-de-watermael",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "RGZV Frankenthal, CC BY 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:2014nr170_%E2%80%93_RGZV_Frankenthal_IMG061_%E2%80%93_1,0_Watermaalsche_Bartzwerge,_wachtelfarbig.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "sabelpoot",
+      "nom": "Sabelpoot",
+      "nomScientifique": "Gallus gallus domesticus, naine",
+      "groupe": "poules",
+      "description": "Naine néerlandaise aux pattes très emplumées et aux longues plumes de jarret ; souvent mille-fleurs.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/sabelpoot",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 760
+      },
+      "credit": "Uikitireza, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poule_Sabelpoot_argent%C3%A9-saumon%C3%A9_(2).jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "houdan",
+      "nom": "Houdan",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race française huppée et barbue, au plumage noir caillouté de blanc, avec cinq doigts.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/houdan",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 701
+      },
+      "credit": "Daderot, CC0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Houdan_chicken_-_Willowbank_Wildlife_Reserve_-_Christchurch,_NZ_-_DSC01705.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "vorwerk",
+      "nom": "Vorwerk",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race allemande au corps fauve doré, avec le camail et la queue noirs. Rustique et bonne pondeuse.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/vorwerk",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 560
+      },
+      "credit": "Rimshot, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Vorwerkhuhn_at_the_BUGA_2009.JPG",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "cream-legbar",
+      "nom": "Cream Legbar",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race anglaise huppée qui pond des œufs bleus. Les poussins se reconnaissent mâle ou femelle à leur duvet.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/cream-legbar",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Kringln, CC0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Adult_Cream_Legbar_Hen_(cropped).jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "combattant-anglais",
+      "nom": "Combattant anglais",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race anglaise ancienne, fine et musclée, très rustique, en nombreuses couleurs. Proposée ici pour l’ornement.",
+      "identification": "variété à préciser",
+      "image": {
+        "base": "images/oiseaux/combattant-anglais",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 478
+      },
+      "credit": "Gary Crossey, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Small_Red_Old_English_Rooster.JPG",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "hollandaise-huppee",
+      "nom": "Hollandaise huppée naine",
+      "nomScientifique": "Gallus gallus domesticus, naine",
+      "groupe": "poules",
+      "description": "Race néerlandaise à huppe blanche, sur un plumage noir, bleu ou coucou.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/hollandaise-huppee",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 724
+      },
+      "credit": "Peer van Dongeren, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Holl%C3%A4nder_Haubenhuhn_Wei%C3%9Fhaube_gesperbert_Hannover_2014.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "araucana",
+      "nom": "Araucana",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race d’origine chilienne qui pond des œufs bleu-vert ; certaines lignées ont des touffes de plumes aux oreilles.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/araucana",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 735
+      },
+      "credit": "Uikitireza, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poule_araucana_saumon_argent%C3%A9.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "brahma",
+      "nom": "Brahma",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Grande race aux pattes emplumées, d’origine asiatique, très calme malgré sa taille.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/brahma",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Drcbrothephotographer, CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Light_Brahma_(maybe_bantam)_hen_in_Gyeongju_2025-01-15.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "janze",
+      "nom": "Janzé",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race bretonne de Janzé (Ille-et-Vilaine), noire à reflets verts, rustique.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/janze",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Thomon, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poule_de_Janz%C3%A9_SIA.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "suedoise-a-fleurs",
+      "nom": "Suédoise à fleurs",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race suédoise rustique (Skånsk blommehöna), au plumage parsemé de taches blanches comme des fleurs.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/suedoise-a-fleurs",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Udo Schröter, CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Sk%C3%A5nsk_blommeh%C3%B6na_hona_sten.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "coucou-de-rennes",
+      "nom": "Coucou de Rennes",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race bretonne au plumage coucou, barré de gris, robuste et réputée pour sa chair.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/coucou-de-rennes",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 480
+      },
+      "credit": "Trizek, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poule_coucou_de_Rennes.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "olivette",
+      "nom": "Olivette",
+      "nomScientifique": "croisement pondeur",
+      "groupe": "poules",
+      "description": "Croisement qui pond des œufs vert olive. Ce n’est pas une race fixée : proposée en poules uniquement.",
+      "identification": "",
+      "image": null,
+      "credit": "",
+      "creditUrl": "",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "poule",
+          "nom": "Poule seule",
+          "detail": "1 poule",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "poule"
+    },
+    {
+      "id": "braekel",
+      "nom": "Braekel",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Ancienne race belge, au camail blanc ou doré et au corps finement barré de noir. Vive et bonne pondeuse.",
+      "identification": "",
+      "image": {
+        "base": "images/oiseaux/braekel",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Thomon, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poule_braekel.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "frisee",
+      "nom": "Poule frisée",
+      "nomScientifique": "plumage frisé (plusieurs races)",
+      "groupe": "poules",
+      "description": "Plumes retournées vers l’avant. Ce caractère existe dans plusieurs races (Pékin, Cochin…) : la race exacte est à confirmer.",
+      "identification": "identification à confirmer",
+      "image": {
+        "base": "images/oiseaux/frisee",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1000
+          ]
+        ],
+        "w": 720,
+        "h": 720
+      },
+      "credit": "Yardsman, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Blue_Frizzle_Pullets.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "rosecomb",
+      "nom": "Rosecomb",
+      "nomScientifique": "Gallus gallus domesticus, naine",
+      "groupe": "poules",
+      "description": "Naine anglaise à crête frisée et à grands lobes d’oreille blancs.",
+      "identification": "identification à confirmer",
+      "image": null,
+      "credit": "",
+      "creditUrl": "",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "minorque",
+      "nom": "Minorque",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race méditerranéenne, souvent noire, à grande crête simple et lobes d’oreille blancs.",
+      "identification": "identification à confirmer",
+      "image": {
+        "base": "images/oiseaux/minorque",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 947
+      },
+      "credit": "Camille Gillet, CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Poule_Minorque_noire_1.jpg",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    },
+    {
+      "id": "crevecoeur",
+      "nom": "Crèvecœur",
+      "nomScientifique": "Gallus gallus domesticus",
+      "groupe": "poules",
+      "description": "Race française noire, huppée et barbue, à crête en forme de V.",
+      "identification": "identification à confirmer",
+      "image": {
+        "base": "images/oiseaux/crevecoeur",
+        "largeurs": [
+          [
+            720,
+            720
+          ],
+          [
+            1200,
+            1200
+          ]
+        ],
+        "w": 720,
+        "h": 540
+      },
+      "credit": "Utilisateur:Blaise.desaintjouin, CC BY-SA 2.5",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Crevecoeur_chicken.JPG",
+      "visible": true,
+      "disponible": null,
+      "offres": [
+        {
+          "id": "couple",
+          "nom": "Couple",
+          "detail": "1 mâle + 1 femelle",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "trio",
+          "nom": "Trio",
+          "detail": "1 mâle + 2 femelles",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        },
+        {
+          "id": "sujet",
+          "nom": "Sujet seul",
+          "detail": "1 oiseau",
+          "prix": null,
+          "disponible": null,
+          "stock": null
+        }
+      ],
+      "offreParDefaut": "couple"
+    }
+  ],
+  "plants": {
+    "unite": "pied",
+    "quantiteMaxParDefaut": 50,
+    "items": [
+      {
+        "id": "citron-caviar",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "calamondin-citronnier-chinois",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "combava",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "kumquat",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "main-de-bouddha",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "volkameriana-citronnier-volkamer",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "limequat",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "citron-meyer",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "lime-de-tahiti",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "pomelo",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "pamplemoussier",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "clementine",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "mandarine",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "tangelo",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "orange",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "orange-panachee",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "baie-de-miracle",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "chat-noir-tamarinier-noir",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "saba-liane-saba",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "fromager",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "baobab",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "ake-ackee-aki",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "nere",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "karite",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "koto",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "akpi",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "palmier-sauvage",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "carambolier",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "grumichama-gumichama",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "cocotier-varietes-a-preciser",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "goyavier-varietes-a-preciser",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "safou-prunier-safou",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "pomme-a-clarifier",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "pomme-cannelle",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "corossolier-batard",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "arbre-a-arachide",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "arbre-a-pain",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "mirabelle",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "pomme-cythere",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "anacardier",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "avocatier-varietes-a-preciser",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "corossol-corossolier-ordinaire",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "coeur-de-boeuf",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "ananas-varietes-a-preciser",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "pomme-caimite-pomme-au-lait",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      },
+      {
+        "id": "jaboticaba",
+        "prix": null,
+        "disponible": null,
+        "visible": true,
+        "stock": null
+      }
+    ]
+  }
+}

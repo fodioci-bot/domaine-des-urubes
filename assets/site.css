@@ -1,0 +1,48 @@
+.animal-more{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+.plan-lead{color:var(--muted)}
+.plan-figure{margin:0 0 20px;max-width:760px}
+.plan-figure img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#fff}
+.plan-zoom{display:block;cursor:zoom-in}
+.plan-figure figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+.plan-actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero-actions{flex-wrap:wrap}
+/* Hero illustré (maquette d'origine) */
+.hero-art{min-height:360px}
+.hero-art .hero-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero h1{font-size:clamp(40px,5vw,64px);line-height:1.02;text-wrap:balance}
+/* Blocs conviviaux */
+.lead-dark{color:var(--muted)}
+.fun-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.fun-art{height:180px;display:block}
+.fun-art svg{width:100%;height:100%;display:block}
+.fun-card h3{font-size:24px;line-height:1.1;margin:.1rem 0 .5rem}
+.fun-more{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+.split{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.split>div{flex:1 1 360px}
+.pic-art svg{width:100%;height:auto;max-height:300px;display:block;border-radius:24px;background:#e8a91c}
+.resto-art svg{width:100%;max-width:320px;height:auto;display:block;margin:auto}
+.route{list-style:none;counter-reset:r;padding:0;margin:0 0 8px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.route li{counter-increment:r;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px 18px;display:grid;gap:4px}
+.route li::before{content:counter(r);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;font-weight:800;font-family:var(--display)}
+.route span{color:var(--muted);font-size:15px}
+/* Menu compact sur mobile */
+.menu-toggle{display:none}
+@media (min-width:1280px){.top{flex-wrap:nowrap;gap:12px 18px;padding-inline:max(3vw,16px)}.top nav{gap:4px 13px;font-size:14.5px;flex-wrap:nowrap;white-space:nowrap}.top .wordmark{font-size:22px;white-space:nowrap}.top>.pill{white-space:nowrap;padding:12px 18px}}
+@media (max-width:1279px){
+  .top{gap:10px 14px}
+  .menu-toggle{display:inline-flex;align-items:center;gap:8px;order:3;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font-weight:800;font-size:16px;cursor:pointer}
+  .menu-toggle::before{content:"";width:18px;height:12px;background:linear-gradient(#fff,#fff) top/100% 2px no-repeat,linear-gradient(#fff,#fff) center/100% 2px no-repeat,linear-gradient(#fff,#fff) bottom/100% 2px no-repeat}
+  .top .wordmark{order:1;flex:1 1 auto}
+  .top>.pill{order:2}
+  .top nav{order:4;display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 8px;border-top:1px solid rgba(255,255,255,.25)}
+  .top nav a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .top.is-open nav{display:flex}
+  .top.is-open .menu-toggle{background:#fff;color:var(--green)}
+}
+@media (max-width:420px){.top .wordmark{font-size:20px}}
+/* Options de visite (réservation) */
+fieldset.options{border:1px solid var(--line);border-radius:18px;background:#fff;padding:14px 16px 6px;margin:4px 0 12px;display:grid;gap:12px}
+fieldset.options legend{font-weight:800;padding:0 6px}
+fieldset.options .hint{font-weight:400}
+@media (min-width:1280px) and (max-width:1439px){.top>.pill .label-long{display:none}.top>.pill .label-short{display:inline}}
+.top.is-open .menu-toggle::before{background:linear-gradient(var(--green),var(--green)) top/100% 2px no-repeat,linear-gradient(var(--green),var(--green)) center/100% 2px no-repeat,linear-gradient(var(--green),var(--green)) bottom/100% 2px no-repeat}

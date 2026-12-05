@@ -1,90 +1,34 @@
 {
   "generatedAt": "2026-12-03T11:58:01.641Z",
   "hero": {
-    "id": "domaine-panorama-vallon-palmeraie-azaguie",
+    "id": "verger-jeunes-fruitiers-en-pente",
     "kind": "photo",
-    "alt": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
-    "caption": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
+    "alt": "Le jeune verger planté en pente, en lisière de palmeraie",
+    "caption": "Le jeune verger planté en pente, en lisière de palmeraie",
     "width": 1600,
     "height": 900,
     "webp": [
       {
-        "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-720.webp",
+        "src": "images/gallery/verger-jeunes-fruitiers-en-pente-720.webp",
         "w": 720
       },
       {
-        "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.webp",
+        "src": "images/gallery/verger-jeunes-fruitiers-en-pente-1200.webp",
         "w": 1200
       }
     ],
     "jpeg": [
       {
-        "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-720.jpg",
+        "src": "images/gallery/verger-jeunes-fruitiers-en-pente-720.jpg",
         "w": 720
       },
       {
-        "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.jpg",
+        "src": "images/gallery/verger-jeunes-fruitiers-en-pente-1200.jpg",
         "w": 1200
       }
     ]
   },
   "gallery": [
-    {
-      "id": "domaine-panorama-vallon-palmeraie-azaguie",
-      "kind": "photo",
-      "alt": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
-      "caption": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
-      "width": 1600,
-      "height": 900,
-      "webp": [
-        {
-          "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-720.webp",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.webp",
-          "w": 1200
-        }
-      ],
-      "jpeg": [
-        {
-          "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-720.jpg",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.jpg",
-          "w": 1200
-        }
-      ]
-    },
-    {
-      "id": "domaine-panorama-verger-chateau-eau",
-      "kind": "photo",
-      "alt": "Vue du domaine",
-      "caption": "Vue du domaine",
-      "width": 1600,
-      "height": 900,
-      "webp": [
-        {
-          "src": "images/gallery/domaine-panorama-verger-chateau-eau-720.webp",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/domaine-panorama-verger-chateau-eau-1200.webp",
-          "w": 1200
-        }
-      ],
-      "jpeg": [
-        {
-          "src": "images/gallery/domaine-panorama-verger-chateau-eau-720.jpg",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/domaine-panorama-verger-chateau-eau-1200.jpg",
-          "w": 1200
-        }
-      ]
-    },
     {
       "id": "domaine-vue-ensemble-batiments-palmeraie",
       "kind": "photo",
@@ -137,34 +81,6 @@
         },
         {
           "src": "images/gallery/eau-energie-chateau-eau-deux-cuves-1200.jpg",
-          "w": 1200
-        }
-      ]
-    },
-    {
-      "id": "energie-batiments-panneaux-solaires-enclos-palmeraie",
-      "kind": "photo",
-      "alt": "Bâtiments équipés de panneaux solaires, entre le grand enclos et la palmeraie",
-      "caption": "Bâtiments équipés de panneaux solaires, entre le grand enclos et la palmeraie",
-      "width": 1600,
-      "height": 900,
-      "webp": [
-        {
-          "src": "images/gallery/energie-batiments-panneaux-solaires-enclos-palmeraie-720.webp",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/energie-batiments-panneaux-solaires-enclos-palmeraie-1200.webp",
-          "w": 1200
-        }
-      ],
-      "jpeg": [
-        {
-          "src": "images/gallery/energie-batiments-panneaux-solaires-enclos-palmeraie-720.jpg",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/energie-batiments-panneaux-solaires-enclos-palmeraie-1200.jpg",
           "w": 1200
         }
       ]
@@ -277,34 +193,6 @@
         },
         {
           "src": "images/gallery/verger-jeunes-fruitiers-en-pente-1200.jpg",
-          "w": 1200
-        }
-      ]
-    },
-    {
-      "id": "verger-palmeraie-lisiere-vue-aerienne",
-      "kind": "photo",
-      "alt": "Là où la palmeraie rejoint le jeune verger",
-      "caption": "Là où la palmeraie rejoint le jeune verger",
-      "width": 1600,
-      "height": 900,
-      "webp": [
-        {
-          "src": "images/gallery/verger-palmeraie-lisiere-vue-aerienne-720.webp",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/verger-palmeraie-lisiere-vue-aerienne-1200.webp",
-          "w": 1200
-        }
-      ],
-      "jpeg": [
-        {
-          "src": "images/gallery/verger-palmeraie-lisiere-vue-aerienne-720.jpg",
-          "w": 720
-        },
-        {
-          "src": "images/gallery/verger-palmeraie-lisiere-vue-aerienne-1200.jpg",
           "w": 1200
         }
       ]

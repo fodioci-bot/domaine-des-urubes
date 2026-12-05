@@ -11,7 +11,7 @@
   <meta property="og:locale" content="fr_CI">
   <meta property="og:title" content="Le verger — Domaine des Urubés">
   <meta property="og:description" content="Agrumes, fruitiers sauvages et autres fruitiers du domaine.">
-  <meta property="og:image" content="https://fodioci-bot.github.io/domaine-des-urubes/images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.jpg">
+  <meta property="og:image" content="https://fodioci-bot.github.io/domaine-des-urubes/images/gallery/domaine-vue-ensemble-batiments-palmeraie-1200.jpg">
   <meta property="og:image:alt" content="Domaine des Urubés, verger familial près d’Abidjan">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -20,17 +20,24 @@
   <script type="module" crossorigin src="assets/catalogue-B4MZY2m7.js"></script>
   <link rel="modulepreload" crossorigin href="assets/main-D7zFZwt_.js">
   <link rel="stylesheet" crossorigin href="assets/main-BfYUkvkQ.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/menu.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="top">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal">Menu</button>
     <a class="wordmark" href="index.html">Domaine des Urubés</a>
-    <nav aria-label="Pages">
-      <a href="index.html#domaine">Le domaine</a>
-      <a href="oiseaux.html">Nos oiseaux</a>
-      <a href="index.html#vergers">Vergers</a>
+    <nav aria-label="Pages" id="menu-principal">
+      <a href="index.html#loisirs">Détente &amp; loisirs</a>
+      <a href="index.html#piquenique">Pique-nique</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#restaurant">Restaurant</a>
+      <a href="oiseaux.html">Nos animaux</a>
       <a href="catalogue.html" aria-current="page">Nos plantes</a>
-      <a href="index.html#visite">Visite</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="index.html#plan">Plan</a>
+      <a href="reserver.html">Réserver</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <a class="pill" href="reserver.html"><span class="label-long">Réserver une visite</span><span class="label-short">Réserver</span></a>
@@ -41,6 +48,7 @@
       <p class="kicker">Catalogue</p>
       <h1>Les espèces du verger</h1>
       <p class="lead">Chaque fiche donne le nom, la famille et une courte description. Le filtre sépare les agrumes, les fruitiers sauvages et les autres fruitiers.</p>
+      <p class="shop-link"><a class="pill" href="boutique.html#rayon-plants">Commander des plants au pied</a></p>
       <div id="catalogue-root"><p class="loading">Chargement du verger…</p></div>
       <noscript><p class="note">Le filtre a besoin de JavaScript. La page d’accueil reste lisible sans lui.</p></noscript>
     </div>
@@ -61,6 +69,7 @@
       <nav aria-label="Pied de page">
         <a href="oiseaux.html">Oiseaux d’ornement</a>
         <a href="catalogue.html">Catalogue du verger</a>
+        <a href="boutique.html">Boutique</a>
         <a href="reserver.html">Réserver une visite</a>
         <a href="credits.html">Crédits photos</a>
       </nav>

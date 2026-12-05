@@ -31,34 +31,43 @@
     ],
     "closedDates": [],
     "consentLabel": "J'accepte que le Domaine des Urubés utilise mon nom, mon téléphone et le message de cette demande uniquement pour y répondre.",
-    "whatsappTemplate": "Bonjour, je souhaite confirmer une demande de visite au Domaine des Urubés (Ouroubé).\nRéférence : {reference}\nVisite : {visit}\nPrix : {price}\nDate : {date}\nHeure : {time}\nAdultes : {adults}\nEnfants : {children}\nNom : {name}\nTéléphone : {phone}\nE-mail : {email}\nMessage : {message}",
+    "whatsappTemplate": "Bonjour, je souhaite confirmer une demande de visite au Domaine des Urubés (Ouroubé).\nRéférence : {reference}\nVisite : {visit}\nOptions : {options}\nPrix : {price}\nDate : {date}\nHeure : {time}\nAdultes : {adults}\nEnfants : {children}\nNom : {name}\nTéléphone : {phone}\nE-mail : {email}\nMessage : {message}",
     "visits": [
       {
         "id": "famille",
-        "name": "Visite guidée famille",
+        "name": "Visite en famille",
         "audience": "Familles",
-        "durationMinutes": 90,
-        "priceFcfa": null,
-        "priceLabel": "Sur devis",
-        "summary": "Une balade guidée dans le verger, au rythme des enfants comme des adultes."
-      },
-      {
-        "id": "groupe",
-        "name": "Groupe ou scolaire",
-        "audience": "Groupes et écoles",
         "durationMinutes": 120,
         "priceFcfa": null,
         "priceLabel": "Sur devis",
-        "summary": "Pour une classe, une association ou un groupe. Le déroulé se prépare avec le domaine."
+        "summary": "Parcours de visite au milieu des animaux et des vergers, jeux et détente, au rythme des enfants comme des adultes."
       },
       {
-        "id": "degustation",
-        "name": "Dégustation",
-        "audience": "Petits groupes",
-        "durationMinutes": 60,
+        "id": "couple",
+        "name": "Visite en couple",
+        "audience": "Couples",
+        "durationMinutes": 120,
         "priceFcfa": null,
         "priceLabel": "Sur devis",
-        "summary": "Goûter ce que le verger donne ce jour-là. Le panier dépend de la saison."
+        "summary": "Une balade au calme entre palmiers, vergers et oiseaux d’ornement, à compléter d’un repas ou d’une dégustation."
+      },
+      {
+        "id": "groupe",
+        "name": "Visite de groupe",
+        "audience": "Groupes, associations, anniversaires",
+        "durationMinutes": 180,
+        "priceFcfa": null,
+        "priceLabel": "Sur devis",
+        "summary": "Pour les amis, les associations ou les anniversaires : parcours, jeux, football et pique-nique. Le déroulé se prépare avec le domaine."
+      },
+      {
+        "id": "scolaire",
+        "name": "Enfants ou sortie scolaire",
+        "audience": "Enfants, classes et centres de loisirs",
+        "durationMinutes": 150,
+        "priceFcfa": null,
+        "priceLabel": "Sur devis",
+        "summary": "Découverte des animaux et des plantes, jeux encadrés : une sortie nature pour les enfants et les classes."
       }
     ],
     "slots": [
@@ -85,6 +94,23 @@
         "label": "16 h 00",
         "start": "16:00",
         "capacity": 20
+      }
+    ],
+    "options": [
+      {
+        "id": "repas",
+        "label": "Repas",
+        "hint": "au restaurant du domaine, sur réservation"
+      },
+      {
+        "id": "degustation",
+        "label": "Dégustation",
+        "hint": "fruits et jus selon la saison"
+      },
+      {
+        "id": "bassin",
+        "label": "Bassin : nourrir les poissons et pêche",
+        "hint": ""
       }
     ]
   }

@@ -31,3 +31,25 @@ Les horaires, les types de visite, les prix et le message WhatsApp se règlent a
 ## Publication
 
 GitHub Pages est branché sur la branche `main`, à la racine du dépôt. Le fichier `.nojekyll` évite que GitHub ne traite le site comme un projet Jekyll (les dossiers commençant par `_` resteraient sinon inaccessibles).
+
+## Boutique : modifier les prix et les stocks (sur github.com)
+
+Les produits de la boutique (`boutique.html`) sont décrits dans `data/boutique.json`.
+
+1. Sur github.com, ouvrez le dépôt `fodioci-bot/domaine-des-urubes`, puis le fichier `data/boutique.json`.
+2. Cliquez sur l’icône crayon (« Edit this file »).
+3. Pour chaque oiseau, dans `offres` (Couple, Trio, Sujet seul) :
+   - `"prix"` : montant en FCFA, en chiffres sans espace (ex. `"prix": 45000`), ou `null` pour afficher « Prix sur demande » ;
+   - `"disponible"` : `true` (disponible), `false` (épuisé, ne peut pas être ajouté au panier) ou `null` (« Disponibilité à confirmer ») ;
+   - `"stock"` : nombre disponible, ou `null` si non suivi.
+   Au niveau de l’oiseau, `"visible": false` masque la fiche, et `"disponible"` s’applique à toutes ses offres.
+4. Pour les plants (`plants.items`), chaque ligne reprend l’`id` d’une plante du catalogue (`data/plants.json`), avec `prix` (FCFA par pied, ou `null`), `disponible`, `visible` et `stock`. `quantiteMaxParDefaut` limite la quantité par commande lorsque le stock n’est pas indiqué.
+5. Cliquez sur « Commit changes ». Le site est republié en 1 à 2 minutes.
+
+Le total du panier ne s’affiche que lorsque tous les articles du panier ont un prix. Les commandes partent par WhatsApp vers le numéro `booking.whatsappNumber` de `config/site.config.json`, avec une référence `CMD-…`.
+
+Attention à la syntaxe JSON : guillemets droits, virgules entre les éléments, pas de virgule après le dernier élément. En cas d’erreur, GitHub permet de revenir à la version précédente (onglet « History »).
+
+## Réservation : types de visite et options
+
+Dans `config/site.config.json`, `booking.visits` liste les types de visite (famille, couple, groupe, enfants ou scolaire) et `booking.options` les options cochables (repas, dégustation, bassin : nourrir les poissons et pêche). Chaque option a un `id`, un `label` et un `hint` facultatif. Le modèle de message `booking.whatsappTemplate` peut reprendre `{options}`.

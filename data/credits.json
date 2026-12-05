@@ -1,23 +1,5 @@
 [
   {
-    "file": "images/domaine/domaine-panorama-vallon-palmeraie-azaguie.jpg",
-    "title": "Vue panoramique du domaine : vallon boisé, palmiers et jeunes plantations",
-    "author": "Domaines des Ouroubé – photographe à préciser",
-    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
-    "licenseUrl": "",
-    "sourceUrl": "",
-    "incomplete": false
-  },
-  {
-    "file": "images/domaine/domaine-panorama-verger-chateau-eau.jpg",
-    "title": "Vue du domaine",
-    "author": "Domaines des Ouroubé – photographe à préciser",
-    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
-    "licenseUrl": "",
-    "sourceUrl": "",
-    "incomplete": false
-  },
-  {
     "file": "images/domaine/domaine-vue-ensemble-batiments-palmeraie.jpg",
     "title": "Vue d’ensemble : bâtiments, grand enclos des oiseaux et palmeraie",
     "author": "Domaines des Ouroubé – photographe à préciser",
@@ -38,24 +20,6 @@
   {
     "file": "images/domaine/oiseaux-hangar-voliere-grillagee.jpg",
     "title": "Le long hangar à toit blanc, bordé de sa volière grillagée",
-    "author": "Domaines des Ouroubé – photographe à préciser",
-    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
-    "licenseUrl": "",
-    "sourceUrl": "",
-    "incomplete": false
-  },
-  {
-    "file": "images/domaine/verger-palmeraie-lisiere-vue-aerienne.jpg",
-    "title": "Là où la palmeraie rejoint le jeune verger",
-    "author": "Domaines des Ouroubé – photographe à préciser",
-    "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
-    "licenseUrl": "",
-    "sourceUrl": "",
-    "incomplete": false
-  },
-  {
-    "file": "images/domaine/energie-batiments-panneaux-solaires-enclos-palmeraie.jpg",
-    "title": "Bâtiments équipés de panneaux solaires, entre le grand enclos et la palmeraie",
     "author": "Domaines des Ouroubé – photographe à préciser",
     "license": "Propriété du domaine – droits d’usage à confirmer par M. Konaté",
     "licenseUrl": "",
@@ -537,6 +501,285 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Breasted_Red_Onagadori.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/pintade-vulturine-1200.jpg",
+    "title": "Pintade vulturine (Acryllium vulturinum) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Summer J. Smentek",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acryllium_vulturinum_408438159.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/dindon-1200.jpg",
+    "title": "Dindon (Meleagris gallopavo (forme domestique)) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Agnieszka Kwiecień, Nova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_domesticus_Indyk_domowy_2026-09-20_Uraz_05.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/yokohama-1200.jpg",
+    "title": "Yokohama (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Sammyandchickens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zwerg-Yokohama-Henne.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/soie-1200.jpg",
+    "title": "Soie (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Benjamint444",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silky_bantam.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/australorp-1200.jpg",
+    "title": "Australorp (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Palauenc05",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australorps_henne.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/sebright-1200.jpg",
+    "title": "Sebright (Gallus gallus domesticus, naine) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Latropox",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coq_Sebright_Argent%C3%A9.JPG",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/padoue-1200.jpg",
+    "title": "Padoue (grande et naine) (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "MikaelLindmark",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-Crested_Black_Polish_hen-20080728.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/wyandotte-naine-1200.jpg",
+    "title": "Wyandotte naine (Gallus gallus domesticus, naine) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Uikitireza",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coq_Wyandotte_ALN.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/faverolles-naine-1200.jpg",
+    "title": "Faverolles naine (Gallus gallus domesticus, naine) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "stephen jones from uk",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salmon_Faverolles_cock_and_hen_(cropped).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/sussex-1200.jpg",
+    "title": "Sussex (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "CaptainVindaloo",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_sussex_hen.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/pekin-1200.jpg",
+    "title": "Pékin (Gallus gallus domesticus, naine) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Uikitireza",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poule_P%C3%A9kin_blanc_1.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/orpington-1200.jpg",
+    "title": "Orpington (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Pete Cooper",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buff_Orpington_chicken,_UK.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/ayam-cemani-1200.jpg",
+    "title": "Ayam Cemani (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Uikitireza",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poule_Ayam_cemani_1.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/appenzeller-1200.jpg",
+    "title": "Appenzelloise huppée (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "gailhampshire",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Appenzeller_Spitzhauben_-_Top_Hat_Chickens_(51648804092).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/barbu-de-watermael-1200.jpg",
+    "title": "Barbu de Watermael (Gallus gallus domesticus, naine) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "RGZV Frankenthal",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014nr170_%E2%80%93_RGZV_Frankenthal_IMG061_%E2%80%93_1,0_Watermaalsche_Bartzwerge,_wachtelfarbig.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/sabelpoot-1200.jpg",
+    "title": "Sabelpoot (Gallus gallus domesticus, naine) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Uikitireza",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poule_Sabelpoot_argent%C3%A9-saumon%C3%A9_(2).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/houdan-1200.jpg",
+    "title": "Houdan (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houdan_chicken_-_Willowbank_Wildlife_Reserve_-_Christchurch,_NZ_-_DSC01705.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/vorwerk-1200.jpg",
+    "title": "Vorwerk (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Rimshot",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vorwerkhuhn_at_the_BUGA_2009.JPG",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/cream-legbar-1200.jpg",
+    "title": "Cream Legbar (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Kringln",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_Cream_Legbar_Hen_(cropped).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/combattant-anglais-1200.jpg",
+    "title": "Combattant anglais (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Gary Crossey",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Small_Red_Old_English_Rooster.JPG",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/hollandaise-huppee-1200.jpg",
+    "title": "Hollandaise huppée naine (Gallus gallus domesticus, naine) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Peer van Dongeren",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holl%C3%A4nder_Haubenhuhn_Wei%C3%9Fhaube_gesperbert_Hannover_2014.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/araucana-1200.jpg",
+    "title": "Araucana (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Uikitireza",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poule_araucana_saumon_argent%C3%A9.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/brahma-1200.jpg",
+    "title": "Brahma (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Drcbrothephotographer",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_Brahma_(maybe_bantam)_hen_in_Gyeongju_2025-01-15.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/janze-1200.jpg",
+    "title": "Janzé (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Thomon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poule_de_Janz%C3%A9_SIA.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/suedoise-a-fleurs-1200.jpg",
+    "title": "Suédoise à fleurs (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Udo Schröter",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sk%C3%A5nsk_blommeh%C3%B6na_hona_sten.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/coucou-de-rennes-1200.jpg",
+    "title": "Coucou de Rennes (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Trizek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poule_coucou_de_Rennes.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/braekel-1200.jpg",
+    "title": "Braekel (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Thomon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poule_braekel.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/frisee-1200.jpg",
+    "title": "Poule frisée (plumage frisé (plusieurs races)) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Yardsman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Frizzle_Pullets.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/minorque-1200.jpg",
+    "title": "Minorque (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Camille Gillet",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poule_Minorque_noire_1.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/crevecoeur-1200.jpg",
+    "title": "Crèvecœur (Gallus gallus domesticus) – photo d’illustration de la race, pas un oiseau du domaine",
+    "author": "Utilisateur:Blaise.desaintjouin",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crevecoeur_chicken.JPG",
+    "incomplete": false
+  },
+  {
+    "file": "images/plan/plan-ensemble-1200.jpg",
+    "title": "Crédit retiré",
+    "author": "Crédit retiré",
+    "license": "Crédit retiré",
+    "licenseUrl": "https://www.esri.com/en-us/legal/terms/full-master-agreement",
+    "sourceUrl": "",
     "incomplete": false
   }
 ]

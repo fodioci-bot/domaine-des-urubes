@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutique — Domaine des Urubés</title>
+  <meta name="description" content="Boutique du Domaine des Urubés : oiseaux d’ornement en couple, trio ou sujet seul, et plants fruitiers vendus au pied. Commande par WhatsApp.">
+  <meta name="theme-color" content="#1f5130">
+  <link rel="canonical" href="https://fodioci-bot.github.io/domaine-des-urubes/boutique.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CI">
+  <meta property="og:title" content="Boutique — Domaine des Urubés">
+  <meta property="og:description" content="Oiseaux d’ornement en couple et plants au pied : commandez par WhatsApp.">
+  <meta property="og:image" content="https://fodioci-bot.github.io/domaine-des-urubes/images/gallery/domaine-vue-ensemble-batiments-palmeraie-1200.jpg">
+  <meta property="og:image:alt" content="Domaine des Urubés, verger familial près d’Abidjan">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="favicon-180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <script type="module" crossorigin src="assets/main-D7zFZwt_.js"></script>
+    <link rel="stylesheet" crossorigin href="assets/main-BfYUkvkQ.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/menu.js" defer></script>
+  <link rel="stylesheet" href="assets/oiseaux.css">
+  <link rel="stylesheet" href="assets/boutique.css">
+  <script type="module" src="assets/boutique.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="top">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+    <a class="wordmark" href="index.html">Domaine des Urubés</a>
+    <nav aria-label="Pages" id="menu-principal">
+      <a href="index.html#loisirs">Détente &amp; loisirs</a>
+      <a href="index.html#piquenique">Pique-nique</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#restaurant">Restaurant</a>
+      <a href="oiseaux.html">Nos animaux</a>
+      <a href="catalogue.html">Nos plantes</a>
+      <a href="boutique.html" aria-current="page">Boutique</a>
+      <a href="index.html#plan">Plan</a>
+      <a href="reserver.html">Réserver</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="pill" href="reserver.html"><span class="label-long">Réserver une visite</span><span class="label-short">Réserver</span></a>
+  </header>
+  <a class="sticky-cta pill" id="cart-count-float" href="#panier">Voir le panier (<span data-cart-count>0</span>)</a>
+  <main id="contenu" class="band shop">
+    <div class="wrap">
+      <p class="kicker">Boutique</p>
+      <h1>Oiseaux d’ornement et plants au pied</h1>
+      <p class="lead">Choisissez vos oiseaux (le couple est conseillé) et vos plants, puis envoyez la commande par WhatsApp. Le domaine vous répond pour confirmer la disponibilité, le prix et le retrait ou la livraison.</p>
+      <p class="note"><strong>Prix sur demande.</strong> Les prix et les disponibilités sont confirmés par le domaine à chaque commande. Les photos sont des photos d’illustration des races et des espèces, pas des animaux ou des arbres du domaine.</p>
+      <nav class="shop-nav" aria-label="Rayons de la boutique">
+        <a class="chip" href="#rayon-oiseaux">Oiseaux d’ornement</a>
+        <a class="chip" href="#rayon-plants">Plants au pied</a>
+        <a class="chip chip-cart" href="#panier">Panier (<span data-cart-count>0</span>)</a>
+      </nav>
+      <p id="shop-status" class="shop-status" role="status" aria-live="polite"></p>
+      <div id="shop-root">
+        <section class="shop-rayon" id="rayon-oiseaux" aria-labelledby="t-oiseaux">
+          <h2 id="t-oiseaux">Oiseaux d’ornement</h2>
+          <p class="hint" id="count-oiseaux"></p>
+          <p>Vendus en <strong>couple</strong> (1 mâle + 1 femelle), en <strong>trio</strong> (1 mâle + 2 femelles) ou en <strong>sujet seul</strong>, selon l’espèce.</p>
+          <h3 class="shop-sub">Paons, faisans, pintades, canards, oies et dindons</h3>
+          <div class="plant-grid" id="grid-oiseaux"><p class="loading">Chargement…</p></div>
+          <h3 class="shop-sub">Poules d’ornement</h3>
+          <div class="plant-grid" id="grid-poules"></div>
+        </section>
+        <section class="shop-rayon" id="rayon-plants" aria-labelledby="t-plants">
+          <h2 id="t-plants">Plants au pied</h2>
+          <p class="hint" id="count-plants"></p>
+          <p>Les plants du verger sont vendus <strong>au pied</strong>. Choisissez le nombre de pieds, puis ajoutez-les au panier. Détails de chaque espèce dans le <a href="catalogue.html">catalogue</a>.</p>
+          <div class="plant-grid" id="grid-plants"></div>
+        </section>
+      </div>
+      <section class="shop-cart panel" id="panier" aria-labelledby="t-panier">
+        <h2 id="t-panier">Votre panier</h2>
+        <div id="cart-lines"></div>
+        <p id="cart-total" class="cart-total"></p>
+        <p><button type="button" class="pill pill-ghost" id="cart-clear">Vider le panier</button></p>
+        <form id="order-form" novalidate hidden>
+          <h3>Vos coordonnées</h3>
+          <div class="field"><label for="o-nom">Nom</label><input id="o-nom" name="nom" autocomplete="name" required></div>
+          <div class="field"><label for="o-tel">Téléphone</label><input id="o-tel" name="telephone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="07 00 00 00 00"></div>
+          <div class="field"><label for="o-ville">Commune ou ville de livraison</label><input id="o-ville" name="ville" autocomplete="address-level2" required placeholder="Cocody, Yopougon, Azaguié…"></div>
+          <fieldset class="field shop-mode"><legend>Retrait ou livraison</legend>
+            <label class="check"><input type="radio" name="o-mode" id="o-mode-retrait" value="retrait"> <span>Retrait au domaine (Abbé-Begnini, Azaguié)</span></label>
+            <label class="check"><input type="radio" name="o-mode" id="o-mode-livraison" value="livraison"> <span>Livraison (conditions et frais confirmés par le domaine)</span></label>
+          </fieldset>
+          <div class="field"><label for="o-note">Note (facultatif)</label><textarea id="o-note" name="note" maxlength="600" placeholder="Âge souhaité, couleur, date de retrait…"></textarea></div>
+          <p><button type="submit" class="pill btn-palm" id="order-submit">Préparer la commande</button></p>
+        </form>
+        <div id="order-result" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">Domaine des Urubés</p>
+        <p>Ouroubé · verger familial de M.&nbsp;Bakari Konaté, près d’Abidjan.</p>
+      </div>
+      <div>
+        <p class="footer-label">Écrire</p>
+        <p data-contact="phone">Téléphone&nbsp;: à renseigner dans la configuration.</p>
+        <p data-contact="email">E-mail&nbsp;: à renseigner dans la configuration.</p>
+        <p data-contact="note" hidden></p>
+
+      </div>
+      <nav aria-label="Pied de page">
+        <a href="oiseaux.html">Oiseaux d’ornement</a>
+        <a href="catalogue.html">Catalogue du verger</a>
+        <a href="boutique.html">Boutique</a>
+        <a href="reserver.html">Réserver une visite</a>
+        <a href="credits.html">Crédits photos</a>
+      </nav>
+    </div>
+    <div class="wrap"><p class="legal">Site sans traceurs. <span data-year>2026</span>.</p></div>
+  </footer>
+</body>
+</html>

@@ -11,7 +11,7 @@
   <meta property="og:locale" content="fr_CI">
   <meta property="og:title" content="Oiseaux d’ornement — Domaine des Urubés">
   <meta property="og:description" content="Paons, faisans, canards, oies et coqs Onagadori : la liste des oiseaux d’ornement du domaine.">
-  <meta property="og:image" content="https://fodioci-bot.github.io/domaine-des-urubes/images/gallery/domaine-panorama-vallon-palmeraie-azaguie-1200.jpg">
+  <meta property="og:image" content="https://fodioci-bot.github.io/domaine-des-urubes/images/gallery/domaine-vue-ensemble-batiments-palmeraie-1200.jpg">
   <meta property="og:image:alt" content="Domaine des Urubés, verger familial près d’Abidjan">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -19,18 +19,25 @@
   <link rel="manifest" href="site.webmanifest">
   <script type="module" crossorigin src="assets/main-D7zFZwt_.js"></script>
     <link rel="stylesheet" crossorigin href="assets/main-BfYUkvkQ.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/menu.js" defer></script>
   <link rel="stylesheet" href="assets/oiseaux.css">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header class="top">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal">Menu</button>
     <a class="wordmark" href="index.html">Domaine des Urubés</a>
-    <nav aria-label="Pages">
-      <a href="index.html#domaine">Le domaine</a>
-      <a href="oiseaux.html" aria-current="page">Nos oiseaux</a>
-      <a href="index.html#vergers">Vergers</a>
+    <nav aria-label="Pages" id="menu-principal">
+      <a href="index.html#loisirs">Détente &amp; loisirs</a>
+      <a href="index.html#piquenique">Pique-nique</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="index.html#restaurant">Restaurant</a>
+      <a href="oiseaux.html" aria-current="page">Nos animaux</a>
       <a href="catalogue.html">Nos plantes</a>
-      <a href="index.html#visite">Visite</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="index.html#plan">Plan</a>
+      <a href="reserver.html">Réserver</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <a class="pill" href="reserver.html"><span class="label-long">Réserver une visite</span><span class="label-short">Réserver</span></a>
@@ -42,6 +49,7 @@
       <h1>Les oiseaux du domaine</h1>
       <p class="lead">Une volière grillagée longe le hangar, et un grand enclos abrite des parcs aux toits roses.</p>
       <p class="note"><strong>Espèces à confirmer.</strong> Cette liste vient des documents de travail du domaine (programme du chef d’exploitation, programme SARA, présentation). Les espèces exactes, les effectifs et les sujets disponibles seront confirmés par M. Konaté. Les photos sont des photos d’illustration libres de droits : ce ne sont pas des oiseaux du domaine.</p>
+      <p class="shop-link"><a class="pill" href="boutique.html#rayon-oiseaux">Commander des oiseaux (couples, trios)</a></p>
       <figure class="voliere">
         <img src="images/gallery/oiseaux-hangar-voliere-grillagee-720.jpg" alt="Photo de drone : le long hangar à toit blanc, bordé de sa volière grillagée." width="768" height="480" loading="eager" decoding="async">
         <figcaption>La volière grillagée le long du hangar, vue du drone (photo du domaine).</figcaption>
@@ -58,6 +66,7 @@
             <p class="latin">Pavo cristatus</p>
             <p><span class="chip-confirm">Espèce exacte à confirmer</span></p>
             <p>Le mâle déploie sa célèbre roue de plumes pour la parade. Il demande beaucoup d’espace, des perchoirs hauts, de l’ombre et peu de passage.</p>
+            <p><a class="shop-cta" href="boutique.html#oiseau-paon">Commander</a></p>
             <p class="hint">Source de la liste : Programme du chef d’exploitation (« Parc des paons ») ; programme SARA.</p>
             <p class="hint photo-credit">Photo d’illustration : Senthi Aathavan Senthilverl, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Indian_peafowl_or_blue_peafowl_(Pavo_cristatus).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
           </div>
@@ -73,6 +82,7 @@
             <p class="latin">Phasianus colchicus</p>
             <p><span class="chip-confirm">Espèce exacte à confirmer</span></p>
             <p>Plumage cuivré, tête verte et longue queue rayée. Le faisan aime le calme, les abris végétaux et une volière couverte, car il vole.</p>
+            <p><a class="shop-cta" href="boutique.html#oiseau-faisan">Commander</a></p>
             <p class="hint">Source de la liste : Programme du chef d’exploitation (« Parc des faisans ») ; programme SARA.</p>
             <p class="hint photo-credit">Photo d’illustration : Charles J. Sharp, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Common_pheasant_(Phasianus_colchicus)_male_3.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
           </div>
@@ -88,6 +98,7 @@
             <p class="latin">Aix galericulata</p>
             
             <p>Petit canard d’Asie de l’Est au plumage très coloré. Espèce fragile : il lui faut une volière bien fermée, un bassin propre et un coin calme.</p>
+            <p><a class="shop-cta" href="boutique.html#oiseau-canard-mandarin">Commander</a></p>
             <p class="hint">Source de la liste : Programme du chef d’exploitation (« Parc des canards mandarins »).</p>
             <p class="hint photo-credit">Photo d’illustration : Alexis Lours, CC BY 4.0, <a href="https://commons.wikimedia.org/wiki/File:Mandarin_duck_(Aix_galericulata).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
           </div>
@@ -103,6 +114,7 @@
             <p class="latin">Cairina moschata (forme domestique)</p>
             
             <p>Gros canard robuste à la face rouge nue. Il apprécie l’eau propre et un sol bien drainé, sans boue.</p>
+            <p><a class="shop-cta" href="boutique.html#oiseau-canard-de-barbarie">Commander</a></p>
             <p class="hint">Source de la liste : Programme du chef d’exploitation (« Parc des canards de Barbarie ») ; plan du domaine.</p>
             <p class="hint photo-credit">Photo d’illustration : Rhododendrites, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Muscovy_duck_(26231).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
           </div>
@@ -118,6 +130,7 @@
             <p class="latin">Anser anser (forme domestique)</p>
             <p><span class="chip-confirm">Espèce exacte à confirmer</span></p>
             <p>Elle vit sur l’herbe, près d’un bassin. Vigilante, elle peut se montrer agressive en saison de ponte.</p>
+            <p><a class="shop-cta" href="boutique.html#oiseau-oie">Commander</a></p>
             <p class="hint">Source de la liste : Programme du chef d’exploitation (« Parc des oies »).</p>
             <p class="hint photo-credit">Photo d’illustration : Dominicus Johannes Bergsma, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Boerengans_(Anser_anser_forma_domesticus).19-04-2020_(d.j.b.)_02.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
           </div>
@@ -133,6 +146,7 @@
             <p class="latin">Gallus gallus domesticus (race Onagadori)</p>
             <p><span class="chip-confirm">À confirmer</span></p>
             <p>Race japonaise célèbre pour les très longues plumes de sa queue, qui peuvent atteindre plusieurs mètres. Au domaine : projet en cours, œufs ou sujets recherchés auprès de fournisseurs.</p>
+            <p><a class="shop-cta" href="boutique.html#oiseau-coq-onagadori">Commander</a></p>
             <p class="hint">Source de la liste : Présentation du domaine ; note fournisseurs du 24 novembre 2026 (œufs ou sujets recherchés, rien de confirmé).</p>
             <p class="hint photo-credit">Photo d’illustration : Diandra Dills, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Black_Breasted_Red_Onagadori.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.</p>
           </div>
@@ -157,6 +171,7 @@
       <nav aria-label="Pied de page">
         <a href="oiseaux.html">Oiseaux d’ornement</a>
         <a href="catalogue.html">Catalogue du verger</a>
+        <a href="boutique.html">Boutique</a>
         <a href="reserver.html">Réserver une visite</a>
         <a href="credits.html">Crédits photos</a>
       </nav>
