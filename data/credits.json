@@ -484,5 +484,59 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:M._H._Mathias_Jabuticaba_-_Brazilian_Grapretree_(30227738245).jpg",
     "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/paon-1200.jpg",
+    "title": "Paon bleu (Pavo cristatus) – photo d’illustration de l’espèce, pas un oiseau du domaine",
+    "author": "Senthi Aathavan Senthilverl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_peafowl_or_blue_peafowl_(Pavo_cristatus).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/faisan-1200.jpg",
+    "title": "Faisan de Colchide (Phasianus colchicus) – photo d’illustration de l’espèce, pas un oiseau du domaine",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_pheasant_(Phasianus_colchicus)_male_3.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/canard-mandarin-1200.jpg",
+    "title": "Canard mandarin (Aix galericulata) – photo d’illustration de l’espèce, pas un oiseau du domaine",
+    "author": "Alexis Lours",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandarin_duck_(Aix_galericulata).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/canard-de-barbarie-1200.jpg",
+    "title": "Canard de Barbarie (Cairina moschata (forme domestique)) – photo d’illustration de l’espèce, pas un oiseau du domaine",
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muscovy_duck_(26231).jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/oie-1200.jpg",
+    "title": "Oie domestique (Anser anser (forme domestique)) – photo d’illustration de l’espèce, pas un oiseau du domaine",
+    "author": "Dominicus Johannes Bergsma",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boerengans_(Anser_anser_forma_domesticus).19-04-2020_(d.j.b.)_02.jpg",
+    "incomplete": false
+  },
+  {
+    "file": "images/oiseaux/coq-onagadori-1200.jpg",
+    "title": "Coq Onagadori (Gallus gallus domesticus (race Onagadori)) – photo d’illustration de l’espèce, pas un oiseau du domaine",
+    "author": "Diandra Dills",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Breasted_Red_Onagadori.jpg",
+    "incomplete": false
   }
 ]
