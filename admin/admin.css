@@ -1,0 +1,50 @@
+/* Interface de gestion (maquette) */
+.admin-top{position:sticky}
+.admin-top .wordmark{font-size:22px;margin:0}
+.admin-tag{display:inline-block;margin-left:8px;font-family:var(--sans);font-size:13px;font-weight:800;background:var(--yellow);color:var(--ink);border-radius:999px;padding:3px 10px;vertical-align:middle}
+.admin-state{margin:0;color:#e3efe4;font-size:14px;flex:1;text-align:right}
+.admin-main{padding:24px 0 72px}
+.admin-main .wrap{width:min(1320px,calc(100% - 32px))}
+.admin-warning{background:#fff1c7;border:1px solid #f0d78a;border-radius:16px;padding:12px 16px;margin-bottom:16px}
+.admin-warning p{margin:0}
+.admin-warning.demo{background:#fde4dc;border-color:#f0b8a6}
+.demo-tag{font-size:12px;background:#7a2e1d;color:#fff;border-radius:999px;padding:1px 8px;margin-left:4px}
+.admin-tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--line);margin-bottom:18px}
+.admin-tabs [role=tab]{min-height:46px;padding:8px 16px;border:1px solid var(--line);border-bottom:0;border-radius:14px 14px 0 0;background:#fff;font-weight:800;cursor:pointer;color:var(--muted)}
+.admin-tabs [role=tab][aria-selected=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.admin-panel h2{margin:18px 0 8px}
+.admin-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:8px}
+.admin-toolbar .field{margin:0;min-width:180px}
+.admin-toolbar select,.admin-form select,#f-prod select,.row-card select{min-height:48px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 12px;font:inherit}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:#fff}
+.admin-table{width:100%;border-collapse:collapse;font-size:15px}
+.admin-table th,.admin-table td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.admin-table thead th{background:var(--mint);font-weight:800;position:sticky;top:0}
+.admin-table tr.is-hidden td{background:#faf7ef;color:var(--muted)}
+.admin-table .thumb img,.admin-table .thumb .photo-vide{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.motif{color:#8d1d2c;font-size:13px;font-weight:700}
+.switch{position:relative;display:inline-block;width:52px;height:30px}
+.switch input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:1}
+.switch span{position:absolute;inset:0;border-radius:999px;background:#c9c3b0;transition:background .15s}
+.switch span::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .15s}
+.switch input:checked+span{background:var(--green)}
+.switch input:checked+span::after{transform:translateX(22px)}
+.switch input:focus-visible+span{outline:3px solid var(--yellow);outline-offset:2px}
+.grid2{display:grid;gap:0 16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.grid3{display:grid;gap:0 14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.admin-form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px}
+.rows{display:grid;gap:12px}
+.row-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.box{background:#fff;border:1px solid var(--line)!important;border-radius:16px;padding:12px 14px!important}
+#edit{width:min(1180px,96vw);max-height:94vh;overflow:auto;border:0;border-radius:22px;padding:0;background:var(--paper)}
+#edit::backdrop{background:rgba(23,48,31,.55)}
+#f-prod{padding:20px 22px}
+.dialog-head,.dialog-foot{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.dialog-foot{position:sticky;bottom:-20px;z-index:2;background:var(--paper);padding:12px 22px 16px;border-top:1px solid var(--line);margin:12px -22px -20px}
+.edit-grid{display:grid;gap:20px}
+@media (min-width:980px){.edit-grid{grid-template-columns:minmax(0,1fr) 260px}.edit-preview{position:sticky;top:0;align-self:start}}
+.offer-row{display:grid;gap:0 10px;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));align-items:end;border-bottom:1px dashed var(--line);padding:6px 0 8px;margin-bottom:6px}
+.offer-row .field{margin-bottom:0}
+#ap-frame{width:100%;height:78vh;border:1px solid var(--line);border-radius:16px;background:#fff}
+.danger-zone{margin-top:20px}
+code{background:var(--mint);padding:1px 6px;border-radius:6px}
