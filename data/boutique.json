@@ -1,5 +1,5 @@
 {
-  "_lisezmoi": "Catalogue de la boutique (oiseaux et plants). Modifiable depuis admin/index.html ou directement ici. \"prix\" : montant en FCFA sans espace (ex. 15000) ou null pour « Prix sur demande ». \"disponible\" : true = disponible, false = épuisé, null = à confirmer. \"stock\" : quantité maximale commandable ou null. \"visible\": false masque le produit (indiquer la raison dans \"motifMasquage\"). Guide : README.md. PRIX D’EXEMPLE : \"prixExemple\": true sur un produit = prix factices pour la maquette (affichés comme tels). PROMOTION : \"promo\" sur un produit (toutes ses offres) ou sur une offre : {\"active\": true, \"type\": \"pourcentage\" ou \"prix\", \"pourcentage\": 15 ou \"prixPromo\": 2500, \"label\": \"Promo\", \"dateDebut\": \"AAAA-MM-JJ\" (facultatif), \"dateFin\": \"AAAA-MM-JJ\" (facultatif)}. Hors des dates, la promotion disparaît toute seule.",
+  "_lisezmoi": "Catalogue de la boutique (oiseaux et plants). Modifiable depuis admin/index.html ou directement ici. \"prix\" : montant en FCFA sans espace (ex. 15000) ou null pour « Prix sur demande ». \"disponible\" : true = disponible, false = épuisé, null = à confirmer. \"stock\" : quantité maximale commandable ou null. \"visible\": false masque le produit (indiquer la raison dans \"motifMasquage\"). Guide : README.md. PRIX D’EXEMPLE : \"prixExemple\": true sur un produit = prix factices pour la maquette (affichés comme tels). PROMOTION : \"promo\" sur un produit (toutes ses offres) ou sur une offre : {\"active\": true, \"type\": \"pourcentage\" ou \"prix\", \"pourcentage\": 15 ou \"prixPromo\": 2500, \"label\": \"Promo\", \"dateDebut\": \"AAAA-MM-JJ\" (facultatif), \"dateFin\": \"AAAA-MM-JJ\" (facultatif)}. Hors des dates, la promotion disparaît toute seule. FICHE D’IDENTIFICATION (plants) : objet \"identification\" = nomScientifique, synonymes (facultatif), famille, nomCourant, autresNoms, aireOrigine, utilites {fruit, feuille, fleur (facultatif), graine (facultatif), ecorce, racine, autres (facultatif)}. Affichée sur produit.html#identification seulement si elle est complète.",
   "version": 2,
   "devise": "FCFA",
   "libellePrixVide": "Prix sur demande",
@@ -2501,7 +2501,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus australasica",
+        "famille": "Rutaceae",
+        "nomCourant": "Citron caviar",
+        "autresNoms": "Citron doigt, finger lime",
+        "aireOrigine": "Est de l’Australie (sud-est du Queensland et nord-est de la Nouvelle-Galles du Sud)",
+        "utilites": {
+          "fruit": "Pulpe en petites perles acidulées, consommée fraîche, en cuisine et en cocktail ; zeste aromatique",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Plante de collection et d’ornement"
+        }
+      }
     },
     {
       "id": "calamondin-citronnier-chinois",
@@ -2547,7 +2561,22 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × microcarpa",
+        "synonymes": "Citrus madurensis",
+        "famille": "Rutaceae",
+        "nomCourant": "Calamondin",
+        "autresNoms": "Citronnier chinois, calamansi, lime des Philippines",
+        "aireOrigine": "Hybride (kumquat × mandarinier probable) d’Asie du Sud-Est : Philippines, Bornéo, Sumatra, jusqu’au sud de la Chine",
+        "utilites": {
+          "fruit": "Petits fruits acides pour jus, assaisonnement et confitures",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Arbuste ornemental qui fleurit et fructifie toute l’année"
+        }
+      }
     },
     {
       "id": "combava",
@@ -2593,7 +2622,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus hystrix",
+        "famille": "Rutaceae",
+        "nomCourant": "Combava",
+        "autresNoms": "Citron kaffir",
+        "aireOrigine": "Asie du Sud-Est tropicale (Indochine, Malaisie, Indonésie, Philippines, Nouvelle-Guinée)",
+        "utilites": {
+          "fruit": "Zeste très parfumé, utilisé en cuisine ; huile essentielle en parfumerie",
+          "feuille": "Aromate très utilisé dans les cuisines thaïe, cambodgienne et indonésienne (fraîche ou séchée)",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "kumquat",
@@ -2639,7 +2681,22 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus japonica",
+        "synonymes": "Fortunella spp.",
+        "famille": "Rutaceae",
+        "nomCourant": "Kumquat",
+        "autresNoms": "",
+        "aireOrigine": "Sud-est de la Chine (dont Hainan)",
+        "utilites": {
+          "fruit": "Petit fruit qui se mange entier avec sa peau sucrée ; confit ou en confiture",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Arbuste ornemental ; parent de plusieurs hybrides (limequat, calamondin)"
+        }
+      }
     },
     {
       "id": "main-de-bouddha",
@@ -2685,7 +2742,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus medica var. sarcodactylis",
+        "famille": "Rutaceae",
+        "nomCourant": "Main de Bouddha",
+        "autresNoms": "Cédrat digité",
+        "aireOrigine": "Contreforts de l’Himalaya oriental et nord du Myanmar (cédratier) ; forme « main » sélectionnée en Chine",
+        "utilites": {
+          "fruit": "Peu ou pas de pulpe ; écorce très parfumée, confite ou râpée en zeste ; écorce séchée des fruits verts utilisée en médecine traditionnelle",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Parfume les pièces ; offrande dans les temples bouddhistes"
+        }
+      }
     },
     {
       "id": "volkameriana-citronnier-volkamer",
@@ -2731,7 +2802,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × volkameriana",
+        "famille": "Rutaceae",
+        "nomCourant": "Citronnier Volkamer",
+        "autresNoms": "Volkameriana",
+        "aireOrigine": "Hybride (mandarinier × cédratier), probablement apparu en Italie",
+        "utilites": {
+          "fruit": "Fruit acide, peu consommé, parfois utilisé comme un citron",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Porte-greffe vigoureux, très utilisé pour greffer les autres agrumes"
+        }
+      }
     },
     {
       "id": "limequat",
@@ -2777,7 +2861,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × floridana",
+        "famille": "Rutaceae",
+        "nomCourant": "Limequat",
+        "autresNoms": "",
+        "aireOrigine": "Hybride (limettier × kumquat) créé en Floride (États-Unis) en 1909",
+        "utilites": {
+          "fruit": "Se mange entier ou en jus, comme une lime ; aromatise boissons, plats et conserves",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "citron-meyer",
@@ -2823,7 +2920,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × meyeri",
+        "famille": "Rutaceae",
+        "nomCourant": "Citron Meyer",
+        "autresNoms": "Citronnier de Meyer",
+        "aireOrigine": "Hybride naturel (citronnier × mandarinier ou oranger) originaire de Chine ; introduit aux États-Unis en 1908",
+        "utilites": {
+          "fruit": "Citron doux et peu acide : jus et zeste en cuisine et pâtisserie",
+          "feuille": "Parfois utilisée pour aromatiser les plats",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "lime-de-tahiti",
@@ -2869,7 +2979,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × latifolia",
+        "famille": "Rutaceae",
+        "nomCourant": "Lime de Tahiti",
+        "autresNoms": "Lime persane, citron vert",
+        "aireOrigine": "Hybride cultivé (limettier × citronnier) ; diffusé depuis Tahiti au XIXe siècle",
+        "utilites": {
+          "fruit": "Fruit sans pépins : jus pour boissons, cuisine et assaisonnement ; zeste",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "pomelo",
@@ -2915,7 +3038,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × paradisi",
+        "famille": "Rutaceae",
+        "nomCourant": "Pomelo",
+        "autresNoms": "Grapefruit",
+        "aireOrigine": "Hybride (pamplemoussier × oranger) apparu à la Barbade (Antilles) au XVIIIe siècle",
+        "utilites": {
+          "fruit": "Consommé frais ou en jus ; zeste",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Attention : le fruit et son jus modifient l’effet de certains médicaments"
+        }
+      }
     },
     {
       "id": "pamplemoussier",
@@ -2961,7 +3098,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus maxima",
+        "synonymes": "Citrus grandis",
+        "famille": "Rutaceae",
+        "nomCourant": "Pamplemousse",
+        "autresNoms": "Pamplemoussier, chadèque",
+        "aireOrigine": "Asie du Sud-Est (Indochine, Thaïlande, Myanmar, Assam)",
+        "utilites": {
+          "fruit": "Gros fruit consommé frais, en salade ou en jus ; écorce épaisse parfois confite",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "clementine",
@@ -3007,7 +3158,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × clementina",
+        "famille": "Rutaceae",
+        "nomCourant": "Clémentine",
+        "autresNoms": "Clémentinier",
+        "aireOrigine": "Hybride (mandarinier × oranger) apparu en Algérie vers 1900",
+        "utilites": {
+          "fruit": "Consommée fraîche, en jus ou en confiture ; zeste",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "mandarine",
@@ -3053,7 +3217,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus reticulata",
+        "famille": "Rutaceae",
+        "nomCourant": "Mandarine",
+        "autresNoms": "Mandarinier",
+        "aireOrigine": "Sud-est de la Chine",
+        "utilites": {
+          "fruit": "Consommée fraîche ou en jus ; peau séchée utilisée en cuisine et en médecine traditionnelle chinoise (digestion)",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "tangelo",
@@ -3099,7 +3276,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × tangelo",
+        "famille": "Rutaceae",
+        "nomCourant": "Tangelo",
+        "autresNoms": "",
+        "aireOrigine": "Hybride (mandarinier × pomelo ou pamplemoussier) obtenu en Floride (États-Unis) à la fin du XIXe siècle",
+        "utilites": {
+          "fruit": "Fruit juteux consommé frais ou en jus",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "orange",
@@ -3153,7 +3343,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Citrus × sinensis",
+        "famille": "Rutaceae",
+        "nomCourant": "Orange",
+        "autresNoms": "Oranger doux",
+        "aireOrigine": "Hybride ancien (pamplemoussier × mandarinier) originaire du sud de la Chine",
+        "utilites": {
+          "fruit": "Consommée fraîche ou en jus ; zeste en pâtisserie ; écorce riche en huile essentielle",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "orange-panachee",
@@ -3179,7 +3382,22 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": false,
-      "motifMasquage": "Pas de photo libre."
+      "motifMasquage": "Pas de photo libre.",
+      "identification": {
+        "nomScientifique": "Citrus × sinensis",
+        "synonymes": "",
+        "famille": "Rutaceae",
+        "nomCourant": "Orange",
+        "autresNoms": "Oranger panaché",
+        "aireOrigine": "Hybride ancien (pamplemoussier × mandarinier) originaire du sud de la Chine",
+        "utilites": {
+          "fruit": "Consommée fraîche ou en jus ; zeste ; peau rayée vert et jaune",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Feuillage et fruits panachés, très décoratifs"
+        }
+      }
     },
     {
       "id": "baie-de-miracle",
@@ -3225,7 +3443,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Synsepalum dulcificum",
+        "famille": "Sapotaceae",
+        "nomCourant": "Baie miracle",
+        "autresNoms": "Fruit miracle, miracle berry",
+        "aireOrigine": "Afrique de l’Ouest et centrale (de la Côte d’Ivoire et du Ghana au Congo)",
+        "utilites": {
+          "fruit": "Petite baie rouge qui fait paraître sucrés les aliments acides pendant 30 minutes à 2 heures (miraculine)",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "chat-noir-tamarinier-noir",
@@ -3316,7 +3547,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Saba senegalensis",
+        "famille": "Apocynaceae",
+        "nomCourant": "Saba",
+        "autresNoms": "Liane saba, zaban (dioula)",
+        "aireOrigine": "Afrique de l’Ouest (du Sénégal au Bénin, jusqu’en Centrafrique)",
+        "utilites": {
+          "fruit": "Pulpe orangée acidulée et sucrée, consommée fraîche, en jus ou avec du sucre",
+          "feuille": "Macération contre les vomissements et les maux de ventre ; teinture",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Soins de la stérilité féminine",
+          "autres": "Latex : contre la toux"
+        }
+      }
     },
     {
       "id": "fromager",
@@ -3362,7 +3607,22 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Ceiba pentandra",
+        "famille": "Malvaceae, anciennement Bombacaceae",
+        "nomCourant": "Fromager",
+        "autresNoms": "Kapokier",
+        "aireOrigine": "Amérique tropicale (du Mexique au Brésil, Antilles) ; présent en Afrique de l’Ouest depuis très longtemps",
+        "utilites": {
+          "fruit": "Kapok (bourre du fruit) pour coussins et matelas ; jeunes fruits cuits en sauce",
+          "feuille": "Feuilles et fleurs cuites en sauce ; bains de feuilles ; fourrage",
+          "graine": "Graines grillées consommées ; huile pour le savon",
+          "ecorce": "Décoction contre les maux de ventre, la diarrhée, la fièvre et les maux de dents ; gomme",
+          "racine": "Contre la diarrhée et la dysenterie",
+          "autres": "Fleurs mellifères ; arbre majestueux souvent vénéré dans les villages"
+        }
+      }
     },
     {
       "id": "baobab",
@@ -3408,7 +3668,22 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Adansonia digitata",
+        "famille": "Malvaceae, anciennement Bombacaceae",
+        "nomCourant": "Baobab",
+        "autresNoms": "Pain de singe (fruit)",
+        "aireOrigine": "Afrique tropicale sèche et orientale (jusqu’en Afrique australe et au sud de l’Arabie)",
+        "utilites": {
+          "fruit": "Pulpe sèche comestible (pain de singe) : jus, bouillies, glaces",
+          "feuille": "Feuilles comestibles, fraîches ou en poudre dans les sauces",
+          "fleur": "Comestibles",
+          "graine": "Huile comestible et de beauté ; graines grillées",
+          "ecorce": "Fibre pour cordage, filets et paniers",
+          "racine": "Jeunes racines des plantules consommées ; décoction fortifiante et contre le paludisme"
+        }
+      }
     },
     {
       "id": "ake-ackee-aki",
@@ -3499,7 +3774,22 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Parkia biglobosa",
+        "famille": "Fabaceae",
+        "nomCourant": "Néré",
+        "autresNoms": "Arbre à soumbala, caroubier africain",
+        "aireOrigine": "Savanes d’Afrique de l’Ouest et du Centre (du Sénégal au Soudan du Sud)",
+        "utilites": {
+          "fruit": "Pulpe jaune sucrée, mangée telle quelle, en boisson ou en farine pour beignets",
+          "feuille": "Parfois mangées en légume ; engrais vert ; médecine traditionnelle",
+          "fleur": "Jeunes boutons floraux en salade",
+          "graine": "Graines fermentées : soumbala, condiment des sauces ; grillées, substitut de café",
+          "ecorce": "Riche en tanins (tannage des peaux) ; partie la plus utilisée en médecine traditionnelle",
+          "racine": "Décoction contre la coccidiose des volailles ; fibres pour petits paniers"
+        }
+      }
     },
     {
       "id": "karite",
@@ -3545,7 +3835,24 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Vitellaria paradoxa",
+        "synonymes": "Butyrospermum parkii",
+        "famille": "Sapotaceae",
+        "nomCourant": "Karité",
+        "autresNoms": "Arbre à beurre",
+        "aireOrigine": "Savanes d’Afrique de l’Ouest et du Centre, jusqu’en Ouganda et en Éthiopie",
+        "utilites": {
+          "fruit": "Pulpe sucrée consommée fraîche",
+          "feuille": "Contre les maux de ventre ; moussent dans l’eau pour laver",
+          "fleur": "Parfois en beignets ; très mellifères",
+          "graine": "Amande : beurre de karité (cuisine, savon, soins de la peau)",
+          "ecorce": "Contre la diarrhée et la dysenterie ; latex utilisé comme colle",
+          "racine": "Contre la diarrhée, la jaunisse et les maux de ventre",
+          "autres": "Chenilles comestibles vivant sur ses feuilles"
+        }
+      }
     },
     {
       "id": "koto",
@@ -3571,7 +3878,21 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": false,
-      "motifMasquage": "Pas de photo libre."
+      "motifMasquage": "Pas de photo libre.",
+      "identification": {
+        "nomScientifique": "Pterygota macrocarpa",
+        "famille": "Malvaceae, anciennement Sterculiaceae",
+        "nomCourant": "Koto",
+        "autresNoms": "",
+        "aireOrigine": "Forêts d’Afrique de l’Ouest et centrale (de la Sierra Leone au Congo)",
+        "utilites": {
+          "fruit": "Pas d’usage courant connu",
+          "feuille": "Grandes feuilles pour emballer les aliments ; décoction contre maux de ventre et troubles urinaires (Nigeria)",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Bois d’œuvre (koto) pour menuiserie et contreplaqué"
+        }
+      }
     },
     {
       "id": "akpi",
@@ -3616,7 +3937,21 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": false,
-      "motifMasquage": "La seule photo libre ne montre que le tronc."
+      "motifMasquage": "La seule photo libre ne montre que le tronc.",
+      "identification": {
+        "nomScientifique": "Ricinodendron heudelotii",
+        "famille": "Euphorbiaceae",
+        "nomCourant": "Akpi",
+        "autresNoms": "Djansang, essessang",
+        "aireOrigine": "Forêts d’Afrique tropicale (de la Guinée à l’Angola et à l’Afrique de l’Est)",
+        "utilites": {
+          "fruit": "Pas d’usage courant connu",
+          "feuille": "Cuites en légume ; contre la dysenterie, les maux de ventre et la fièvre",
+          "graine": "Amandes (akpi) en condiment qui épaissit les sauces ; huile comestible",
+          "ecorce": "Contre la toux, la constipation, la dysenterie et les rhumatismes",
+          "racine": "Aphrodisiaque (Côte d’Ivoire)"
+        }
+      }
     },
     {
       "id": "palmier-sauvage",
@@ -3707,7 +4042,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Averrhoa carambola",
+        "famille": "Oxalidaceae",
+        "nomCourant": "Carambole",
+        "autresNoms": "Carambolier, fruit étoile",
+        "aireOrigine": "Indonésie (Java, Moluques, Sulawesi)",
+        "utilites": {
+          "fruit": "Fruit en étoile consommé frais, en jus ou en salade",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Attention : fruit déconseillé aux personnes souffrant des reins"
+        }
+      }
     },
     {
       "id": "grumichama-gumichama",
@@ -3752,7 +4101,20 @@
       "quantiteMax": 50,
       "disponible": null,
       "visible": false,
-      "motifMasquage": "Crédit photo incomplet (auteur seulement « présumé »)."
+      "motifMasquage": "Crédit photo incomplet (auteur seulement « présumé »).",
+      "identification": {
+        "nomScientifique": "Eugenia brasiliensis",
+        "famille": "Myrtaceae",
+        "nomCourant": "Grumichama",
+        "autresNoms": "Cerise du Brésil",
+        "aireOrigine": "Forêt atlantique du Brésil (du Nord-Est au Sud)",
+        "utilites": {
+          "fruit": "Baies sucrées, à la façon d’une cerise, fraîches ou en confiture",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "cocotier-varietes-a-preciser",
@@ -3798,7 +4160,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Cocos nucifera",
+        "famille": "Arecaceae",
+        "nomCourant": "Cocotier",
+        "autresNoms": "Noix de coco (fruit)",
+        "aireOrigine": "Pacifique occidental et Asie du Sud-Est insulaire (Philippines, Moluques, Nouvelle-Guinée, Mélanésie)",
+        "utilites": {
+          "fruit": "Eau de coco, chair (lait, huile, coprah) ; bourre pour cordes et nattes ; coque en ustensiles et charbon",
+          "feuille": "Palmes pour toitures, nattes et paniers",
+          "fleur": "Sève des inflorescences : vin de palme et sucre",
+          "ecorce": "Pas d’écorce vraie : le tronc (stipe) sert de bois de construction",
+          "racine": "Décoction contre la diarrhée"
+        }
+      }
     },
     {
       "id": "goyavier-varietes-a-preciser",
@@ -3844,7 +4220,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Psidium guajava",
+        "famille": "Myrtaceae",
+        "nomCourant": "Goyavier",
+        "autresNoms": "Goyave (fruit)",
+        "aireOrigine": "Amérique tropicale (du Mexique au nord de l’Amérique du Sud ; origine précise incertaine)",
+        "utilites": {
+          "fruit": "Fruit frais, en jus, confiture ou pâte de fruit ; très riche en vitamine C",
+          "feuille": "Infusion contre la diarrhée",
+          "ecorce": "Infusion contre la diarrhée",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "safou-prunier-safou",
@@ -3890,7 +4279,22 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Dacryodes edulis",
+        "synonymes": "Pachylobus edulis",
+        "famille": "Burseraceae",
+        "nomCourant": "Safou",
+        "autresNoms": "Prunier safou, safoutier, prune africaine",
+        "aireOrigine": "Afrique centrale (du Nigeria au Congo et à l’Angola)",
+        "utilites": {
+          "fruit": "Pulpe riche en huile, mangée ramollie à l’eau chaude ou braisée",
+          "feuille": "Contre les troubles digestifs, les maux de dents et d’oreille",
+          "fleur": "Mellifères",
+          "ecorce": "Contre la dysenterie et l’anémie ; résine pour les cicatrices",
+          "racine": "Écorce des racines contre la lèpre"
+        }
+      }
     },
     {
       "id": "pomme-a-clarifier",
@@ -3981,7 +4385,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Annona squamosa",
+        "famille": "Annonaceae",
+        "nomCourant": "Pomme cannelle",
+        "autresNoms": "Attier",
+        "aireOrigine": "Mexique, Amérique centrale et Colombie",
+        "utilites": {
+          "fruit": "Pulpe blanche sucrée consommée fraîche",
+          "feuille": "Décoction contre la dysenterie ; en cataplasme sur les plaies",
+          "graine": "Toxiques, à ne pas consommer ; réduites en poudre comme insecticide",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "corossolier-batard",
@@ -4117,7 +4535,22 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Artocarpus altilis",
+        "famille": "Moraceae",
+        "nomCourant": "Arbre à pain",
+        "autresNoms": "Rima, uru",
+        "aireOrigine": "Pacifique occidental (Micronésie), domestiqué à partir d’une espèce de Nouvelle-Guinée",
+        "utilites": {
+          "fruit": "Fruit riche en amidon, mangé cuit (bouilli, frit, braisé) ou en farine",
+          "feuille": "Infusion contre l’hypertension (Antilles)",
+          "fleur": "Inflorescences mâles confites (Antilles)",
+          "ecorce": "Écorce interne : fibre pour étoffe (tapa) en Océanie",
+          "racine": "Pas d’usage courant connu",
+          "autres": "Latex : colle et calfatage des pirogues"
+        }
+      }
     },
     {
       "id": "mirabelle",
@@ -4208,7 +4641,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Spondias dulcis",
+        "synonymes": "Spondias cytherea",
+        "famille": "Anacardiaceae",
+        "nomCourant": "Pomme cythère",
+        "autresNoms": "Prune de Cythère, prunier de Cythère",
+        "aireOrigine": "Mélanésie et Moluques (Nouvelle-Guinée, îles Salomon)",
+        "utilites": {
+          "fruit": "Consommée verte ou mûre, fraîche, en jus, en confiture ou en achards",
+          "feuille": "Jeunes feuilles comestibles, pour assaisonner (Asie, Pacifique)",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "anacardier",
@@ -4254,7 +4701,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Anacardium occidentale",
+        "famille": "Anacardiaceae",
+        "nomCourant": "Anacarde",
+        "autresNoms": "Anacardier, cajou, pomme de cajou",
+        "aireOrigine": "Nord-est du Brésil (cultivé en Afrique tropicale et en Inde)",
+        "utilites": {
+          "fruit": "Pulpe (pomme de cajou) et amande (noix de cajou) comestibles ; la coque de la noix est irritante, la noix se mange décortiquée et grillée",
+          "feuille": "Diabète, ulcère peptique, hypertension ; jeunes feuilles mangées en légume",
+          "ecorce": "Anti-inflammatoire, diabète, hypertension, diarrhée ; tanins et teinture jaune",
+          "racine": "Diarrhée, gastralgie, toux"
+        }
+      }
     },
     {
       "id": "avocatier-varietes-a-preciser",
@@ -4300,7 +4760,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Persea americana",
+        "famille": "Lauraceae",
+        "nomCourant": "Avocatier",
+        "autresNoms": "Avocat (fruit)",
+        "aireOrigine": "Mexique et Amérique centrale",
+        "utilites": {
+          "fruit": "Chair consommée crue ; huile alimentaire et cosmétique",
+          "feuille": "Toxiques pour les animaux (chevaux, chèvres, oiseaux)",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "corossol-corossolier-ordinaire",
@@ -4346,7 +4819,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Annona muricata",
+        "famille": "Annonaceae",
+        "nomCourant": "Corossol",
+        "autresNoms": "Corossolier, graviola",
+        "aireOrigine": "Amérique centrale et nord-ouest de l’Amérique du Sud",
+        "utilites": {
+          "fruit": "Pulpe blanche juteuse, nature, en jus ou en sorbet ; graines noires à ne pas consommer",
+          "feuille": "Infusion calmante, contre l’insomnie (consommation régulière déconseillée)",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "coeur-de-boeuf",
@@ -4392,7 +4878,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Annona reticulata",
+        "famille": "Annonaceae",
+        "nomCourant": "Cœur de bœuf",
+        "autresNoms": "Corossol cœur de bœuf",
+        "aireOrigine": "Mexique, Amérique centrale, Colombie et Venezuela",
+        "utilites": {
+          "fruit": "Pulpe crémeuse et sucrée consommée fraîche ; graines à ne pas consommer",
+          "feuille": "Décoction en médecine traditionnelle (Jamaïque, Panama) ; tannage et teinture",
+          "ecorce": "Décoction en médecine traditionnelle (Jamaïque, Panama)",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "ananas-varietes-a-preciser",
@@ -4438,7 +4937,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Ananas comosus",
+        "famille": "Bromeliaceae",
+        "nomCourant": "Ananas",
+        "autresNoms": "",
+        "aireOrigine": "Amérique du Sud (Brésil, Paraguay, nord de l’Argentine et bassin amazonien)",
+        "utilites": {
+          "fruit": "Fruit frais, en jus ou en confiture ; peau fermentée en boisson",
+          "feuille": "Fibres pour tisser (tissu piña des Philippines)",
+          "ecorce": "Pas d’écorce : plante herbacée",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "pomme-caimite-pomme-au-lait",
@@ -4484,7 +4996,20 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Chrysophyllum cainito",
+        "famille": "Sapotaceae",
+        "nomCourant": "Pomme caïmite",
+        "autresNoms": "Pomme de lait, caïmitier, pomme étoilée",
+        "aireOrigine": "Amérique centrale (Panama) ; cultivée depuis longtemps aux Antilles",
+        "utilites": {
+          "fruit": "Pulpe laiteuse et sucrée consommée fraîche (la peau, riche en latex, ne se mange pas)",
+          "feuille": "Infusion contre le diabète et les douleurs rhumatismales",
+          "ecorce": "Décoction tonique et contre la toux",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     },
     {
       "id": "jaboticaba",
@@ -4530,7 +5055,21 @@
       "disponible": null,
       "visible": true,
       "motifMasquage": "",
-      "prixExemple": true
+      "prixExemple": true,
+      "identification": {
+        "nomScientifique": "Plinia cauliflora",
+        "synonymes": "Myrciaria cauliflora",
+        "famille": "Myrtaceae",
+        "nomCourant": "Jaboticaba",
+        "autresNoms": "Jabuticaba, arbre à raisin du Brésil",
+        "aireOrigine": "Brésil (forêt atlantique) et Bolivie",
+        "utilites": {
+          "fruit": "Baies qui poussent sur le tronc, mangées fraîches, en jus, gelée ou liqueur ; peau séchée en décoction contre la diarrhée et l’asthme (Brésil)",
+          "feuille": "Pas d’usage courant connu",
+          "ecorce": "Pas d’usage courant connu",
+          "racine": "Pas d’usage courant connu"
+        }
+      }
     }
   ],
   "mentionExemple": "Prix donnés à titre d’exemple pour la maquette, tarifs réels confirmés par le domaine."

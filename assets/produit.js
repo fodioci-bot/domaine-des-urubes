@@ -1,12 +1,33 @@
 // Fiche produit : photo, description, choix de l'offre (couple par défaut), quantité, ajout au panier, produits similaires.
 import {
   chargerDonnees, trouverProduit, produitsVisibles, nomSousCategorie, nomCategorie, libellePrix, dispoOffre,
-  libelleDispo, classeDispo, quantiteMax, infoPrix, htmlPrix, htmlBadgesPrix, mentionExemple, aUnPrix, htmlPhoto, htmlCredit, ajouterAuPanier, carteProduit, escapeHtml, toast, enApercu,
+  libelleDispo, classeDispo, quantiteMax, infoPrix, htmlPrix, htmlBadgesPrix, mentionExemple, aUnPrix, htmlPhoto, htmlCredit, ajouterAuPanier, carteProduit, escapeHtml, toast, enApercu, ficheComplete, PARTIES_ARBRE,
 } from './shop-core.js';
 
 const $ = (s) => document.querySelector(s);
 const id = new URLSearchParams(location.search).get('id') || '';
 const sfx = enApercu ? '&apercu=1' : '';
+
+function htmlIdentification(p) {
+  if (p.categorie !== 'plants' || !ficheComplete(p)) return '';
+  const i = p.identification; const u = i.utilites || {};
+  const lignes = PARTIES_ARBRE.filter(([k, , oblig]) => oblig || (u[k] && u[k].trim()))
+    .map(([k, l]) => `<div class="idf-use idf-${k}"><dt>${escapeHtml(l)}</dt><dd>${escapeHtml(u[k])}</dd></div>`).join('');
+  return `<section class="band identification-band" id="identification" aria-labelledby="idf-titre">
+    <div class="wrap"><div class="idf-card">
+      <p class="idf-kicker">Fiche de l’arbre · plaque QR</p>
+      <h2 id="idf-titre">Identification de l’arbre</h2>
+      <dl class="idf-main">
+        <div class="idf-row"><dt>Nom scientifique (famille)</dt><dd><em class="idf-latin">${escapeHtml(i.nomScientifique)}</em> <span class="idf-fam">(${escapeHtml(i.famille)})</span>${i.synonymes ? `<span class="idf-autres">Synonyme : <em>${escapeHtml(i.synonymes)}</em></span>` : ''}</dd></div>
+        <div class="idf-row"><dt>Nom vernaculaire ou courant</dt><dd><strong>${escapeHtml(i.nomCourant)}</strong>${i.autresNoms ? `<span class="idf-autres">Autres noms : ${escapeHtml(i.autresNoms)}</span>` : ''}</dd></div>
+        <div class="idf-row"><dt>Aire d’origine</dt><dd>${escapeHtml(i.aireOrigine)}</dd></div>
+      </dl>
+      <h3 class="idf-sub">Utilité</h3>
+      <dl class="idf-uses">${lignes}</dl>
+      <p class="idf-avert" role="note">Usages traditionnels, ne remplacent pas un avis médical.</p>
+    </div></div>
+  </section>`;
+}
 
 function introuvable() {
   document.title = 'Produit introuvable — Domaine du Ouroubey';
@@ -59,6 +80,12 @@ function introuvable() {
       </form>
     </div>
   </article>`;
+  const idf = htmlIdentification(p);
+  if (idf) {
+    $('.product-band').insertAdjacentHTML('afterend', idf);
+    $('.product-info .latin')?.insertAdjacentHTML('afterend', '<p><a class="pill pill-green idf-lien" href="#identification">Fiche d’identification de l’arbre ↓</a></p>');
+    if (location.hash === '#identification') requestAnimationFrame(() => document.getElementById('identification')?.scrollIntoView());
+  }
 
   const form = $('#achat'); const qte = $('#qte');
   const offre = () => p.offres.find((o) => o.id === (form.querySelector('input[name=offre]:checked') || {}).value);

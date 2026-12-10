@@ -2,7 +2,7 @@
 // Aucun mot de passe ni jeton dans le code : le jeton GitHub est collé par l'utilisateur et gardé en sessionStorage.
 import {
   CLE_BROUILLON_BOUTIQUE, CLE_BROUILLON_CONFIG, CLE_BROUILLON_FAQ, CLE_COMMANDES, carteProduit, libellePrix, dispoProduit, libelleDispo,
-  classeDispo, htmlPhoto, infoPrix, promoActive, nomSousCategorie, nomCategorie, escapeHtml,
+  classeDispo, htmlPhoto, infoPrix, promoActive, nomSousCategorie, nomCategorie, escapeHtml, manquesIdentification, PARTIES_ARBRE,
 } from '../assets/shop-core.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -69,6 +69,7 @@ function complet(p) {
   if (!p.credit || !p.credit.auteur || !p.credit.licence || !p.credit.source) m.push('crédit photo complet (auteur, licence, source)');
   if (!p.description) m.push('description');
   if (!p.nom) m.push('nom');
+  if (p.categorie === 'plants' && manquesIdentification(p.identification).length) m.push(`fiche d’identification de l’arbre complète (${manquesIdentification(p.identification).join(', ')})`);
   return m;
 }
 
@@ -136,6 +137,11 @@ function ouvrirEdition(p, nouveau = false) {
   $('#e-promo').innerHTML = champsPromo(p.promo, 'Promotion sur tout le produit (toutes les offres)');
   f.disponible.value = p.disponible === true ? 'true' : p.disponible === false ? 'false' : '';
   f.visible.checked = p.visible !== false; f.motifMasquage.value = p.motifMasquage || '';
+  const idf = p.identification || {};
+  f.idfSci.value = idf.nomScientifique || ''; f.idfSyn.value = idf.synonymes || ''; f.idfFam.value = idf.famille || ''; f.idfNom.value = idf.nomCourant || '';
+  f.idfAutres.value = idf.autresNoms || ''; f.idfAire.value = idf.aireOrigine || '';
+  for (const [k] of PARTIES_ARBRE) f[`u_${k}`].value = idf.utilites?.[k] || '';
+  $('#e-idf').hidden = p.categorie !== 'plants';
   $('#e-photos').innerHTML = [...new Set(B.produits.map((x) => x.photo?.base).filter(Boolean))].map((b) => `<option value="${escapeHtml(b)}">`).join('');
   $('#e-erreurs').hidden = true;
   f.id.readOnly = !nouveau;
@@ -164,6 +170,11 @@ function lireFormulaire() {
     offreParDefaut: f.offreParDefaut.value || offres[0]?.id || '', quantiteMax: num(f.quantiteMax.value) || (f.categorie.value === 'plants' ? 50 : 10),
     prixExemple: f.prixExemple.checked, promo: promoProduit, disponible: tri(f.disponible.value), visible: f.visible.checked, motifMasquage: f.visible.checked ? '' : f.motifMasquage.value.trim(),
   };
+  const utilites = {};
+  for (const [k] of PARTIES_ARBRE) { const v = f[`u_${k}`].value.trim(); if (v) utilites[k] = v; }
+  const idf = { nomScientifique: f.idfSci.value.trim(), synonymes: f.idfSyn.value.trim(), famille: f.idfFam.value.trim(), nomCourant: f.idfNom.value.trim(), autresNoms: f.idfAutres.value.trim(), aireOrigine: f.idfAire.value.trim(), utilites };
+  const idfVide = !idf.nomScientifique && !idf.synonymes && !idf.famille && !idf.nomCourant && !idf.autresNoms && !idf.aireOrigine && !Object.keys(utilites).length;
+  if (p.categorie === 'plants' && !idfVide) p.identification = idf; else delete p.identification;
   return p;
 }
 function valider(p) {
@@ -192,7 +203,7 @@ function brancherEdition() {
   const f = $('#f-prod');
   f.addEventListener('input', () => apercuCarte());
   f.addEventListener('change', (e) => {
-    if (e.target.id === 'e-cat') remplirSous(e.target.value);
+    if (e.target.id === 'e-cat') { remplirSous(e.target.value); $('#e-idf').hidden = e.target.value !== 'plants'; }
     if (e.target.matches('[data-o=id]')) majDefaut($('#e-def').value);
     if (e.target.id === 'e-nom' && !f.id.readOnly && !f.id.value) f.id.value = slug(e.target.value);
     apercuCarte();

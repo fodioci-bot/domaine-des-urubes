@@ -269,3 +269,23 @@ export function carteProduit(p, boutique, prefixe = '') {
     </div>
   </article></li>`;
 }
+
+// ---------- fiche d'identification des arbres (plants) ----------
+/** Ordre et libellés des usages, dans l'ordre de la fiche de Franck. */
+export const PARTIES_ARBRE = [
+  ['fruit', 'Fruit', true], ['feuille', 'Feuille', true], ['fleur', 'Fleur', false], ['graine', 'Graine', false],
+  ['ecorce', 'Écorce', true], ['racine', 'Racine', true], ['autres', 'Autres', false],
+];
+/** Champs manquants de la fiche (vide = fiche complète, publiable). */
+export function manquesIdentification(idf) {
+  const m = [];
+  if (!idf) return ['fiche entière'];
+  const t = (v) => typeof v === 'string' && v.trim() !== '';
+  if (!t(idf.nomScientifique)) m.push('nom scientifique');
+  if (!t(idf.famille)) m.push('famille');
+  if (!t(idf.nomCourant)) m.push('nom courant');
+  if (!t(idf.aireOrigine)) m.push('aire d’origine');
+  for (const [k, lib, oblig] of PARTIES_ARBRE) if (oblig && !t(idf.utilites?.[k])) m.push(`utilité : ${lib.toLowerCase()}`);
+  return m;
+}
+export const ficheComplete = (p) => !!p?.identification && manquesIdentification(p.identification).length === 0;

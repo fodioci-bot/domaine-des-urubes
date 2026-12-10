@@ -82,6 +82,10 @@ Quand des prix sont saisis, le filtre et le tri par prix apparaissent dans la bo
 
 Attention à la syntaxe JSON : guillemets droits, virgules entre les éléments, pas de virgule après le dernier. En cas d’erreur, l’onglet « History » de GitHub permet de revenir à la version précédente.
 
+### Fiche « Identification de l’arbre » (plaques QR)
+
+Chaque plant visible porte, dans `data/boutique.json`, un objet `identification` : `nomScientifique`, `synonymes` (facultatif), `famille` (nom APG actuel, ancien nom après « anciennement »), `nomCourant`, `autresNoms`, `aireOrigine` et `utilites` (`fruit`, `feuille`, `fleur` et `graine` facultatifs, `ecorce`, `racine`, `autres` facultatif). La fiche s’affiche sous l’achat, sur `produit.html?id=<identifiant>#identification` : c’est l’adresse à encoder dans le QR de la plaque. Elle n’apparaît que si tous les champs obligatoires sont remplis ; un plant sans fiche complète ne peut pas être rendu visible depuis l’interface de gestion. Si aucun usage n’est connu pour une partie, écrire « Pas d’usage courant connu ». Les usages médicinaux sont des usages traditionnels : la fiche affiche « Usages traditionnels, ne remplacent pas un avis médical ». Ne changez pas l’identifiant d’un plant : les QR déjà imprimés cesseraient de fonctionner.
+
 ## Réservation : types de visite et options
 
 Dans `config/site.config.json`, `booking.visits` liste les types de visite (famille, couple, groupe, enfants ou scolaire) et `booking.options` les options à cocher (repas, dégustation, bassin : nourrir les poissons et pêche). Chaque option a un `id`, un `label` et un `hint` facultatif. Le modèle de message `booking.whatsappTemplate` peut reprendre `{options}`. Les horaires affichés sur la page Contact sont dans `contact.hours`.
