@@ -5,7 +5,7 @@
   if (!zone) return;
   const racine = document.documentElement.dataset.root || '';
   const apercu = new URLSearchParams(location.search).get('apercu') === '1';
-  const MESSAGE = 'Bonjour, je souhaite des informations sur le Domaine des Ouroubés';
+  const MESSAGE = 'Bonjour, je souhaite des informations sur le Domaine du Ouroubey';
   const lire = (k) => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
 
   function lien(texte, href, externe) {

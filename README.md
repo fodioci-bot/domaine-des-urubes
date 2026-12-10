@@ -1,4 +1,4 @@
-# Domaine des Ouroubés
+# Domaine du Ouroubey
 
 Site du verger familial de M. Bakari Konaté, à Abbé-Begnini (Azaguié, Côte d’Ivoire). Version consultable en ligne :
 
@@ -90,7 +90,7 @@ Dans `config/site.config.json`, `booking.visits` liste les types de visite (fami
 
 - **Animations légères** (`assets/motion.css`, `assets/motion.js`) : palmiers, soleil, paon et reflets du bassin dans l’illustration d’accueil ; apparition des cartes au défilement ; léger rebond du compteur du panier ; survol des boutons et des cartes. CSS et quelques lignes de JavaScript, aucune bibliothèque. Tout est coupé quand l’appareil demande moins d’animations (`prefers-reduced-motion`).
 - **Plan illustré du parcours** (section « Parcours de visite » de `domaine.html`, aperçu sur l’accueil) : un dessin vectoriel « carte au trésor », **schématique** : il n’a ni échelle, ni mesure, ni position réelle, et la mention « Plan illustratif, non à l’échelle » y figure. Cliquer (ou Entrée / Espace) sur un numéro ouvre une bulle avec le nom et la description de l’étape. Les étapes sont aussi listées en texte sous le plan ; les descriptions de la bulle viennent de cette liste (`domaine.html`, liste `data-carte-liste`).
-- **Bouton WhatsApp flottant** : sur toutes les pages publiques (pas dans l’interface de gestion), il utilise `booking.whatsappNumber` de `config/site.config.json` avec le message « Bonjour, je souhaite des informations sur le Domaine des Ouroubés ». Il est placé en bas à droite, et les notifications du panier (« ajouté ») sont remontées au-dessus de lui.
+- **Bouton WhatsApp flottant** : sur toutes les pages publiques (pas dans l’interface de gestion), il utilise `booking.whatsappNumber` de `config/site.config.json` avec le message « Bonjour, je souhaite des informations sur le Domaine du Ouroubey ». Il est placé en bas à droite, et les notifications du panier (« ajouté ») sont remontées au-dessus de lui.
 - **FAQ** (`contact.html#faq`, lien depuis l’accueil) : les questions et réponses sont dans `data/faq.json`. Jetons possibles dans une réponse : `{whatsapp}`, `{adresse}`, `{horaires}`, `{itineraire}`, `{prix_visites}`, `{reserver}`, `{boutique}`. Quand une information n’est pas connue (horaires détaillés, tarifs, animaux de compagnie, livraison…), la réponse dit « À préciser, contactez-nous sur WhatsApp » : n’inventez ni tarif, ni horaire, ni règle. Le lien d’itinéraire est construit à partir de l’adresse de la configuration (ou de `contact.mapUrl` s’il est renseigné).
 
 ## Interface de gestion (`admin/index.html`)
@@ -102,7 +102,7 @@ Adresse : `https://fodioci-bot.github.io/domaine-des-urubes/admin/`. Aucune page
 ### Connexion de démonstration
 
 - L’écran de connexion (e-mail, mot de passe, « Se connecter ») est la seule chose affichée tant qu’on n’est pas connecté : le code de l’interface n’est même pas chargé.
-- E-mail autorisé : `admin@ouroubes.example`. Le mot de passe n’est **jamais** écrit dans le code ni dans le dépôt : `admin/auth.json` ne contient qu’un sel aléatoire et l’empreinte PBKDF2-SHA256 (200 000 itérations) calculée par le navigateur (Web Crypto). Si `auth.json` est absent ou vide, l’interface reste verrouillée avec « Accès démo non configuré ».
+- E-mail autorisé : `admin@ouroubey.example`. Le mot de passe n’est **jamais** écrit dans le code ni dans le dépôt : `admin/auth.json` ne contient qu’un sel aléatoire et l’empreinte PBKDF2-SHA256 (200 000 itérations) calculée par le navigateur (Web Crypto). Si `auth.json` est absent ou vide, l’interface reste verrouillée avec « Accès démo non configuré ».
 - La session est gardée dans le `sessionStorage` de l’onglet et se ferme après 30 minutes d’inactivité. « Se déconnecter » efface la session, les brouillons et le jeton GitHub éventuel. Après 5 échecs, les tentatives sont bloquées pendant 1 minute.
 - Limite à connaître : `auth.json` est public (comme tout fichier d’un site statique). Quelqu’un qui le télécharge peut chercher le mot de passe par essais hors ligne : un mot de passe court se retrouve vite. C’est pour cela que cette connexion reste une démonstration.
 
@@ -135,4 +135,4 @@ Les modifications sont gardées automatiquement dans un brouillon local (`localS
 
 ## Pied de page et crédits
 
-Toutes les pages (interface de gestion comprise) affichent « © 2026 Domaine des Ouroubés. Tous droits réservés. » (l’année est calculée par la page), « Site réalisé par FODIO INVEST » et un lien vers les crédits photos. Les photos d’oiseaux et de plants sont des photos d’illustration sous licence libre : elles n’appartiennent pas au domaine, et leurs auteurs et licences sont indiqués dans `credits.html`.
+Toutes les pages (interface de gestion comprise) affichent « © 2026 Domaine du Ouroubey. Tous droits réservés. » (l’année est calculée par la page), « Site réalisé par FODIO INVEST » et un lien vers les crédits photos. Les photos d’oiseaux et de plants sont des photos d’illustration sous licence libre : elles n’appartiennent pas au domaine, et leurs auteurs et licences sont indiqués dans `credits.html`.

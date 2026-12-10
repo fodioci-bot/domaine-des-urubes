@@ -19,7 +19,7 @@ KEY_LENGTH = 32
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--email', default='admin@ouroubes.example', help='e-mail autorisé (défaut : admin@ouroubes.example)')
+    ap.add_argument('--email', default='admin@ouroubey.example', help='e-mail autorisé (défaut : admin@ouroubey.example)')
     ap.add_argument('--out', default=str(Path(__file__).resolve().parent.parent / 'admin' / 'auth.json'))
     args = ap.parse_args()
 

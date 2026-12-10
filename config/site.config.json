@@ -1,7 +1,7 @@
 {
   "_readme": "Seul fichier de réglages du site (nom, contacts, réservations). Pour changer le téléphone, l'e-mail ou WhatsApp, éditez uniquement ce fichier. Le guide est dans README.md.",
-  "siteName": "Domaine des Ouroubés",
-  "alternateName": "Ouroubés",
+  "siteName": "Domaine du Ouroubey",
+  "alternateName": "Ouroubey",
   "owner": "M. Bakari Konaté",
   "tagline": "Verger familial et agritourisme",
   "locale": "fr-CI",
@@ -15,7 +15,7 @@
   },
   "contact": {
     "phoneDisplay": "+225 05 45 97 54 75",
-    "email": "admin@ouroubes.example",
+    "email": "admin@ouroubey.example",
     "address": "Abbé-Begnini, commune d’Azaguié, Côte d’Ivoire",
     "mapUrl": "",
     "mapLabel": "Ouvrir le plan d'accès",
@@ -31,8 +31,8 @@
       1
     ],
     "closedDates": [],
-    "consentLabel": "J'accepte que le Domaine des Ouroubés utilise mon nom, mon téléphone et le message de cette demande uniquement pour y répondre.",
-    "whatsappTemplate": "Bonjour, je souhaite confirmer une demande de visite au Domaine des Ouroubés (Ouroubés).\nRéférence : {reference}\nVisite : {visit}\nOptions : {options}\nPrix : {price}\nDate : {date}\nHeure : {time}\nAdultes : {adults}\nEnfants : {children}\nNom : {name}\nTéléphone : {phone}\nE-mail : {email}\nMessage : {message}",
+    "consentLabel": "J'accepte que le Domaine du Ouroubey utilise mon nom, mon téléphone et le message de cette demande uniquement pour y répondre.",
+    "whatsappTemplate": "Bonjour, je souhaite confirmer une demande de visite au Domaine du Ouroubey (Ouroubey).\nRéférence : {reference}\nVisite : {visit}\nOptions : {options}\nPrix : {price}\nDate : {date}\nHeure : {time}\nAdultes : {adults}\nEnfants : {children}\nNom : {name}\nTéléphone : {phone}\nE-mail : {email}\nMessage : {message}",
     "visits": [
       {
         "id": "famille",
