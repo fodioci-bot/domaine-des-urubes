@@ -60,7 +60,7 @@ function introuvable() {
   $('#fiche').innerHTML = `<article class="product-detail">
     <figure class="product-photo">
       ${htmlPhoto(p, { sizes: '(min-width: 900px) 50vw, 100vw', eager: true })}
-      <figcaption class="caption">${htmlCredit(p)}<br>Photo d’illustration de ${p.categorie === 'oiseaux' ? 'la race' : 'l’espèce'}, pas ${p.categorie === 'oiseaux' ? 'un oiseau' : 'un plant'} du domaine.</figcaption>
+      ${p.photo ? `<figcaption class="caption">${htmlCredit(p)}<br>Photo d’illustration de ${p.categorie === 'oiseaux' ? 'la race' : 'l’espèce'}, pas ${p.categorie === 'oiseaux' ? 'un oiseau' : 'un plant'} du domaine.</figcaption>` : ''}
     </figure>
     <div class="product-info">
       <p class="tag">${escapeHtml(sous)}</p>
