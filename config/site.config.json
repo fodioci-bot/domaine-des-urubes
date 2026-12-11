@@ -32,7 +32,7 @@
     ],
     "closedDates": [],
     "consentLabel": "J'accepte que le Domaine Ouroubey utilise mon nom, mon téléphone et le message de cette demande uniquement pour y répondre.",
-    "whatsappTemplate": "Bonjour, je souhaite confirmer une demande de visite au Domaine Ouroubey (Ouroubey).\nRéférence : {reference}\nVisite : {visit}\nOptions : {options}\nPrix : {price}\nDate : {date}\nHeure : {time}\nAdultes : {adults}\nEnfants : {children}\nNom : {name}\nTéléphone : {phone}\nE-mail : {email}\nMessage : {message}",
+    "whatsappTemplate": "Bonjour, je souhaite confirmer une demande de visite au Domaine Ouroubey.\nRéférence : {reference}\nVisite : {visit}\nOptions : {options}\nPrix : {price}\nDate : {date}\nHeure : {time}\nAdultes : {adults}\nEnfants : {children}\nNom : {name}\nTéléphone : {phone}\nE-mail : {email}\nMessage : {message}",
     "visits": [
       {
         "id": "famille",
