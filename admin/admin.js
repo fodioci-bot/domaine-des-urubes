@@ -69,7 +69,8 @@ function complet(p) {
   if (!p.credit || !p.credit.auteur || !p.credit.licence || !p.credit.source) m.push('crédit photo complet (auteur, licence, source)');
   if (!p.description) m.push('description');
   if (!p.nom) m.push('nom');
-  if (p.categorie === 'plants' && manquesIdentification(p.identification).length) m.push(`fiche d’identification de l’arbre complète (${manquesIdentification(p.identification).join(', ')})`);
+  // Un plant peut être visible sans fiche (décision de Franck, 11/12/2026). Mais une fiche commencée doit être complète.
+  if (p.categorie === 'plants' && p.identification && manquesIdentification(p.identification).length) m.push(`fiche d’identification de l’arbre complète (${manquesIdentification(p.identification).join(', ')})`);
   return m;
 }
 

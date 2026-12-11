@@ -3500,8 +3500,8 @@
       "offreParDefaut": "pied",
       "quantiteMax": 50,
       "disponible": null,
-      "visible": false,
-      "motifMasquage": "Identification à confirmer."
+      "visible": true,
+      "motifMasquage": ""
     },
     {
       "id": "saba-liane-saba",
@@ -3727,8 +3727,8 @@
       "offreParDefaut": "pied",
       "quantiteMax": 50,
       "disponible": null,
-      "visible": false,
-      "motifMasquage": "Identification à confirmer."
+      "visible": true,
+      "motifMasquage": ""
     },
     {
       "id": "nere",
@@ -3995,8 +3995,8 @@
       "offreParDefaut": "pied",
       "quantiteMax": 50,
       "disponible": null,
-      "visible": false,
-      "motifMasquage": "Identification à confirmer."
+      "visible": true,
+      "motifMasquage": ""
     },
     {
       "id": "carambolier",
@@ -4338,8 +4338,8 @@
       "offreParDefaut": "pied",
       "quantiteMax": 50,
       "disponible": null,
-      "visible": false,
-      "motifMasquage": "Identification à confirmer."
+      "visible": true,
+      "motifMasquage": ""
     },
     {
       "id": "pomme-cannelle",
@@ -4443,8 +4443,8 @@
       "offreParDefaut": "pied",
       "quantiteMax": 50,
       "disponible": null,
-      "visible": false,
-      "motifMasquage": "Identification à confirmer."
+      "visible": true,
+      "motifMasquage": ""
     },
     {
       "id": "arbre-a-arachide",
@@ -4488,8 +4488,8 @@
       "offreParDefaut": "pied",
       "quantiteMax": 50,
       "disponible": null,
-      "visible": false,
-      "motifMasquage": "Identification à confirmer."
+      "visible": true,
+      "motifMasquage": ""
     },
     {
       "id": "arbre-a-pain",
@@ -4594,8 +4594,8 @@
       "offreParDefaut": "pied",
       "quantiteMax": 50,
       "disponible": null,
-      "visible": false,
-      "motifMasquage": "Identification à confirmer."
+      "visible": true,
+      "motifMasquage": ""
     },
     {
       "id": "pomme-cythere",
