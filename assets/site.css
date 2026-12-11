@@ -140,19 +140,19 @@ body:has([data-fixed-bottom]) .wa-float{bottom:calc(88px + env(safe-area-inset-b
 /* Logo du Domaine du Ouroubey (pastille blanche ronde) dans l’en-tête et le pied de page */
 .top .wordmark{display:inline-flex;align-items:center;gap:10px}
 .top .wordmark picture{display:block;flex:0 0 auto;line-height:0}
-.top .brand-logo{width:64px;height:64px;display:block}
+.top .brand-logo{width:72px;height:72px;display:block}
 .admin-top .wordmark{display:inline-flex;align-items:center;gap:10px;flex-wrap:nowrap}
 .admin-top .wordmark picture{display:block;flex:0 0 auto;line-height:0}
 .admin-top .admin-tag{white-space:nowrap}
-.admin-top .brand-logo{width:56px;height:56px}
+.admin-top .brand-logo{width:64px;height:64px}
 .footer-brand{display:flex;align-items:center;gap:14px;margin-bottom:.6rem}
 .footer-brand picture{display:block;flex:0 0 auto;line-height:0}
 .footer-logo{width:88px;height:88px;display:block}
 .footer-brand .footer-name{margin:0}
-@media (max-width:899px){.top .brand-logo{width:48px;height:48px}.top .wordmark{gap:8px}}
-@media (max-width:420px){.top .brand-logo{width:42px;height:42px}.footer-logo{width:72px;height:72px}}
+@media (max-width:959px){.top .brand-logo{width:56px;height:56px}.top .wordmark{gap:8px}}
+@media (max-width:420px){.top .brand-logo{width:48px;height:48px}.footer-logo{width:80px;height:80px}}
 @media (max-width:480px){.top .wordmark{flex:1 1 0;min-width:0}.top .wordmark-text{white-space:normal}}
-@media (min-width:960px) and (max-width:1199px){.top .brand-logo{width:48px;height:48px}.top{column-gap:14px}.top nav{column-gap:16px}}
+@media (min-width:960px) and (max-width:1199px){.top .brand-logo{width:56px;height:56px}.top{column-gap:14px}.top nav{column-gap:16px}}
 @media (min-width:960px) and (max-width:1023px){.top nav{column-gap:12px}.top{column-gap:10px}}
 .admin-top .wordmark .wordmark-text{display:flex;flex-wrap:wrap;align-items:center;gap:2px 0;min-width:0}
 @media (max-width:560px){.admin-top .wordmark{flex:1 1 100%}}
