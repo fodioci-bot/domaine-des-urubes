@@ -140,3 +140,6 @@
   .idf-main{grid-template-columns:repeat(3,minmax(0,1fr))}
   .idf-uses{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+/* Mention « Photo d’illustration » sur la carte (plants dont l’espèce probable est illustrée) */
+.product-link{position:relative}
+.photo-illu-tag{position:absolute;top:160px;left:8px;background:rgba(255,253,246,.92);color:#3e5646;font-size:11px;font-weight:700;line-height:1;padding:4px 8px;border-radius:999px;border:1px solid #e4e0cf}

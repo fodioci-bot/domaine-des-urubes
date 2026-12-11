@@ -254,6 +254,7 @@ export function carteProduit(p, boutique, prefixe = '') {
     ${ruban ? `<span class="ribbon-promo">${escapeHtml(ruban)}</span>` : ''}
     <a class="product-link" href="${lien}">
       ${htmlPhoto(p, { prefixe, sizes: '(min-width: 1100px) 230px, (min-width: 600px) 45vw, 100vw', classe: 'product-img' })}
+      ${p.photoIllustration === true && p.photo ? '<span class="photo-illu-tag">Photo d’illustration</span>' : ''}
       <span class="product-body">
         <span class="tag">${escapeHtml(nomSousCategorie(boutique, p.sousCategorie))}</span>
         <span class="product-name">${escapeHtml(p.nom)}</span>

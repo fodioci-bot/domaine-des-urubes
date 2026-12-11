@@ -3963,8 +3963,27 @@
       "nomLocal": "",
       "nomScientifique": "",
       "description": "Le palmier sauvage est l’un des plants proposés par le domaine, vendu au pied.",
-      "photo": null,
-      "credit": null,
+      "photo": {
+        "base": "images/plants/fruitiers-sauvages-27-palmier-sauvage-elaeis-guineensis",
+        "largeurs": [
+          400,
+          720,
+          1200
+        ],
+        "w": 1600,
+        "h": 1065,
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "alt": "Photo d’illustration : palmier sauvage"
+      },
+      "credit": {
+        "auteur": "Cayambe",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_oil_palm_fruit_Portoviejo_Ecuador.jpg"
+      },
       "offres": [
         {
           "id": "pied",
@@ -3984,30 +4003,10 @@
         "nomScientifique": "À confirmer — hypothèse principale : Elaeis guineensis (forme spontanée). Alternatives : Raphia hookeri (bas-fond) ou Borassus aethiopum (rônier, plutôt savane).",
         "nomLocal": "Selon l'espèce retenue : palmier à huile spontané ; raphia ; rônier",
         "description": "Sous le nom de « palmier sauvage », on désigne le plus souvent, dans le Sud ivoirien, le palmier à huile poussant hors des plantations sélectionnées, aux régimes plus petits mais aux usages multiples : huile rouge, noix, vin de palme, chou palmiste. Selon l'emplacement, il peut aussi s'agir du raphia des bas-fonds, ou, plus rarement ici, du rônier des savanes. Une confirmation permettra de rédiger une fiche précise, fidèle à ce que le visiteur verra réellement sur le domaine.",
-        "photoAlt": "Palmier sauvage. Alternatives : Raphia hookeri (bas-fond) ou Borassus aethiopum (rônier, plutôt savane).) – photo d’illustration de l’espèce, pas un arbre du domaine",
-        "photo": {
-          "base": "images/plants/fruitiers-sauvages-27-palmier-sauvage-elaeis-guineensis",
-          "largeurs": [
-            400,
-            720,
-            1200
-          ],
-          "w": 1600,
-          "h": 1065,
-          "formats": [
-            "webp",
-            "jpg"
-          ],
-          "alt": "Palmier sauvage – photo d’illustration, pas un arbre du domaine"
-        },
-        "credit": {
-          "auteur": "Cayambe",
-          "licence": "CC BY-SA 3.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_oil_palm_fruit_Portoviejo_Ecuador.jpg"
-        }
+        "photoAlt": "Palmier sauvage. Alternatives : Raphia hookeri (bas-fond) ou Borassus aethiopum (rônier, plutôt savane).) – photo d’illustration de l’espèce, pas un arbre du domaine"
       },
-      "prixExemple": true
+      "prixExemple": true,
+      "photoIllustration": true
     },
     {
       "id": "carambolier",
@@ -4315,8 +4314,27 @@
       "nomLocal": "",
       "nomScientifique": "",
       "description": "La pomme fait partie des fruitiers proposés par le domaine, vendue au pied.",
-      "photo": null,
-      "credit": null,
+      "photo": {
+        "base": "images/plants/autres-fruitiers-33-pomme-syzygium-malaccense",
+        "largeurs": [
+          400,
+          720,
+          1200
+        ],
+        "w": 1600,
+        "h": 1200,
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "alt": "Photo d’illustration : pomme"
+      },
+      "credit": {
+        "auteur": "Shuvaev",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Syzygium_malaccense,_Tallinn_Botanic_Garden_01.jpg"
+      },
       "offres": [
         {
           "id": "pied",
@@ -4336,30 +4354,10 @@
         "nomScientifique": "À confirmer — hypothèse principale : Syzygium malaccense (pomme d'eau / pomme de Malacca). Alternative : Syzygium samarangense (pomme de Java) ou, si le fruit tempéré est visé, Malus domestica (peu adapté).",
         "nomLocal": "Selon l'espèce retenue : pomme d'eau, pomme de Malacca, pomme de Java ; ou pomme (fruit tempéré importé)",
         "description": "Dans un jardin tropical ivoirien, « la pomme » désigne souvent la pomme d'eau ou pomme de Malacca : un fruit en cloche, rose à rouge, à la chair blanche, croquante et rafraîchissante, ou parfois la pomme de Java, plus cireuse. Si M. Konaté vise au contraire la pomme européenne, il faudra le dire clairement : ce fruit de climat froid n'est pas chez lui à Azaguié. Dès que l'espèce sera confirmée, une fiche plus précise, et plus sûre pour le site, pourra être publiée.",
-        "photoAlt": "Pomme (à clarifier). Alternative : Syzygium samarangense (pomme de Java) ou, si le fruit tempéré est visé, Malus domestica (peu adapté).) – photo d’illustration de l’espèce, pas un arbre du domaine",
-        "photo": {
-          "base": "images/plants/autres-fruitiers-33-pomme-syzygium-malaccense",
-          "largeurs": [
-            400,
-            720,
-            1200
-          ],
-          "w": 1600,
-          "h": 1200,
-          "formats": [
-            "webp",
-            "jpg"
-          ],
-          "alt": "Pomme – photo d’illustration, pas un arbre du domaine"
-        },
-        "credit": {
-          "auteur": "Shuvaev",
-          "licence": "CC BY 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Syzygium_malaccense,_Tallinn_Botanic_Garden_01.jpg"
-        }
+        "photoAlt": "Pomme (à clarifier). Alternative : Syzygium samarangense (pomme de Java) ou, si le fruit tempéré est visé, Malus domestica (peu adapté).) – photo d’illustration de l’espèce, pas un arbre du domaine"
       },
-      "prixExemple": true
+      "prixExemple": true,
+      "photoIllustration": true
     },
     {
       "id": "pomme-cannelle",
@@ -4429,8 +4427,27 @@
       "nomLocal": "Corossolier bâtard",
       "nomScientifique": "",
       "description": "Le corossolier bâtard fait partie des fruitiers proposés par le domaine, vendu au pied.",
-      "photo": null,
-      "credit": null,
+      "photo": {
+        "base": "images/plants/autres-fruitiers-35-corossolier-batard-annona-montana",
+        "largeurs": [
+          400,
+          720,
+          1200
+        ],
+        "w": 1600,
+        "h": 1200,
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "alt": "Photo d’illustration : corossolier bâtard"
+      },
+      "credit": {
+        "auteur": "Azorbli",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Annona_Montana_fruit.jpg"
+      },
       "offres": [
         {
           "id": "pied",
@@ -4450,30 +4467,10 @@
         "nomScientifique": "À confirmer — hypothèse principale : Annona montana. Alternative : Annona senegalensis.",
         "nomLocal": "Corossolier bâtard (usage ivoirien attesté pour Annona montana) ; à ne pas confondre avec l'annone du Sénégal (Annona senegalensis), dite plutôt annone sauvage",
         "description": "Le corossolier bâtard, au sens le plus documenté du français de Côte d'Ivoire, désigne Annona montana : un cousin du corossol, aux fruits plus fermes, souvent plus acides, d'aspect voisin. Une autre lecture possible serait l'annone du Sénégal, petit fruitier des savanes, au goût sucré et granuleux. Une confirmation permettra d'éviter toute confusion avec le corossol ordinaire et le cœur de bœuf, déjà présents dans la liste.",
-        "photoAlt": "Corossolier bâtard – photo d’illustration de l’espèce, pas un arbre du domaine",
-        "photo": {
-          "base": "images/plants/autres-fruitiers-35-corossolier-batard-annona-montana",
-          "largeurs": [
-            400,
-            720,
-            1200
-          ],
-          "w": 1600,
-          "h": 1200,
-          "formats": [
-            "webp",
-            "jpg"
-          ],
-          "alt": "Corossolier bâtard – photo d’illustration de l’espèce, pas un arbre du domaine"
-        },
-        "credit": {
-          "auteur": "Azorbli",
-          "licence": "CC BY-SA 4.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Annona_Montana_fruit.jpg"
-        }
+        "photoAlt": "Corossolier bâtard – photo d’illustration de l’espèce, pas un arbre du domaine"
       },
-      "prixExemple": true
+      "prixExemple": true,
+      "photoIllustration": true
     },
     {
       "id": "arbre-a-arachide",
@@ -4483,8 +4480,27 @@
       "nomLocal": "",
       "nomScientifique": "",
       "description": "L’arbre à arachide fait partie des plants proposés par le domaine, vendu au pied.",
-      "photo": null,
-      "credit": null,
+      "photo": {
+        "base": "images/plants/autres-fruitiers-36-arbre-a-arachide-pachira-aquatica",
+        "largeurs": [
+          400,
+          720,
+          1199
+        ],
+        "w": 1199,
+        "h": 1600,
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "alt": "Photo d’illustration : arbre à arachide"
+      },
+      "credit": {
+        "auteur": "Hans Hillewaert",
+        "licence": "CC BY-SA 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pachira_aquatica_(fruit).jpg"
+      },
       "offres": [
         {
           "id": "pied",
@@ -4504,30 +4520,10 @@
         "nomScientifique": "À confirmer — hypothèse principale : Pachira aquatica (et/ou Pachira glabra), parfois appelé French peanut ou châtaignier de Guyane.",
         "nomLocal": "Selon confirmation : châtaignier de Guyane, noix de Malabar, arbre à monnaie (Pachira)",
         "description": "L'« arbre à arachide » désigne le plus souvent, dans l'horticulture tropicale, le Pachira : un arbre aux grandes feuilles palmées, dont les graines grillées rappellent le goût de l'arachide ou de la châtaigne. On le cultive aussi comme plant d'ornement. Le nom n'étant pas univoque, cette identification reste une hypothèse à valider avant publication sur le site.",
-        "photoAlt": "Arbre à arachide, parfois appelé French peanut ou châtaignier de Guyane.) – photo d’illustration de l’espèce, pas un arbre du domaine",
-        "photo": {
-          "base": "images/plants/autres-fruitiers-36-arbre-a-arachide-pachira-aquatica",
-          "largeurs": [
-            400,
-            720,
-            1199
-          ],
-          "w": 1199,
-          "h": 1600,
-          "formats": [
-            "webp",
-            "jpg"
-          ],
-          "alt": "Arbre à arachide – photo d’illustration, pas un arbre du domaine"
-        },
-        "credit": {
-          "auteur": "Hans Hillewaert",
-          "licence": "CC BY-SA 3.0",
-          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "source": "https://commons.wikimedia.org/wiki/File:Pachira_aquatica_(fruit).jpg"
-        }
+        "photoAlt": "Arbre à arachide, parfois appelé French peanut ou châtaignier de Guyane.) – photo d’illustration de l’espèce, pas un arbre du domaine"
       },
-      "prixExemple": true
+      "prixExemple": true,
+      "photoIllustration": true
     },
     {
       "id": "arbre-a-pain",
@@ -4598,8 +4594,27 @@
       "nomLocal": "",
       "nomScientifique": "",
       "description": "La mirabelle fait partie des fruitiers proposés par le domaine, vendue au pied.",
-      "photo": null,
-      "credit": null,
+      "photo": {
+        "base": "images/plants/autres-fruitiers-38-mirabelle-prunus-domestica-syriaca",
+        "largeurs": [
+          400,
+          720,
+          1116
+        ],
+        "w": 1116,
+        "h": 1600,
+        "formats": [
+          "webp",
+          "jpg"
+        ],
+        "alt": "Photo d’illustration : mirabelle"
+      },
+      "credit": {
+        "auteur": "Renhour48",
+        "licence": "CC0",
+        "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Mirabelles_sur_l%27arbre_A.jpg"
+      },
       "offres": [
         {
           "id": "pied",
@@ -4619,30 +4634,10 @@
         "nomScientifique": "À confirmer — lecture littérale : Prunus domestica subsp. syriaca. Un autre fruit tropical de même nom d'usage n'a pas été identifié avec certitude.",
         "nomLocal": "Mirabelle (prunier européen), sauf autre fruit local à confirmer",
         "description": "La mirabelle, au sens strict, est une petite prune dorée de climats tempérés, sucrée et parfumée, typique des vergers européens. Rien n'indique, pour l'instant, qu'un fruit tropical porte couramment ce nom en Côte d'Ivoire. Si c'est bien le prunier européen qui est visé, sa place à Azaguié serait surtout expérimentale : le climat local ne lui fournit pas le froid hivernal dont il a besoin.",
-        "photoAlt": "Mirabelle – photo d’illustration de l’espèce, pas un arbre du domaine",
-        "photo": {
-          "base": "images/plants/autres-fruitiers-38-mirabelle-prunus-domestica-syriaca",
-          "largeurs": [
-            400,
-            720,
-            1116
-          ],
-          "w": 1116,
-          "h": 1600,
-          "formats": [
-            "webp",
-            "jpg"
-          ],
-          "alt": "Mirabelle – photo d’illustration de l’espèce, pas un arbre du domaine"
-        },
-        "credit": {
-          "auteur": "Renhour48",
-          "licence": "CC0",
-          "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "source": "https://commons.wikimedia.org/wiki/File:Mirabelles_sur_l%27arbre_A.jpg"
-        }
+        "photoAlt": "Mirabelle – photo d’illustration de l’espèce, pas un arbre du domaine"
       },
-      "prixExemple": true
+      "prixExemple": true,
+      "photoIllustration": true
     },
     {
       "id": "pomme-cythere",
