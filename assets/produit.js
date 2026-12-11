@@ -29,7 +29,7 @@ function htmlIdentification(p) {
 }
 
 function introuvable() {
-  document.title = 'Produit introuvable — Domaine du Ouroubey';
+  document.title = 'Produit introuvable — Domaine Ouroubey';
   $('#fiche').innerHTML = '<div class="panel"><h1>Produit introuvable</h1><p>Ce produit n’existe pas ou n’est plus proposé pour le moment.</p><p><a class="pill pill-green" href="boutique.html">Retour à la boutique</a></p></div>';
 }
 
@@ -39,7 +39,7 @@ function introuvable() {
   const p = trouverProduit(B, id);
   if (!p || p.visible === false) return introuvable();
 
-  document.title = `${p.nom} — Boutique du Domaine du Ouroubey`;
+  document.title = `${p.nom} — Boutique du Domaine Ouroubey`;
   const md = document.querySelector('meta[name="description"]');
   if (md) md.setAttribute('content', `${p.nom} : ${p.description}`.slice(0, 160));
   const sous = nomSousCategorie(B, p.sousCategorie);

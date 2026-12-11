@@ -194,7 +194,7 @@ export function libelleLigne(l, boutique) {
 export function messageCommande({ reference, lignes, client, boutique }) {
   const st = sousTotal(lignes);
   const out = [
-    'Bonjour, je souhaite passer une commande au Domaine du Ouroubey.',
+    'Bonjour, je souhaite passer une commande au Domaine Ouroubey.',
     `Référence : ${reference}`,
     '',
     'Articles :',

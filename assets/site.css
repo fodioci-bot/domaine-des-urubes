@@ -137,7 +137,7 @@ body:has([data-fixed-bottom]) .wa-float{bottom:calc(88px + env(safe-area-inset-b
 .faq-item p{margin:0 0 16px;color:var(--ink)}
 .faq-item p a{font-weight:800}
 
-/* Logo du Domaine du Ouroubey (pastille blanche ronde) dans l’en-tête et le pied de page */
+/* Logo du Domaine Ouroubey (pastille blanche ronde) dans l’en-tête et le pied de page */
 .top .wordmark{display:inline-flex;align-items:center;gap:10px}
 .top .wordmark picture{display:block;flex:0 0 auto;line-height:0}
 .top .brand-logo{width:46px;height:46px;display:block}

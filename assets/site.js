@@ -63,11 +63,11 @@
     });
     const wa = String((c.booking || {}).whatsappNumber || '').replace(/\D/g, '');
     document.querySelectorAll('a[data-contact="whatsapp"]').forEach((a) => {
-      if (/^225\d{10}$/.test(wa)) { a.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent('Bonjour, j’ai une question pour le Domaine du Ouroubey.'); a.hidden = false; } else a.hidden = true;
+      if (/^225\d{10}$/.test(wa)) { a.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent('Bonjour, j’ai une question pour le Domaine Ouroubey.'); a.hidden = false; } else a.hidden = true;
     });
   }
 
-  const MESSAGE_WHATSAPP = 'Bonjour, je souhaite des informations sur le Domaine du Ouroubey';
+  const MESSAGE_WHATSAPP = 'Bonjour, je souhaite des informations sur le Domaine Ouroubey';
   async function boutonWhatsApp() {
     if (document.body.classList.contains('admin') || document.querySelector('.wa-float')) return;
     const c = await configuration();
