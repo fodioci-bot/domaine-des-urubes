@@ -1,5 +1,5 @@
 {
-  "_lisezmoi": "Catalogue de la boutique (oiseaux et plants). Modifiable depuis admin/index.html ou directement ici. \"prix\" : montant en FCFA sans espace (ex. 15000) ou null pour « Prix sur demande ». \"disponible\" : true = disponible, false = épuisé, null = à confirmer. \"stock\" : quantité maximale commandable ou null. \"visible\": false masque le produit (indiquer la raison dans \"motifMasquage\"). Guide : README.md. PRIX D’EXEMPLE : \"prixExemple\": true sur un produit = prix factices pour la maquette (affichés comme tels). PROMOTION : \"promo\" sur un produit (toutes ses offres) ou sur une offre : {\"active\": true, \"type\": \"pourcentage\" ou \"prix\", \"pourcentage\": 15 ou \"prixPromo\": 2500, \"label\": \"Promo\", \"dateDebut\": \"AAAA-MM-JJ\" (facultatif), \"dateFin\": \"AAAA-MM-JJ\" (facultatif)}. Hors des dates, la promotion disparaît toute seule. FICHE D’IDENTIFICATION (plants) : objet \"identification\" = nomScientifique, synonymes (facultatif), famille, nomCourant, autresNoms, aireOrigine, utilites {fruit, feuille, fleur (facultatif), graine (facultatif), ecorce, racine, autres (facultatif)}. Affichée sur produit.html#identification seulement si elle est complète.",
+  "_lisezmoi": "Catalogue de la boutique (oiseaux et plants). Modifiable depuis admin/index.html ou directement ici. \"prix\" : montant en FCFA sans espace (ex. 15000) ou null pour « Prix sur demande ». \"disponible\" : true = disponible, false = épuisé, null = à confirmer. \"stock\" : quantité maximale commandable ou null. \"visible\": false masque le produit (indiquer la raison dans \"motifMasquage\"). Guide : README.md. PRIX D’EXEMPLE : \"prixExemple\": true sur un produit = prix factices pour la maquette (affichés comme tels). PROMOTION : \"promo\" sur un produit (toutes ses offres) ou sur une offre : {\"active\": true, \"type\": \"pourcentage\" ou \"prix\", \"pourcentage\": 15 ou \"prixPromo\": 2500, \"label\": \"Promo\", \"dateDebut\": \"AAAA-MM-JJ\" (facultatif), \"dateFin\": \"AAAA-MM-JJ\" (facultatif)}. Hors des dates, la promotion disparaît toute seule. FICHE D’IDENTIFICATION (plants) : objet \"identification\" = nomScientifique, synonymes (facultatif), famille, nomCourant, autresNoms, aireOrigine, utilites {fruit, feuille, ecorce, racine} (toujours ces 4 parties, dans cet ordre ; les usages des fleurs vont avec la feuille, ceux des graines avec le fruit). Affichée dans la section « Identification des arbres » de produit.html seulement si elle est complète.",
   "version": 2,
   "devise": "FCFA",
   "libellePrixVide": "Prix sur demande",
@@ -2509,11 +2509,10 @@
         "autresNoms": "Citron doigt, finger lime",
         "aireOrigine": "Est de l’Australie (sud-est du Queensland et nord-est de la Nouvelle-Galles du Sud)",
         "utilites": {
-          "fruit": "Pulpe en petites perles acidulées, consommée fraîche, en cuisine et en cocktail ; zeste aromatique",
+          "fruit": "Pulpe en petites perles acidulées, consommée fraîche, en cuisine et en cocktail ; zeste aromatique ; plante de collection et d’ornement",
           "feuille": "Pas d’usage courant connu",
           "ecorce": "Pas d’usage courant connu",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Plante de collection et d’ornement"
+          "racine": "Pas d’usage courant connu"
         }
       }
     },
@@ -2570,11 +2569,10 @@
         "autresNoms": "Citronnier chinois, calamansi, lime des Philippines",
         "aireOrigine": "Hybride (kumquat × mandarinier probable) d’Asie du Sud-Est : Philippines, Bornéo, Sumatra, jusqu’au sud de la Chine",
         "utilites": {
-          "fruit": "Petits fruits acides pour jus, assaisonnement et confitures",
+          "fruit": "Petits fruits acides pour jus, assaisonnement et confitures ; arbuste ornemental qui fleurit et fructifie toute l’année",
           "feuille": "Pas d’usage courant connu",
           "ecorce": "Pas d’usage courant connu",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Arbuste ornemental qui fleurit et fructifie toute l’année"
+          "racine": "Pas d’usage courant connu"
         }
       }
     },
@@ -2690,11 +2688,10 @@
         "autresNoms": "",
         "aireOrigine": "Sud-est de la Chine (dont Hainan)",
         "utilites": {
-          "fruit": "Petit fruit qui se mange entier avec sa peau sucrée ; confit ou en confiture",
+          "fruit": "Petit fruit qui se mange entier avec sa peau sucrée ; confit ou en confiture ; arbuste ornemental ; parent de plusieurs hybrides (limequat, calamondin)",
           "feuille": "Pas d’usage courant connu",
           "ecorce": "Pas d’usage courant connu",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Arbuste ornemental ; parent de plusieurs hybrides (limequat, calamondin)"
+          "racine": "Pas d’usage courant connu"
         }
       }
     },
@@ -2750,11 +2747,10 @@
         "autresNoms": "Cédrat digité",
         "aireOrigine": "Contreforts de l’Himalaya oriental et nord du Myanmar (cédratier) ; forme « main » sélectionnée en Chine",
         "utilites": {
-          "fruit": "Peu ou pas de pulpe ; écorce très parfumée, confite ou râpée en zeste ; écorce séchée des fruits verts utilisée en médecine traditionnelle",
+          "fruit": "Peu ou pas de pulpe ; écorce très parfumée, confite ou râpée en zeste ; écorce séchée des fruits verts utilisée en médecine traditionnelle ; parfume les pièces ; offrande dans les temples bouddhistes",
           "feuille": "Pas d’usage courant connu",
           "ecorce": "Pas d’usage courant connu",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Parfume les pièces ; offrande dans les temples bouddhistes"
+          "racine": "Pas d’usage courant connu"
         }
       }
     },
@@ -3046,11 +3042,10 @@
         "autresNoms": "Grapefruit",
         "aireOrigine": "Hybride (pamplemoussier × oranger) apparu à la Barbade (Antilles) au XVIIIe siècle",
         "utilites": {
-          "fruit": "Consommé frais ou en jus ; zeste",
+          "fruit": "Consommé frais ou en jus ; zeste ; attention : le fruit et son jus modifient l’effet de certains médicaments",
           "feuille": "Pas d’usage courant connu",
           "ecorce": "Pas d’usage courant connu",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Attention : le fruit et son jus modifient l’effet de certains médicaments"
+          "racine": "Pas d’usage courant connu"
         }
       }
     },
@@ -3392,10 +3387,9 @@
         "aireOrigine": "Hybride ancien (pamplemoussier × mandarinier) originaire du sud de la Chine",
         "utilites": {
           "fruit": "Consommée fraîche ou en jus ; zeste ; peau rayée vert et jaune",
-          "feuille": "Pas d’usage courant connu",
+          "feuille": "Feuillage panaché, très décoratif",
           "ecorce": "Pas d’usage courant connu",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Feuillage et fruits panachés, très décoratifs"
+          "racine": "Pas d’usage courant connu"
         }
       }
     },
@@ -3557,9 +3551,8 @@
         "utilites": {
           "fruit": "Pulpe orangée acidulée et sucrée, consommée fraîche, en jus ou avec du sucre",
           "feuille": "Macération contre les vomissements et les maux de ventre ; teinture",
-          "ecorce": "Pas d’usage courant connu",
-          "racine": "Soins de la stérilité féminine",
-          "autres": "Latex : contre la toux"
+          "ecorce": "Latex : contre la toux",
+          "racine": "Soins de la stérilité féminine"
         }
       }
     },
@@ -3615,12 +3608,10 @@
         "autresNoms": "Kapokier",
         "aireOrigine": "Amérique tropicale (du Mexique au Brésil, Antilles) ; présent en Afrique de l’Ouest depuis très longtemps",
         "utilites": {
-          "fruit": "Kapok (bourre du fruit) pour coussins et matelas ; jeunes fruits cuits en sauce",
-          "feuille": "Feuilles et fleurs cuites en sauce ; bains de feuilles ; fourrage",
-          "graine": "Graines grillées consommées ; huile pour le savon",
-          "ecorce": "Décoction contre les maux de ventre, la diarrhée, la fièvre et les maux de dents ; gomme",
-          "racine": "Contre la diarrhée et la dysenterie",
-          "autres": "Fleurs mellifères ; arbre majestueux souvent vénéré dans les villages"
+          "fruit": "Kapok (bourre du fruit) pour coussins et matelas ; jeunes fruits cuits en sauce ; graines grillées consommées ; huile pour le savon",
+          "feuille": "Feuilles et fleurs cuites en sauce ; fleurs mellifères ; bains de feuilles ; fourrage",
+          "ecorce": "Décoction contre les maux de ventre, la diarrhée, la fièvre et les maux de dents ; gomme ; arbre majestueux souvent vénéré dans les villages",
+          "racine": "Contre la diarrhée et la dysenterie"
         }
       }
     },
@@ -3676,10 +3667,8 @@
         "autresNoms": "Pain de singe (fruit)",
         "aireOrigine": "Afrique tropicale sèche et orientale (jusqu’en Afrique australe et au sud de l’Arabie)",
         "utilites": {
-          "fruit": "Pulpe sèche comestible (pain de singe) : jus, bouillies, glaces",
-          "feuille": "Feuilles comestibles, fraîches ou en poudre dans les sauces",
-          "fleur": "Comestibles",
-          "graine": "Huile comestible et de beauté ; graines grillées",
+          "fruit": "Pulpe sèche comestible (pain de singe) : jus, bouillies, glaces ; graines : huile comestible et de beauté ; graines grillées",
+          "feuille": "Feuilles comestibles, fraîches ou en poudre dans les sauces ; fleurs comestibles",
           "ecorce": "Fibre pour cordage, filets et paniers",
           "racine": "Jeunes racines des plantules consommées ; décoction fortifiante et contre le paludisme"
         }
@@ -3782,10 +3771,8 @@
         "autresNoms": "Arbre à soumbala, caroubier africain",
         "aireOrigine": "Savanes d’Afrique de l’Ouest et du Centre (du Sénégal au Soudan du Sud)",
         "utilites": {
-          "fruit": "Pulpe jaune sucrée, mangée telle quelle, en boisson ou en farine pour beignets",
-          "feuille": "Parfois mangées en légume ; engrais vert ; médecine traditionnelle",
-          "fleur": "Jeunes boutons floraux en salade",
-          "graine": "Graines fermentées : soumbala, condiment des sauces ; grillées, substitut de café",
+          "fruit": "Pulpe jaune sucrée, mangée telle quelle, en boisson ou en farine pour beignets ; graines fermentées : soumbala, condiment des sauces ; grillées, substitut de café",
+          "feuille": "Parfois mangées en légume ; engrais vert ; médecine traditionnelle ; jeunes boutons floraux en salade",
           "ecorce": "Riche en tanins (tannage des peaux) ; partie la plus utilisée en médecine traditionnelle",
           "racine": "Décoction contre la coccidiose des volailles ; fibres pour petits paniers"
         }
@@ -3844,13 +3831,10 @@
         "autresNoms": "Arbre à beurre",
         "aireOrigine": "Savanes d’Afrique de l’Ouest et du Centre, jusqu’en Ouganda et en Éthiopie",
         "utilites": {
-          "fruit": "Pulpe sucrée consommée fraîche",
-          "feuille": "Contre les maux de ventre ; moussent dans l’eau pour laver",
-          "fleur": "Parfois en beignets ; très mellifères",
-          "graine": "Amande : beurre de karité (cuisine, savon, soins de la peau)",
+          "fruit": "Pulpe sucrée consommée fraîche ; graines (amandes) : beurre de karité (cuisine, savon, soins de la peau)",
+          "feuille": "Contre les maux de ventre ; moussent dans l’eau pour laver ; fleurs : parfois en beignets, très mellifères ; chenilles comestibles vivant sur ses feuilles",
           "ecorce": "Contre la diarrhée et la dysenterie ; latex utilisé comme colle",
-          "racine": "Contre la diarrhée, la jaunisse et les maux de ventre",
-          "autres": "Chenilles comestibles vivant sur ses feuilles"
+          "racine": "Contre la diarrhée, la jaunisse et les maux de ventre"
         }
       }
     },
@@ -3888,9 +3872,8 @@
         "utilites": {
           "fruit": "Pas d’usage courant connu",
           "feuille": "Grandes feuilles pour emballer les aliments ; décoction contre maux de ventre et troubles urinaires (Nigeria)",
-          "ecorce": "Pas d’usage courant connu",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Bois d’œuvre (koto) pour menuiserie et contreplaqué"
+          "ecorce": "Bois d’œuvre (koto) pour menuiserie et contreplaqué",
+          "racine": "Pas d’usage courant connu"
         }
       }
     },
@@ -3945,9 +3928,8 @@
         "autresNoms": "Djansang, essessang",
         "aireOrigine": "Forêts d’Afrique tropicale (de la Guinée à l’Angola et à l’Afrique de l’Est)",
         "utilites": {
-          "fruit": "Pas d’usage courant connu",
+          "fruit": "Graines : amandes (akpi) en condiment qui épaissit les sauces ; huile comestible",
           "feuille": "Cuites en légume ; contre la dysenterie, les maux de ventre et la fièvre",
-          "graine": "Amandes (akpi) en condiment qui épaissit les sauces ; huile comestible",
           "ecorce": "Contre la toux, la constipation, la dysenterie et les rhumatismes",
           "racine": "Aphrodisiaque (Côte d’Ivoire)"
         }
@@ -4050,11 +4032,10 @@
         "autresNoms": "Carambolier, fruit étoile",
         "aireOrigine": "Indonésie (Java, Moluques, Sulawesi)",
         "utilites": {
-          "fruit": "Fruit en étoile consommé frais, en jus ou en salade",
+          "fruit": "Fruit en étoile consommé frais, en jus ou en salade ; attention : fruit déconseillé aux personnes souffrant des reins",
           "feuille": "Pas d’usage courant connu",
           "ecorce": "Pas d’usage courant connu",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Attention : fruit déconseillé aux personnes souffrant des reins"
+          "racine": "Pas d’usage courant connu"
         }
       }
     },
@@ -4169,8 +4150,7 @@
         "aireOrigine": "Pacifique occidental et Asie du Sud-Est insulaire (Philippines, Moluques, Nouvelle-Guinée, Mélanésie)",
         "utilites": {
           "fruit": "Eau de coco, chair (lait, huile, coprah) ; bourre pour cordes et nattes ; coque en ustensiles et charbon",
-          "feuille": "Palmes pour toitures, nattes et paniers",
-          "fleur": "Sève des inflorescences : vin de palme et sucre",
+          "feuille": "Palmes pour toitures, nattes et paniers ; sève des inflorescences : vin de palme et sucre",
           "ecorce": "Pas d’écorce vraie : le tronc (stipe) sert de bois de construction",
           "racine": "Décoction contre la diarrhée"
         }
@@ -4289,8 +4269,7 @@
         "aireOrigine": "Afrique centrale (du Nigeria au Congo et à l’Angola)",
         "utilites": {
           "fruit": "Pulpe riche en huile, mangée ramollie à l’eau chaude ou braisée",
-          "feuille": "Contre les troubles digestifs, les maux de dents et d’oreille",
-          "fleur": "Mellifères",
+          "feuille": "Contre les troubles digestifs, les maux de dents et d’oreille ; fleurs mellifères",
           "ecorce": "Contre la dysenterie et l’anémie ; résine pour les cicatrices",
           "racine": "Écorce des racines contre la lèpre"
         }
@@ -4393,9 +4372,8 @@
         "autresNoms": "Attier",
         "aireOrigine": "Mexique, Amérique centrale et Colombie",
         "utilites": {
-          "fruit": "Pulpe blanche sucrée consommée fraîche",
+          "fruit": "Pulpe blanche sucrée consommée fraîche ; graines toxiques, à ne pas consommer ; réduites en poudre comme insecticide",
           "feuille": "Décoction contre la dysenterie ; en cataplasme sur les plaies",
-          "graine": "Toxiques, à ne pas consommer ; réduites en poudre comme insecticide",
           "ecorce": "Pas d’usage courant connu",
           "racine": "Pas d’usage courant connu"
         }
@@ -4544,11 +4522,9 @@
         "aireOrigine": "Pacifique occidental (Micronésie), domestiqué à partir d’une espèce de Nouvelle-Guinée",
         "utilites": {
           "fruit": "Fruit riche en amidon, mangé cuit (bouilli, frit, braisé) ou en farine",
-          "feuille": "Infusion contre l’hypertension (Antilles)",
-          "fleur": "Inflorescences mâles confites (Antilles)",
-          "ecorce": "Écorce interne : fibre pour étoffe (tapa) en Océanie",
-          "racine": "Pas d’usage courant connu",
-          "autres": "Latex : colle et calfatage des pirogues"
+          "feuille": "Infusion contre l’hypertension (Antilles) ; inflorescences mâles confites (Antilles)",
+          "ecorce": "Écorce interne : fibre pour étoffe (tapa) en Océanie ; latex : colle et calfatage des pirogues",
+          "racine": "Pas d’usage courant connu"
         }
       }
     },

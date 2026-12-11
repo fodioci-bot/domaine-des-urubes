@@ -11,14 +11,13 @@ const sfx = enApercu ? '&apercu=1' : '';
 function htmlIdentification(p) {
   if (p.categorie !== 'plants' || !ficheComplete(p)) return '';
   const i = p.identification; const u = i.utilites || {};
-  const lignes = PARTIES_ARBRE.filter(([k, , oblig]) => oblig || (u[k] && u[k].trim()))
+  const lignes = PARTIES_ARBRE
     .map(([k, l]) => `<div class="idf-use idf-${k}"><dt>${escapeHtml(l)}</dt><dd>${escapeHtml(u[k])}</dd></div>`).join('');
   return `<section class="band identification-band" id="identification" aria-labelledby="idf-titre">
     <div class="wrap"><div class="idf-card">
-      <p class="idf-kicker">Fiche de l’arbre · plaque QR</p>
-      <h2 id="idf-titre">Identification de l’arbre</h2>
+      <h2 id="idf-titre">Identification des arbres</h2>
       <dl class="idf-main">
-        <div class="idf-row"><dt>Nom scientifique (famille)</dt><dd><em class="idf-latin">${escapeHtml(i.nomScientifique)}</em> <span class="idf-fam">(${escapeHtml(i.famille)})</span>${i.synonymes ? `<span class="idf-autres">Synonyme : <em>${escapeHtml(i.synonymes)}</em></span>` : ''}</dd></div>
+        <div class="idf-row"><dt>Nom scientifique (la famille)</dt><dd><em class="idf-latin">${escapeHtml(i.nomScientifique)}</em> <span class="idf-fam">(${escapeHtml(i.famille)})</span>${i.synonymes ? `<span class="idf-autres">Synonyme : <em>${escapeHtml(i.synonymes)}</em></span>` : ''}</dd></div>
         <div class="idf-row"><dt>Nom vernaculaire ou courant</dt><dd><strong>${escapeHtml(i.nomCourant)}</strong>${i.autresNoms ? `<span class="idf-autres">Autres noms : ${escapeHtml(i.autresNoms)}</span>` : ''}</dd></div>
         <div class="idf-row"><dt>Aire d’origine</dt><dd>${escapeHtml(i.aireOrigine)}</dd></div>
       </dl>
@@ -83,7 +82,7 @@ function introuvable() {
   const idf = htmlIdentification(p);
   if (idf) {
     $('.product-band').insertAdjacentHTML('afterend', idf);
-    $('.product-info .latin')?.insertAdjacentHTML('afterend', '<p><a class="pill pill-green idf-lien" href="#identification">Fiche d’identification de l’arbre ↓</a></p>');
+    $('.product-info .latin')?.insertAdjacentHTML('afterend', '<p><a class="pill pill-green idf-lien" href="#identification">Identification des arbres ↓</a></p>');
     if (location.hash === '#identification') requestAnimationFrame(() => document.getElementById('identification')?.scrollIntoView());
   }
 
